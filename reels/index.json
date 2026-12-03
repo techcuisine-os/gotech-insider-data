@@ -1,5 +1,70 @@
 [
  {
+  "day": "2026-12-02",
+  "file": "reels/wrapup-2026-12-02.mp4",
+  "poster": "reels/wrapup-2026-12-02.jpg",
+  "duration": 76.2,
+  "created_at": "2026-12-03T10:51:26+02:00",
+  "items": [
+   {
+    "slug": "warren-buffett-a-murit-96-ani-berkshire-hathaway",
+    "title": "A murit Warren Buffett, la 96 de ani. Berkshire Hathaway merge mai departe cu Greg Abel și Howard Buffett"
+   },
+   {
+    "slug": "anthropic-amana-antrenarea-urmatorului-model-sase-saptamani-amodei-legi",
+    "title": "Anthropic amână cu cel puțin șase săptămâni antrenarea următorului model și cere legi care să încetinească AI de frontieră"
+   },
+   {
+    "slug": "ford-opreste-productia-germania-koln-2028-craiova-spania",
+    "title": "Ford oprește producția de mașini în Germania din 2028 și mizează pe Craiova și Spania"
+   },
+   {
+    "slug": "pnrr-cererea-6-aprobata-partial-23-jaloane-neindeplinite",
+    "title": "PNRR: Comisia aprobă doar parțial ultima cerere de plată. 23 de obiective, inclusiv reforma ANAF, nu sunt îndeplinite"
+   },
+   {
+    "slug": "anre-contoare-inteligente-3-35-milioane-2028",
+    "title": "Peste 3,35 milioane de locuințe primesc contoare inteligente până la finalul lui 2028. ANRE a actualizat calendarul"
+   }
+  ],
+  "script": [
+   "Salutare! Azi e miercuri, 2 decembrie, și ești pe GoTech Insider, cu wrap-up-ul zilei: cele mai importante știri din tehnologie și business.",
+   "A murit Warren Buffett, la 96 de ani. Berkshire Hathaway merge mai departe cu Greg Abel și Howard Buffett.",
+   "Anthropic amână cu cel puțin șase săptămâni antrenarea următorului model și cere legi care să încetinească AI de frontieră. Peste 100 de ingineri sunt mutați pe aliniere și securitate.",
+   "Ford oprește producția de mașini în Germania din 2028 și mizează pe Craiova și Spania.",
+   "PNRR: Comisia aprobă doar parțial ultima cerere de plată. 23 de obiective, inclusiv reforma ANAF, nu sunt îndeplinite. Din 104 jaloane și ținte evaluate, 81 au primit aviz favorabil.",
+   "Peste 3,35 milioane de locuințe primesc contoare inteligente până la finalul lui 2028. ANRE a actualizat calendarul.",
+   "Acestea au fost știrile zilei. Toate detaliile, cu surse, le găsești pe GoTech Insider, la insider.gotech.world. Ne auzim mâine seară!"
+  ],
+  "caption": "🗞️ Wrap-up-ul zilei | 2 decembrie\n\nCele mai importante 5 știri din tehnologie și business, în mai puțin de două minute:\n\n1️⃣ A murit Warren Buffett, la 96 de ani. Berkshire Hathaway merge mai departe cu Greg Abel și Howard Buffett\n2️⃣ Anthropic amână cu cel puțin șase săptămâni antrenarea următorului model și cere legi care să încetinească AI de frontieră\n3️⃣ Ford oprește producția de mașini în Germania din 2028 și mizează pe Craiova și Spania\n4️⃣ PNRR: Comisia aprobă doar parțial ultima cerere de plată. 23 de obiective, inclusiv reforma ANAF, nu sunt îndeplinite\n5️⃣ Peste 3,35 milioane de locuințe primesc contoare inteligente până la finalul lui 2028. ANRE a actualizat calendarul\n\n👉 Toate detaliile, cu surse, pe insider.gotech.world\n\nNe auzim mâine seară, cu un nou wrap-up. ☕\n\n🎙️ Voce: ElevenLabs\n#GoTechInsider #tehnologie #business #romania",
+  "style": "animat",
+  "caption_ig": "🗞️ Wrap-up-ul zilei | 2 decembrie\n\nCele mai importante 5 știri din tehnologie și business, în mai puțin de două minute:\n\n1️⃣ A murit Warren Buffett, la 96 de ani. Berkshire Hathaway merge mai departe cu Greg Abel și Howard Buffett\n2️⃣ Anthropic amână cu cel puțin șase săptămâni antrenarea următorului model și cere legi care să încetinească AI de frontieră\n3️⃣ Ford oprește producția de mașini în Germania din 2028 și mizează pe Craiova și Spania\n4️⃣ PNRR: Comisia aprobă doar parțial ultima cerere de plată. 23 de obiective, inclusiv reforma ANAF, nu sunt îndeplinite\n5️⃣ Peste 3,35 milioane de locuințe primesc contoare inteligente până la finalul lui 2028. ANRE a actualizat calendarul\n\n👉 Toate detaliile, cu surse, pe insider.gotech.world (link în bio)\n\nNe auzim mâine seară, cu un nou wrap-up. ☕\n\n🎙️ Voce: ElevenLabs\n#GoTechInsider #tehnologie #business #romania",
+  "formats": {
+   "tiktok": "reels/wrapup-2026-12-02.mp4",
+   "reels": "reels/wrapup-2026-12-02-reels.mp4",
+   "stories": [
+    "reels/wrapup-2026-12-02-stories-1.mp4",
+    "reels/wrapup-2026-12-02-stories-2.mp4",
+    "reels/wrapup-2026-12-02-stories-3.mp4"
+   ],
+   "square": "reels/wrapup-2026-12-02-square.mp4",
+   "linkedin": "reels/wrapup-2026-12-02-en.mp4"
+  },
+  "file_en": "reels/wrapup-2026-12-02-en.mp4",
+  "poster_en": "reels/wrapup-2026-12-02-en.jpg",
+  "duration_en": 79.8,
+  "script_en": [
+   "Hi! It's Wednesday, 2 December, and this is GoTech Insider with the daily wrap-up: the most important tech and business stories from Romania.",
+   "Warren Buffett dies at 96. Berkshire Hathaway moves forward with Greg Abel and Howard Buffett.",
+   "Anthropic delays training of next model by at least six weeks and calls for laws to slow frontier AI. More than 100 engineers are being reassigned to alignment and security.",
+   "Ford to stop car production in Germany from 2028 and focus on Craiova and Spain.",
+   "PNRR: Commission only partially approves final payment request. 23 objectives, including ANAF reform, not met. Of 104 milestones and targets assessed, 81 received a positive assessment.",
+   "More than 3.35 million homes to receive smart meters by the end of 2028. ANRE updates timetable. The target is to integrate 70% of consumption points into smart metering systems.",
+   "That's the news for today. Full stories and sources are on GoTech Insider, at insider.gotech.world. See you tomorrow evening!"
+  ],
+  "caption_en": "🗞️ Daily wrap-up | 2 December\nThe tech and business stories that mattered in Romania today, in under two minutes:\n\n1️⃣ Warren Buffett dies at 96. Berkshire Hathaway moves forward with Greg Abel and Howard Buffett\n2️⃣ Anthropic delays training of next model by at least six weeks and calls for laws to slow frontier AI\n3️⃣ Ford to stop car production in Germany from 2028 and focus on Craiova and Spain\n4️⃣ PNRR: Commission only partially approves final payment request. 23 objectives, including ANAF reform, not met\n5️⃣ More than 3.35 million homes to receive smart meters by the end of 2028. ANRE updates timetable\n\n👉 Full stories and sources: https://insider.gotech.world\n\nSee you tomorrow evening with a new wrap-up.\n\n🎙️ Voice: ElevenLabs\n#technology #business #romania #gotechinsider"
+ },
+ {
   "day": "2026-11-27",
   "file": "reels/wrapup-2026-11-27.mp4",
   "poster": "reels/wrapup-2026-11-27.jpg",
