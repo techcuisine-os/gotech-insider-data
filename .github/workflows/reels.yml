@@ -1,0 +1,54 @@
+name: Wrap-up video zilnic
+on:
+  schedule:
+    # GitHub întârzie des jobul programat, așa că încercăm de mai multe ori; scriptul generează la prima rulare
+    # între 17:00 și 20:00 ora României și sare peste celelalte (fișierul există deja)
+    - cron: '7,37 14-17 * * 1-5'  # doar luni-vineri
+  workflow_dispatch:
+    inputs:
+      day:
+        description: 'Ziua (AAAA-LL-ZZ); gol = azi'
+        type: string
+        default: ''
+      force:
+        description: 'Regenerează chiar dacă există deja'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: reels
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unelte
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg librsvg2-bin
+          pip install -q pillow fonttools brotli
+      - name: Generează wrap-up-ul
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
+          ELEVENLABS_MODEL: ${{ vars.ELEVENLABS_MODEL }}
+          ELEVENLABS_VOICE_ID_EN: ${{ vars.ELEVENLABS_VOICE_ID_EN }}
+          REEL_STYLE: ${{ vars.REEL_STYLE }}
+        run: |
+          [ -n "$ELEVENLABS_VOICE_ID" ] || unset ELEVENLABS_VOICE_ID
+          [ -n "$ELEVENLABS_MODEL" ] || unset ELEVENLABS_MODEL
+          [ -n "$ELEVENLABS_VOICE_ID_EN" ] || unset ELEVENLABS_VOICE_ID_EN
+          [ -n "$REEL_STYLE" ] || unset REEL_STYLE
+          ARGS=""
+          [ -n "${{ inputs.day }}" ] && ARGS="$ARGS --day ${{ inputs.day }}"
+          [ "${{ inputs.force }}" = "true" ] && ARGS="$ARGS --force"
+          [ "${{ github.event_name }}" = "workflow_dispatch" ] && ARGS="$ARGS --now"
+          python3 scripts/reel_wrapup.py $ARGS
+      - name: Salvează
+        run: |
+          git config user.name "gotech-insider-bot"
+          git config user.email "redactie@gotech.world"
+          git add -A reels
+          git diff --cached --quiet || (git commit -m "Wrap-up video $(TZ=Europe/Bucharest date +%F)" && git pull --rebase && git push)

@@ -1,0 +1,90 @@
+{
+ "descriere": "Reguli de pronunție pentru vocea ElevenLabs din reel-uri și audio. Se aplică textului înainte de trimiterea la API. Subtitrările folosesc textul original.",
+ "reguli": [
+  "Numele de companii, produse și branduri străine se citesc în engleză, așa cum le pronunță compania (1Password = One Password, nu «unu password»; Outcome1 = Outcome One).",
+  "Cifrele lipite de un nume de brand se citesc automat în engleză, ca număr întreg (1Password = One Password, Web3 = Web Three, iPhone16 = iPhone Sixteen). Regula e în cod (brand_digits) și se aplică la orice nume nou, fără să fie trecut în listă.",
+  "Instituțiile și companiile românești scrise cu acronim se citesc pe litere, în română: în textul trimis la voce, acronimul se înlocuiește cu literele scrise separat (ADR = «A De Re», PNRR = «Pe Ne Re Re»). Fără această înlocuire vocea le citește în engleză.",
+  "Acronimele străine se citesc în engleză (AI = «A.I.», IT = «Ai Ti», CEO, IPO); numele de companii scrise cu majuscule care se pronunță ca un cuvânt rămân cuvânt (AROBS, CEC, NASA) și se trec în lista CUVINTE din cod.",
+  "Acronimele românești care se pronunță ca un cuvânt rămân cuvânt (ANAF, SEAP, ANCOM).",
+  "Un acronim românesc nou, care nu e în listă, se scrie automat pe litere, în română, înainte de generare. Dacă e străin (ex. un brand), se adaugă în «inlocuiri» cu forma în engleză.",
+  "Adresa site-ului se citește «insider punct gotech punct world» (în engleză: «insider dot gotech dot world»).",
+  "Varianta în engleză (pentru LinkedIn) folosește vocea în engleză și lista «inlocuiri_en»; acronimele românești se citesc pe litere, în engleză.",
+  "Subtitrările păstrează forma scrisă originală (ADR, 1Password).",
+  "UE se citește «Uniunea Europeană» (nu pe litere). AI se scrie «A.I.» în textul pentru voce.",
+  "Vinerea, finalul e «Ne auzim luni, săptămâna viitoare!» (în engleză «See you on Monday!»). Wrap-up-ul se face doar de luni până vineri.",
+  "Tempo: varianta în română se generează puțin mai alert (speed 1.1 în ElevenLabs; în interfața web, glisorul Speed puțin spre dreapta, la aproximativ 1.1). Engleza rămâne la tempo normal (1.0)."
+ ],
+ "inlocuiri": {
+  "1Password": "One Password",
+  "Outcome1": "Outcome One",
+  "insider.gotech.world": "insider punct gotech punct world",
+  "ADR": "A De Re",
+  "PNRR": "Pe Ne Re Re",
+  "BNR": "Be Ne Re",
+  "BVB": "Be Ve Be",
+  "MCID": "Me Ce I De",
+  "ASF": "A Se Fe",
+  "DNSC": "De Ne Se Ce",
+  "ONRC": "O Ne Re Ce",
+  "INS": "I Ne Se",
+  "PIB": "Pe I Be",
+  "TVA": "Te Ve A",
+  "UE": "Uniunea Europeană",
+  "STB": "Se Te Be",
+  "MApN": "Me A Pe Ne",
+  "SRI": "Se Re I",
+  "STS": "Se Te Se",
+  "ARSC": "A Re Se Ce",
+  "T1": "trimestrul unu",
+  "T2": "trimestrul doi",
+  "T3": "trimestrul trei",
+  "T4": "trimestrul patru",
+  "B2B": "bi tu bi",
+  "B2C": "bi tu si",
+  "S1": "semestrul unu",
+  "S2": "semestrul doi",
+  "AI": "A.I.",
+  "IT": "Ai Ti",
+  "CEO": "Si I O",
+  "IPO": "Ai Pi O",
+  "SaaS": "Sas",
+  "AROBS": "Arobs"
+ },
+ "format_wrapup": {
+  "salut": "Salutare!",
+  "intro": "Salutare! Azi e {zi_saptamana}, {data}, și ești pe GoTech Insider, cu wrap-up-ul zilei: cele mai importante știri din tehnologie și business.",
+  "nota": "Data se spune mereu în intro (ziua săptămânii cu literă mică), ca un clip văzut mai târziu să nu pară de azi."
+ },
+ "inlocuiri_en": {
+  "insider.gotech.world": "insider dot gotech dot world",
+  "T1": "Q1",
+  "T2": "Q2",
+  "T3": "Q3",
+  "T4": "Q4",
+  "S1": "the first half",
+  "S2": "the second half",
+  "lei": "lei",
+  "ADR": "A-D-R"
+ },
+ "canale": {
+  "facebook": {
+   "perete": "varianta RO pătrată (1:1, fișierul -square), postare video obișnuită pe pagină, NU reel; subtitrarea automată a Facebook rămâne OPRITĂ (subtitrarea e deja în video); text elegant, cu câteva emoji și link spre insider.gotech.world",
+   "story": "varianta RO pentru Stories (fișierele -stories-1, -2, -3: fiecare sub 30 de secunde), publicate împreună cu Instagram, fără distribuire ca reel",
+   "reel": "nu publicăm reel separat pe Facebook: ar apărea și pe peretele paginii"
+  },
+  "instagram": {
+   "reel": "varianta RO pentru Reels (fișierul -reels, 9:16, conținut mărit cu 7%), publicată DOAR pe Instagram, cu textul de Instagram (fără linkuri clickabile, «link în bio»)",
+   "story": "aceleași bucăți ca pe Facebook"
+  },
+  "linkedin": {
+   "video": "varianta în ENGLEZĂ, format 4:5 (fișierul -en), cu textul în engleză"
+  },
+  "tiktok": {
+   "video": "varianta RO 9:16 strictă (fișierul fără sufix), eticheta «Conținut generat de IA» activă"
+  },
+  "youtube_shorts": {
+   "video": "varianta RO 9:16 strictă, ca pe TikTok"
+  },
+  "toate": "«Voce: ElevenLabs» în descriere; conținut centrat în zona sigură a fiecărui canal; vinerea textul de final spune că ne auzim luni"
+ }
+}

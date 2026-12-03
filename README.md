@@ -14,5 +14,13 @@ din acest repository, de pe `main`. Repository-ul nu conține chei sau parole; o
 | `osim-bopi.yml` | OSIM, mărci înregistrate (buletinele BOPI) | lunar |
 | `web-all.yml` | site-urile oficiale ale firmelor (doar cele care afișează CUI-ul) | zilnic |
 | `contacts.yml` | contacte generale și social media de pe site-ul oficial | zilnic |
+| `firme.yml` | firmele IT și tech: bilanțuri MF, ONRC, ANAF, site oficial (`data/firme/`) | săptămânal |
+| `seap.yml` | achiziții publice SEAP, seturile ADR de pe data.gov.ro (`data/seap/`) | zilnic |
+| `stories.yml` | carduri story și imagini de share pentru articole (`stories/`, `share/`) | la fiecare oră |
+| `reels.yml` | wrap-up video zilnic, cu voce ElevenLabs (`reels/`) | luni-vineri, seara |
 
 Nu se preiau date despre persoane fizice.
+
+Fișierele din `data/firme/`, `data/seap/`, `stories/`, `share/` și `reels/` sunt servite de site la aceleași adrese
+(insider.gotech.world/share/..., /reels/... etc.), prin middleware-ul din repository-ul site-ului.
+Singurul secret folosit aici este `ELEVENLABS_API_KEY`, pentru vocea din wrap-up; GitHub nu îl expune în rulări sau în cod.

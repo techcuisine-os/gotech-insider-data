@@ -1,0 +1,32 @@
+name: Carduri story
+on:
+  schedule:
+    - cron: '12 * * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Regenerează toate cardurile'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: stories
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Randează cardurile lipsă
+        run: python3 scripts/stories.py ${{ inputs.force && '--force' || '' }}
+      - name: Imagini de share (1200x630, 4:3, 1:1)
+        run: |
+          pip install -q pillow
+          python3 scripts/share.py ${{ inputs.force && '--force' || '' }}
+      - name: Salvează
+        run: |
+          git config user.name "gotech-insider-bot"
+          git config user.email "redactie@gotech.world"
+          git add stories share
+          git diff --cached --quiet || (git commit -m "Carduri story și imagini de share noi" && git pull --rebase && git push)

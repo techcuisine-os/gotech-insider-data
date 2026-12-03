@@ -1,0 +1,33 @@
+name: seap
+# Preia săptămânal seturile oficiale SEAP (ADR, data.gov.ro, prin releul Supabase) și actualizează data/seap/
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Reprocesează tot'
+        required: false
+        default: ''
+  schedule:
+    - cron: '17 5 * * *'
+permissions:
+  contents: write
+concurrency: seap
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install openpyxl xlrd
+      - run: python scripts/seap.py
+        env:
+          SEAP_FORCE: ${{ inputs.force }}
+      - run: |
+          git add data/seap
+          if git diff --cached --quiet; then echo "fără modificări"; exit 0; fi
+          git config user.name "GoTech Insider bot"
+          git config user.email "bot@insider.gotech.world"
+          git commit -m "SEAP: actualizare date oficiale ADR"
+          git pull --rebase -q && git push

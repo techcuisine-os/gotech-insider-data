@@ -1,0 +1,44 @@
+name: firme
+# Firmele IT și tech: bilanțuri MF, ONRC, ANAF și site-ul oficial; actualizare săptămânală în data/firme/
+on:
+  workflow_dispatch:
+    inputs:
+      web_max:
+        description: 'Câte site-uri să caute'
+        required: false
+        default: '6000'
+      web_recheck:
+        description: 'Caută din nou și la firmele unde metoda veche n-a găsit site (1 = da)'
+        required: false
+        default: '0'
+      web_seconds:
+        description: 'Timp maxim pentru căutarea site-urilor (secunde)'
+        required: false
+        default: '10800'
+  schedule:
+    - cron: '23 3 * * 1'
+permissions:
+  contents: write
+concurrency: firme
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python scripts/firme.py
+        env:
+          WEB_MAX: ${{ inputs.web_max || '6000' }}
+          WEB_RECHECK: ${{ inputs.web_recheck || '0' }}
+          WEB_SECONDS: ${{ inputs.web_seconds || '10800' }}
+      # salvează și site-urile găsite până la o eventuală eroare, ca rularea următoare să continue de acolo
+      - if: ${{ !cancelled() }}
+        run: |
+          git add data/firme
+          if git diff --cached --quiet; then echo "fără modificări"; exit 0; fi
+          git config user.name "GoTech Insider bot"
+          git config user.email "bot@insider.gotech.world"
+          git commit -m "Firme: actualizare date oficiale"
+          git pull --rebase -q && git push
