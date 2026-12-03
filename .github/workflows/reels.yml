@@ -14,6 +14,10 @@ on:
         description: 'Regenerează chiar dacă există deja'
         type: boolean
         default: false
+      en_only:
+        description: 'Refă doar varianta în engleză (LinkedIn)'
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -44,6 +48,7 @@ jobs:
           ARGS=""
           [ -n "${{ inputs.day }}" ] && ARGS="$ARGS --day ${{ inputs.day }}"
           [ "${{ inputs.force }}" = "true" ] && ARGS="$ARGS --force"
+          [ "${{ inputs.en_only }}" = "true" ] && ARGS="$ARGS --en-only"
           [ "${{ github.event_name }}" = "workflow_dispatch" ] && ARGS="$ARGS --now"
           python3 scripts/reel_wrapup.py $ARGS
       - name: Salvează

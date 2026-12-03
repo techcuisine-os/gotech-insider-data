@@ -93,7 +93,7 @@ def build_script(day, arts, lang='ro'):
     budget = max(110, (MAX_CHARS - len(intro) - len(outro)) // max(1, len(arts)))
     segs = [{'kind': 'intro', 'text': intro}]
     for a in arts:
-        segs.append({'kind': 'news', 'slug': a.get('ro_slug', a['slug']), 'image': a.get('image_url') or '', 'topic': a.get('topic') or '', 'title': a['title'], 'text': news_text(a, budget)})
+        segs.append({'kind': 'news', 'lang': lang, 'slug': a.get('ro_slug', a['slug']), 'image': a.get('image_url') or '', 'topic': a.get('topic') or '', 'title': a['title'], 'text': news_text(a, budget)})
     segs.append({'kind': 'outro', 'text': outro})
     return segs, data
 
@@ -116,6 +116,12 @@ RULES = json.loads(_rules_raw) if _rules_raw else json.loads((ROOT / 'data' / 'p
 def article_image(s, tmp):
     """Imaginea articolului: din copia locală dacă există, altfel descărcată de pe site."""
     img = s.get('image') or ''
+    if s.get('lang') == 'en' and '-en.' not in img:
+        # varianta în engleză folosește cardul tradus (img/<slug-ro>-en.webp), dacă există pe site
+        raw = _site_file(f"img/{s['slug']}-en.webp")
+        if raw and raw[:4] == b'RIFF':
+            p = pathlib.Path(tmp) / f"img-{s['slug']}-en.webp"; p.write_bytes(raw); return p
+        print(f"::warning::Cardul din wrap-up-ul în engleză pentru {s['slug']} e în română (lipsește img/{s['slug']}-en.webp).")
     if img and not img.startswith('http') and (ROOT / img).exists():
         return ROOT / img
     loc = next((x for x in (ROOT / 'img').glob(s['slug'] + '.*')), None)
@@ -587,7 +593,8 @@ if __name__ == '__main__':
         print(f'Ora locală e {now:%H:%M}; wrap-up-ul se generează între 17:00 și 20:00 (ora României).'); sys.exit(0)
     OUT.mkdir(exist_ok=True)
     dest = OUT / f'wrapup-{DAY.isoformat()}.mp4'
-    if dest.exists() and '--force' not in args:
+    en_only = '--en-only' in args
+    if dest.exists() and '--force' not in args and not en_only:
         print(f'{dest.name} există deja.'); sys.exit(0)
     if not os.environ.get('ELEVENLABS_API_KEY'):
         print('::warning::Lipsește ELEVENLABS_API_KEY (secretul repo-ului); wrap-up-ul nu se poate genera.'); sys.exit(0)
@@ -600,16 +607,23 @@ if __name__ == '__main__':
     segs, data = build_script(DAY, arts)
     stem = f'wrapup-{DAY.isoformat()}'
     formats = {}
-    with tempfile.TemporaryDirectory() as td:
-        tmp = pathlib.Path(td)
-        words, total = voice(segs, tmp)
-        draw(segs, words, total, data, tmp, dest, 'ro')
-        formats['tiktok'] = f'reels/{dest.name}'
-        if style == 'animat':
-            for key in ('reels', 'stories', 'square'):
-                d = OUT / f'{stem}-{key}.mp4'
-                draw(segs, words, total, data, tmp, d, 'ro', prof=PROFILES[key])
-                formats[key] = [f'reels/{x.name}' for x in split_story(d)] if key == 'stories' else f'reels/{d.name}'
+    idx_p = OUT / 'index.json'
+    prev = next((x for x in (json.loads(idx_p.read_text()) if idx_p.exists() else []) if x['day'] == DAY.isoformat()), None)
+    if en_only and not prev:
+        print('::error::--en-only cere ca varianta în română să existe deja.'); sys.exit(1)
+    if en_only:
+        formats, total = dict(prev.get('formats') or {}), prev['duration']
+    else:
+        with tempfile.TemporaryDirectory() as td:
+            tmp = pathlib.Path(td)
+            words, total = voice(segs, tmp)
+            draw(segs, words, total, data, tmp, dest, 'ro')
+            formats['tiktok'] = f'reels/{dest.name}'
+            if style == 'animat':
+                for key in ('reels', 'stories', 'square'):
+                    d = OUT / f'{stem}-{key}.mp4'
+                    draw(segs, words, total, data, tmp, d, 'ro', prof=PROFILES[key])
+                    formats[key] = [f'reels/{x.name}' for x in split_story(d)] if key == 'stories' else f'reels/{d.name}'
     # varianta în engleză, pentru LinkedIn (aceleași știri, traducerile lor, voce în engleză), format 4:5
     dest_en = OUT / f'{stem}-en.mp4'
     segs_en, data_en = build_script(DAY, to_en(arts), 'en')
@@ -618,8 +632,13 @@ if __name__ == '__main__':
         words_en, total_en = voice(segs_en, tmp, 'en')
         draw(segs_en, words_en, total_en, data_en, tmp, dest_en, 'en', **({'prof': PROFILES['feed45']} if style == 'animat' else {}))
     formats['linkedin'] = f'reels/{dest_en.name}'
-    idx_p = OUT / 'index.json'
     idx = json.loads(idx_p.read_text()) if idx_p.exists() else []
+    if en_only:
+        prev.update({'file_en': f'reels/{dest_en.name}', 'poster_en': f'reels/{dest_en.with_suffix(".jpg").name}', 'duration_en': round(total_en, 1),
+                     'script_en': [s['text'] for s in segs_en], 'caption_en': caption(segs_en, data_en, 'en', day=DAY), 'formats': formats})
+        idx = [prev if x['day'] == DAY.isoformat() else x for x in idx]
+        idx_p.write_text(json.dumps(idx[:14], ensure_ascii=False, indent=1) + '\n')
+        print(f'Gata: {dest_en.name}, {total_en:.1f} s (doar varianta în engleză)'); sys.exit(0)
     idx = [x for x in idx if x['day'] != DAY.isoformat()]
     idx.insert(0, {'day': DAY.isoformat(), 'file': f'reels/{dest.name}', 'poster': f'reels/{dest.with_suffix(".jpg").name}',
                    'duration': round(total, 1), 'created_at': dt.datetime.now(TZ).isoformat(timespec='seconds'),
