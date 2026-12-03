@@ -577,7 +577,7 @@ def split_story(src, max_s=29.5):
     for i in range(n):
         d = src.with_name(f'{src.stem}-{i + 1}.mp4')
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', f'{i * part:.2f}', '-i', str(src), '-t', f'{part:.2f}',
-                        '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '23', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '128k',
+                        '-c:v', 'libx264', '-preset', os.environ.get('X264_PRESET','veryfast'), '-crf', os.environ.get('X264_CRF','21'), '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '128k',
                         '-movflags', '+faststart', str(d)], check=True)
         out.append(d)
     src.unlink()
