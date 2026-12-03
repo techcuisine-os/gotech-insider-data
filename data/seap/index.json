@@ -1,0 +1,60 @@
+{
+ "updated": "2026-11-25T14:59:20Z",
+ "since": "2025-10-01",
+ "files": [
+  {
+   "file": "directe-2026-TI-5bcff70e.json",
+   "kind": "directe",
+   "source": "Achizitii directe TI 2026",
+   "modified": "2026-04-06T09:01:34.493522",
+   "rows": 2319,
+   "scanned": 476597,
+   "sha": "57034cba1f37"
+  },
+  {
+   "file": "contracte-2026-TI-f78b2b07.json",
+   "kind": "contracte",
+   "source": "Contracte TI 2026",
+   "modified": "2026-04-06T09:06:31.050747",
+   "rows": 2116,
+   "scanned": 229089,
+   "sha": "a8c1efbc9c25"
+  },
+  {
+   "file": "directe-2026-TII-5ea63810.json",
+   "kind": "directe",
+   "source": "Achizitii directe TII 2026",
+   "modified": "2026-07-13T07:52:56.833753",
+   "rows": 4679,
+   "scanned": 588644,
+   "sha": "7545179fe70a"
+  },
+  {
+   "file": "contracte-2026-TII-2c9237d1.json",
+   "kind": "contracte",
+   "source": "Contracte TII 2026",
+   "modified": "2026-07-13T07:57:04.044446",
+   "rows": 1912,
+   "scanned": 190394,
+   "sha": "a4805517b6a8"
+  },
+  {
+   "file": "directe-2026-TIII-57dc5b3c.json",
+   "kind": "directe",
+   "source": "Achizitii directe TIII 2026",
+   "modified": "2026-11-24T13:34:01.056695",
+   "rows": 2739,
+   "scanned": 541244,
+   "sha": "f70b86b2bcc9"
+  },
+  {
+   "file": "contracte-2026-TIII-a71cec4f.json",
+   "kind": "contracte",
+   "source": "Contracte TIII 2026",
+   "modified": "2026-10-06T07:42:06.913729",
+   "rows": 1759,
+   "scanned": 226876,
+   "sha": "6b3c077c8977"
+  }
+ ]
+}
