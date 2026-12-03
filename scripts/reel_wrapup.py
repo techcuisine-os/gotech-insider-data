@@ -327,7 +327,7 @@ def render(segs, words, total, data, tmp, dest, lang='ro'):
     for f in range(int(total * FPS)):
         frame(f / FPS).save(fr / f'{f:05d}.png', compress_level=1)
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', str(FPS), '-i', str(fr / '%05d.png'), '-i', str(tmp / 'voice.wav'),
-                    '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k',
+                    '-c:v', 'libx264', '-preset', os.environ.get('X264_PRESET', 'veryfast'), '-crf', os.environ.get('X264_CRF', '21'), '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k',
                     '-t', f'{total:.2f}', '-movflags', '+faststart', str(dest)], check=True)
     frame(segs[1]['t0'] + 3 if len(segs) > 2 else 2).save(dest.with_suffix('.jpg'), quality=85)
 
@@ -532,7 +532,7 @@ def render_anim(segs, words, total, data, tmp, dest, lang='ro', prof=None, still
     for f in range(int(total * FPS)):
         frame(f / FPS).save(fr / f'{f:05d}.png', compress_level=1)
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', str(FPS), '-i', str(fr / '%05d.png'), '-i', str(tmp / 'voice.wav'),
-                    '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k',
+                    '-c:v', 'libx264', '-preset', os.environ.get('X264_PRESET', 'veryfast'), '-crf', os.environ.get('X264_CRF', '21'), '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k',
                     '-t', f'{total:.2f}', '-movflags', '+faststart', str(dest)], check=True)
     frame(segs[1]['t0'] + 3 if len(segs) > 2 else 2).save(dest.with_suffix('.jpg'), quality=85)
 
