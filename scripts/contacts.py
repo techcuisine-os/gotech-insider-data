@@ -217,6 +217,9 @@ def crawl(f):
 
 todo = [] if DRY else call({'action': 'contacts_todo', 'limit': LIMIT or 30000})
 if DRY: todo = json.loads(os.environ.get('SAMPLE', '[]'))
+if os.environ.get('PART'):  # mai multe joburi în paralel: fiecare ia doar CUI-urile lui
+    P, N = int(os.environ['PART']), int(os.environ.get('PARTS', '1'))
+    todo = [f for f in todo if int(re.sub(r'\D', '', f['cui']) or 0) % N == P]
 print('de verificat:', len(todo), flush=True)
 out, stats = [], {'ok': 0, 'cu_contact': 0, 'fara_cui': 0, 'indisponibil': 0}
 with cf.ThreadPoolExecutor(64) as ex:
