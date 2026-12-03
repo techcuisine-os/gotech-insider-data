@@ -1,5 +1,635 @@
 [
  {
+  "slug": "samsung-robot-umanoid-ces-2027-fabrici",
+  "lang": "RO",
+  "title": "Samsung își va prezenta primul robot umanoid la CES 2027. Va lucra mai întâi la asamblarea telefoanelor",
+  "published_at": "2026-12-03T08:13:58.695295+00:00",
+  "file": "stories/samsung-robot-umanoid-ces-2027-fabrici.png"
+ },
+ {
+  "slug": "samsung-robot-umanoid-ces-2027-fabrici-en",
+  "lang": "EN",
+  "title": "Samsung to unveil its first humanoid robot at CES 2027. It will first work on phone assembly",
+  "published_at": "2026-12-03T08:13:58.695295+00:00",
+  "file": "stories/samsung-robot-umanoid-ces-2027-fabrici-en.png"
+ },
+ {
+  "slug": "claude-on-premises-aws-ai-factories-centre-de-date-proprii",
+  "lang": "RO",
+  "title": "Claude poate rula, pentru prima dată, în centrele de date proprii ale companiilor, prin AWS AI Factories",
+  "published_at": "2026-12-03T08:10:52.652061+00:00",
+  "file": "stories/claude-on-premises-aws-ai-factories-centre-de-date-proprii.png"
+ },
+ {
+  "slug": "claude-on-premises-aws-ai-factories-centre-de-date-proprii-en",
+  "lang": "EN",
+  "title": "Claude can run in companies' own data centers for the first time through AWS AI Factories",
+  "published_at": "2026-12-03T08:10:52.652061+00:00",
+  "file": "stories/claude-on-premises-aws-ai-factories-centre-de-date-proprii-en.png"
+ },
+ {
+  "slug": "tiger-technology-serie-a-10-milioane-catalyst-romania",
+  "lang": "RO",
+  "title": "Tiger Technology atrage 10 milioane de dolari în runda de serie A, cu Catalyst Romania printre investitori",
+  "published_at": "2026-12-03T08:07:30.713105+00:00",
+  "file": "stories/tiger-technology-serie-a-10-milioane-catalyst-romania.png"
+ },
+ {
+  "slug": "tiger-technology-serie-a-10-milioane-catalyst-romania-en",
+  "lang": "EN",
+  "title": "Tiger Technology raises $10 million in Series A round, with Catalyst Romania among investors",
+  "published_at": "2026-12-03T08:07:30.713105+00:00",
+  "file": "stories/tiger-technology-serie-a-10-milioane-catalyst-romania-en.png"
+ },
+ {
+  "slug": "orange-laborator-5g-cluj-utcn-dual-use-investitii-1-milion",
+  "lang": "RO",
+  "title": "Orange a investit peste 1 milion de euro în trei laboratoare 5G. Cel nou, de la Cluj, lucrează pe aplicații dual-use",
+  "published_at": "2026-12-03T08:06:08.703256+00:00",
+  "file": "stories/orange-laborator-5g-cluj-utcn-dual-use-investitii-1-milion.png"
+ },
+ {
+  "slug": "orange-laborator-5g-cluj-utcn-dual-use-investitii-1-milion-en",
+  "lang": "EN",
+  "title": "Orange has invested more than 1 million euros in three 5G labs. Its new lab in Cluj is working on dual-use applications",
+  "published_at": "2026-12-03T08:06:08.703256+00:00",
+  "file": "stories/orange-laborator-5g-cluj-utcn-dual-use-investitii-1-milion-en.png"
+ },
+ {
+  "slug": "adr-fara-conducere-presedinte-vicepresedinti-roeid-seap-cloud",
+  "lang": "RO",
+  "title": "Autoritatea pentru Digitalizarea României a rămas fără președinte și fără vicepreședinți, cu ROeID, SEAP și cloudul guvernamental în lucru",
+  "published_at": "2026-12-03T08:03:18.479773+00:00",
+  "file": "stories/adr-fara-conducere-presedinte-vicepresedinti-roeid-seap-cloud.png"
+ },
+ {
+  "slug": "adr-fara-conducere-presedinte-vicepresedinti-roeid-seap-cloud-en",
+  "lang": "EN",
+  "title": "Autoritatea pentru Digitalizarea României left without president or vice presidents as ROeID, SEAP and government cloud projects continue",
+  "published_at": "2026-12-03T08:03:18.479773+00:00",
+  "file": "stories/adr-fara-conducere-presedinte-vicepresedinti-roeid-seap-cloud-en.png"
+ },
+ {
+  "slug": "meari-1-1-milioane-camere-baby-monitor-300-branduri",
+  "lang": "RO",
+  "title": "Breșele Meari: 1,1 milioane de camere și baby monitoare expuse, vândute sub peste 300 de branduri",
+  "published_at": "2026-12-03T07:00:00+00:00",
+  "file": "stories/meari-1-1-milioane-camere-baby-monitor-300-branduri.png"
+ },
+ {
+  "slug": "catalin-lupoaie-bcr-doar-6-la-suta-firme-ai-rating-transparent",
+  "lang": "RO",
+  "title": "Cătălin Lupoaie, BCR: doar 6% dintre firmele din România folosesc AI, deși 80% dintre angajații lor îl folosesc deja",
+  "published_at": "2026-12-03T06:45:00+00:00",
+  "file": "stories/catalin-lupoaie-bcr-doar-6-la-suta-firme-ai-rating-transparent.png"
+ },
+ {
+  "slug": "roku-iese-din-smart-home-ce-faci-cand-producatorul-abandoneaza",
+  "lang": "RO",
+  "title": "Roku iese din smart home, ecobee oprește un întrerupător. Ce faci când producătorul abandonează dispozitivele",
+  "published_at": "2026-12-02T13:00:00+00:00",
+  "file": "stories/roku-iese-din-smart-home-ce-faci-cand-producatorul-abandoneaza.png"
+ },
+ {
+  "slug": "amazon-quick-docs-sheets-slides-rival-word-excel-powerpoint",
+  "lang": "RO",
+  "title": "Amazon lansează Quick Docs, Sheets și Slides, rivali pentru Word, Excel și PowerPoint construiți pentru lucrul cu agenți AI",
+  "published_at": "2026-12-02T12:46:01.349347+00:00",
+  "file": "stories/amazon-quick-docs-sheets-slides-rival-word-excel-powerpoint.png"
+ },
+ {
+  "slug": "amazon-quick-docs-sheets-slides-rival-word-excel-powerpoint-en",
+  "lang": "EN",
+  "title": "Amazon launches Quick Docs, Sheets and Slides, rivals to Word, Excel and PowerPoint built for working with AI agents",
+  "published_at": "2026-12-02T12:46:01.349347+00:00",
+  "file": "stories/amazon-quick-docs-sheets-slides-rival-word-excel-powerpoint-en.png"
+ },
+ {
+  "slug": "indrive-romania-recrutare-flote-comision-zero-bucuresti",
+  "lang": "RO",
+  "title": "inDrive, rivalul Uber și Bolt în care prețul cursei se negociază, recrutează flote în România cu comision zero",
+  "published_at": "2026-12-02T12:44:33.305477+00:00",
+  "file": "stories/indrive-romania-recrutare-flote-comision-zero-bucuresti.png"
+ },
+ {
+  "slug": "indrive-romania-recrutare-flote-comision-zero-bucuresti-en",
+  "lang": "EN",
+  "title": "inDrive, the Uber and Bolt rival where ride prices are negotiated, recruits fleets in Romania with zero commission",
+  "published_at": "2026-12-02T12:44:33.305477+00:00",
+  "file": "stories/indrive-romania-recrutare-flote-comision-zero-bucuresti-en.png"
+ },
+ {
+  "slug": "dnsc-curatenie-digitala-inainte-de-sarbatori-conturi-aplicatii",
+  "lang": "RO",
+  "title": "DNSC recomandă o „curățenie digitală” înainte de sărbători: conturi vechi, aplicații nefolosite și emailuri cu atașamente sensibile",
+  "published_at": "2026-12-02T12:43:36.115596+00:00",
+  "file": "stories/dnsc-curatenie-digitala-inainte-de-sarbatori-conturi-aplicatii.png"
+ },
+ {
+  "slug": "dnsc-curatenie-digitala-inainte-de-sarbatori-conturi-aplicatii-en",
+  "lang": "EN",
+  "title": "DNSC recommends a “digital cleanup” before the holidays: old accounts, unused apps and emails with sensitive attachments",
+  "published_at": "2026-12-02T12:43:36.115596+00:00",
+  "file": "stories/dnsc-curatenie-digitala-inainte-de-sarbatori-conturi-aplicatii-en.png"
+ },
+ {
+  "slug": "emag-wallet-comanda-cu-avans-flexibil-rate-heyblu",
+  "lang": "RO",
+  "title": "eMAG lansează Comanda cu Avans Flexibil: plătești o parte cu cardul, restul în 4, 6 sau 12 rate",
+  "published_at": "2026-12-02T12:42:33.537116+00:00",
+  "file": "stories/emag-wallet-comanda-cu-avans-flexibil-rate-heyblu.png"
+ },
+ {
+  "slug": "emag-wallet-comanda-cu-avans-flexibil-rate-heyblu-en",
+  "lang": "EN",
+  "title": "eMAG launches Comanda cu Avans Flexibil: pay part by card, the rest in 4, 6 or 12 installments",
+  "published_at": "2026-12-02T12:42:33.537116+00:00",
+  "file": "stories/emag-wallet-comanda-cu-avans-flexibil-rate-heyblu-en.png"
+ },
+ {
+  "slug": "goodtech-climaccelerator-2026-startup-climate-tech-nord-est-moldova",
+  "lang": "RO",
+  "title": "Accelerator pentru startup-uri climate-tech din Nord-Est și Republica Moldova: servicii de minimum 30.000 de euro pentru fiecare echipă",
+  "published_at": "2026-12-02T12:41:34.979679+00:00",
+  "file": "stories/goodtech-climaccelerator-2026-startup-climate-tech-nord-est-moldova.png"
+ },
+ {
+  "slug": "goodtech-climaccelerator-2026-startup-climate-tech-nord-est-moldova-en",
+  "lang": "EN",
+  "title": "Climate-tech startup accelerator for Northeastern Romania and the Republic of Moldova: at least €30,000 in services for each team",
+  "published_at": "2026-12-02T12:41:34.979679+00:00",
+  "file": "stories/goodtech-climaccelerator-2026-startup-climate-tech-nord-est-moldova-en.png"
+ },
+ {
+  "slug": "termene-fiscale-2-decembrie-2026-d394-saft-minivacanta",
+  "lang": "RO",
+  "title": "Termenele fiscale de la final de noiembrie s-au mutat pe azi, 2 decembrie. Ce declarații depun firmele",
+  "published_at": "2026-12-02T12:39:42.426034+00:00",
+  "file": "stories/termene-fiscale-2-decembrie-2026-d394-saft-minivacanta.png"
+ },
+ {
+  "slug": "termene-fiscale-2-decembrie-2026-d394-saft-minivacanta-en",
+  "lang": "EN",
+  "title": "Tax deadlines from the end of November have moved to today, December 2. What returns businesses must file",
+  "published_at": "2026-12-02T12:39:42.426034+00:00",
+  "file": "stories/termene-fiscale-2-decembrie-2026-d394-saft-minivacanta-en.png"
+ },
+ {
+  "slug": "skyy-network-drone-medlife-extindere-bucuresti-30-drone",
+  "lang": "RO",
+  "title": "Skyy Network, firma care transportă probe medicale cu drone pentru MedLife, se extinde spre București",
+  "published_at": "2026-12-02T12:37:42.745112+00:00",
+  "file": "stories/skyy-network-drone-medlife-extindere-bucuresti-30-drone.png"
+ },
+ {
+  "slug": "skyy-network-drone-medlife-extindere-bucuresti-30-drone-en",
+  "lang": "EN",
+  "title": "Skyy Network, the company transporting medical samples by drone for MedLife, expands toward Bucharest",
+  "published_at": "2026-12-02T12:37:42.745112+00:00",
+  "file": "stories/skyy-network-drone-medlife-extindere-bucuresti-30-drone-en.png"
+ },
+ {
+  "slug": "romania-fondatoare-dsrb-banca-aparare-securitate-rezilienta-birou-bucuresti",
+  "lang": "RO",
+  "title": "România e țară fondatoare a noii Bănci pentru Apărare, Securitate și Reziliență. Bucureștiul primește biroul regional",
+  "published_at": "2026-12-02T12:35:31.753082+00:00",
+  "file": "stories/romania-fondatoare-dsrb-banca-aparare-securitate-rezilienta-birou-bucuresti.png"
+ },
+ {
+  "slug": "romania-fondatoare-dsrb-banca-aparare-securitate-rezilienta-birou-bucuresti-en",
+  "lang": "EN",
+  "title": "Romania is a founding country of the new Defence, Security and Resilience Bank. Bucharest to host regional office",
+  "published_at": "2026-12-02T12:35:31.753082+00:00",
+  "file": "stories/romania-fondatoare-dsrb-banca-aparare-securitate-rezilienta-birou-bucuresti-en.png"
+ },
+ {
+  "slug": "anthropic-amana-antrenarea-urmatorului-model-sase-saptamani-amodei-legi",
+  "lang": "RO",
+  "title": "Anthropic amână cu cel puțin șase săptămâni antrenarea următorului model și cere legi care să încetinească AI de frontieră",
+  "published_at": "2026-12-02T12:33:18.096671+00:00",
+  "file": "stories/anthropic-amana-antrenarea-urmatorului-model-sase-saptamani-amodei-legi.png"
+ },
+ {
+  "slug": "anthropic-amana-antrenarea-urmatorului-model-sase-saptamani-amodei-legi-en",
+  "lang": "EN",
+  "title": "Anthropic delays training of next model by at least six weeks and calls for laws to slow frontier AI",
+  "published_at": "2026-12-02T12:33:18.096671+00:00",
+  "file": "stories/anthropic-amana-antrenarea-urmatorului-model-sase-saptamani-amodei-legi-en.png"
+ },
+ {
+  "slug": "regiunea-centru-granturi-digitalizare-imm-15000-200000-euro-depunere",
+  "lang": "RO",
+  "title": "Regiunea Centru: de azi se depun cererile pentru granturi de digitalizare de 15.000–200.000 de euro",
+  "published_at": "2026-12-02T12:31:47.687108+00:00",
+  "file": "stories/regiunea-centru-granturi-digitalizare-imm-15000-200000-euro-depunere.png"
+ },
+ {
+  "slug": "regiunea-centru-granturi-digitalizare-imm-15000-200000-euro-depunere-en",
+  "lang": "EN",
+  "title": "Central Region: applications open today for digitalization grants of 15,000 to 200,000 euros",
+  "published_at": "2026-12-02T12:31:47.687108+00:00",
+  "file": "stories/regiunea-centru-granturi-digitalizare-imm-15000-200000-euro-depunere-en.png"
+ },
+ {
+  "slug": "pnrr-cererea-6-aprobata-partial-23-jaloane-neindeplinite",
+  "lang": "RO",
+  "title": "PNRR: Comisia aprobă doar parțial ultima cerere de plată. 23 de obiective, inclusiv reforma ANAF, nu sunt îndeplinite",
+  "published_at": "2026-12-02T12:29:44.211783+00:00",
+  "file": "stories/pnrr-cererea-6-aprobata-partial-23-jaloane-neindeplinite.png"
+ },
+ {
+  "slug": "pnrr-cererea-6-aprobata-partial-23-jaloane-neindeplinite-en",
+  "lang": "EN",
+  "title": "PNRR: Commission only partially approves final payment request. 23 objectives, including ANAF reform, not met",
+  "published_at": "2026-12-02T12:29:44.211783+00:00",
+  "file": "stories/pnrr-cererea-6-aprobata-partial-23-jaloane-neindeplinite-en.png"
+ },
+ {
+  "slug": "roboost-fond-de-fonduri-startup-imm-bei-fei-nazare",
+  "lang": "RO",
+  "title": "RoBOOST, fondul de fonduri pentru startup-uri și IMM-uri, avansează după discuțiile de la BEI",
+  "published_at": "2026-12-02T12:24:26.050152+00:00",
+  "file": "stories/roboost-fond-de-fonduri-startup-imm-bei-fei-nazare.png"
+ },
+ {
+  "slug": "roboost-fond-de-fonduri-startup-imm-bei-fei-nazare-en",
+  "lang": "EN",
+  "title": "RoBOOST, the fund of funds for startups and SMEs, advances after BEI talks",
+  "published_at": "2026-12-02T12:24:26.050152+00:00",
+  "file": "stories/roboost-fond-de-fonduri-startup-imm-bei-fei-nazare-en.png"
+ },
+ {
+  "slug": "parinti-dau-in-judecata-google-gemini-scoli-chromebook-consimtamant",
+  "lang": "RO",
+  "title": "Părinți din opt state americane dau în judecată Google ca să scoată Gemini din Chromebook-urile școlare",
+  "published_at": "2026-12-02T12:20:53.994699+00:00",
+  "file": "stories/parinti-dau-in-judecata-google-gemini-scoli-chromebook-consimtamant.png"
+ },
+ {
+  "slug": "parinti-dau-in-judecata-google-gemini-scoli-chromebook-consimtamant-en",
+  "lang": "EN",
+  "title": "Parents from eight US states sue Google to remove Gemini from school Chromebooks",
+  "published_at": "2026-12-02T12:20:53.994699+00:00",
+  "file": "stories/parinti-dau-in-judecata-google-gemini-scoli-chromebook-consimtamant-en.png"
+ },
+ {
+  "slug": "openai-runda-20-miliarde-evaluare-1-25-trilioane-cash-burn-45-miliarde",
+  "lang": "RO",
+  "title": "OpenAI nu reușește să închidă runda de 20 de miliarde de dolari la o evaluare de 1,25 trilioane și ar urma să ardă 45 de miliarde cash în 2026",
+  "published_at": "2026-12-02T12:13:58.724497+00:00",
+  "file": "stories/openai-runda-20-miliarde-evaluare-1-25-trilioane-cash-burn-45-miliarde.png"
+ },
+ {
+  "slug": "openai-runda-20-miliarde-evaluare-1-25-trilioane-cash-burn-45-miliarde-en",
+  "lang": "EN",
+  "title": "OpenAI struggles to close $20 billion funding round at $1.25 trillion valuation and is expected to burn $45 billion in cash in 2026",
+  "published_at": "2026-12-02T12:13:58.724497+00:00",
+  "file": "stories/openai-runda-20-miliarde-evaluare-1-25-trilioane-cash-burn-45-miliarde-en.png"
+ },
+ {
+  "slug": "aws-greenlight-reguli-agenti-ai-automated-reasoning",
+  "lang": "RO",
+  "title": "AWS Greenlight transformă regulile firmei în logică matematică și blochează acțiunile agenților AI care le încalcă",
+  "published_at": "2026-12-02T12:12:05.160124+00:00",
+  "file": "stories/aws-greenlight-reguli-agenti-ai-automated-reasoning.png"
+ },
+ {
+  "slug": "aws-greenlight-reguli-agenti-ai-automated-reasoning-en",
+  "lang": "EN",
+  "title": "AWS Greenlight turns company rules into mathematical logic and blocks AI agents from violating them",
+  "published_at": "2026-12-02T12:12:05.160124+00:00",
+  "file": "stories/aws-greenlight-reguli-agenti-ai-automated-reasoning-en.png"
+ },
+ {
+  "slug": "amazon-ergo-model-open-weight-1-1-trilioane-parametri-trainium3sr",
+  "lang": "RO",
+  "title": "Amazon lansează Ergo, un model AI open-weight de 1,1 trilioane de parametri, și un cip care îl face de cinci ori mai rapid",
+  "published_at": "2026-12-02T12:10:11.723412+00:00",
+  "file": "stories/amazon-ergo-model-open-weight-1-1-trilioane-parametri-trainium3sr.png"
+ },
+ {
+  "slug": "amazon-ergo-model-open-weight-1-1-trilioane-parametri-trainium3sr-en",
+  "lang": "EN",
+  "title": "Amazon launches Ergo, a 1.1 trillion-parameter open-weight AI model, and a chip that makes it five times faster",
+  "published_at": "2026-12-02T12:10:11.723412+00:00",
+  "file": "stories/amazon-ergo-model-open-weight-1-1-trilioane-parametri-trainium3sr-en.png"
+ },
+ {
+  "slug": "nvidia-kyber-galaxy-spacex-centre-de-date-orbita-nemotron-4",
+  "lang": "RO",
+  "title": "Nvidia și SpaceX lansează Kyber Galaxy, un rack AI cu 72 de GPU-uri pentru centre de date pe orbită",
+  "published_at": "2026-12-02T12:06:17.234114+00:00",
+  "file": "stories/nvidia-kyber-galaxy-spacex-centre-de-date-orbita-nemotron-4.png"
+ },
+ {
+  "slug": "nvidia-kyber-galaxy-spacex-centre-de-date-orbita-nemotron-4-en",
+  "lang": "EN",
+  "title": "Nvidia and SpaceX launch Kyber Galaxy, a 72-GPU AI rack for orbital data centers",
+  "published_at": "2026-12-02T12:06:17.234114+00:00",
+  "file": "stories/nvidia-kyber-galaxy-spacex-centre-de-date-orbita-nemotron-4-en.png"
+ },
+ {
+  "slug": "ford-opreste-productia-germania-koln-2028-craiova-spania",
+  "lang": "RO",
+  "title": "Ford oprește producția de mașini în Germania din 2028 și mizează pe Craiova și Spania",
+  "published_at": "2026-12-02T11:59:00.701782+00:00",
+  "file": "stories/ford-opreste-productia-germania-koln-2028-craiova-spania.png"
+ },
+ {
+  "slug": "ford-opreste-productia-germania-koln-2028-craiova-spania-en",
+  "lang": "EN",
+  "title": "Ford to stop car production in Germany from 2028 and focus on Craiova and Spain",
+  "published_at": "2026-12-02T11:59:00.701782+00:00",
+  "file": "stories/ford-opreste-productia-germania-koln-2028-craiova-spania-en.png"
+ },
+ {
+  "slug": "warren-buffett-a-murit-96-ani-berkshire-hathaway-en",
+  "lang": "EN",
+  "title": "Warren Buffett dies at 96. Berkshire Hathaway moves forward with Greg Abel and Howard Buffett",
+  "published_at": "2026-12-02T11:42:57.144642+00:00",
+  "file": "stories/warren-buffett-a-murit-96-ani-berkshire-hathaway-en.png"
+ },
+ {
+  "slug": "warren-buffett-a-murit-96-ani-berkshire-hathaway",
+  "lang": "RO",
+  "title": "A murit Warren Buffett, la 96 de ani. Berkshire Hathaway merge mai departe cu Greg Abel și Howard Buffett",
+  "published_at": "2026-12-02T11:42:57.144642+00:00",
+  "file": "stories/warren-buffett-a-murit-96-ani-berkshire-hathaway.png"
+ },
+ {
+  "slug": "uber-sfantu-gheorghe-40-orase-romania",
+  "lang": "RO",
+  "title": "Uber ajunge la Sfântu Gheorghe, al 40-lea oraș din România. Bolt intră la Onești",
+  "published_at": "2026-12-02T11:37:43.514908+00:00",
+  "file": "stories/uber-sfantu-gheorghe-40-orase-romania.png"
+ },
+ {
+  "slug": "uber-sfantu-gheorghe-40-orase-romania-en",
+  "lang": "EN",
+  "title": "Uber arrives in Sfântu Gheorghe, its 40th city in Romania. Bolt enters Onești",
+  "published_at": "2026-12-02T11:37:43.514908+00:00",
+  "file": "stories/uber-sfantu-gheorghe-40-orase-romania-en.png"
+ },
+ {
+  "slug": "metawealth-bess-dumbrava-12-cumparatori-starcharge-10-milioane",
+  "lang": "RO",
+  "title": "Parcurile de baterii din România atrag cumpărători: MetaWealth are 12 interesați pentru proiectul de la Dumbrava",
+  "published_at": "2026-12-02T09:02:03.630955+00:00",
+  "file": "stories/metawealth-bess-dumbrava-12-cumparatori-starcharge-10-milioane.png"
+ },
+ {
+  "slug": "metawealth-bess-dumbrava-12-cumparatori-starcharge-10-milioane-en",
+  "lang": "EN",
+  "title": "Romania's battery parks attract buyers: MetaWealth has 12 interested parties for Dumbrava project",
+  "published_at": "2026-12-02T09:02:03.630955+00:00",
+  "file": "stories/metawealth-bess-dumbrava-12-cumparatori-starcharge-10-milioane-en.png"
+ },
+ {
+  "slug": "dnsc-avertizare-credentiale-parole-tokenuri-2fa",
+  "lang": "RO",
+  "title": "DNSC: parolele, tokenurile și ecusoanele sunt „cheile” infrastructurii. Pierzi una, poți pierde tot accesul",
+  "published_at": "2026-12-02T09:01:15.844641+00:00",
+  "file": "stories/dnsc-avertizare-credentiale-parole-tokenuri-2fa.png"
+ },
+ {
+  "slug": "dnsc-avertizare-credentiale-parole-tokenuri-2fa-en",
+  "lang": "EN",
+  "title": "DNSC: Passwords, tokens and badges are the “keys” to infrastructure. Lose one and you could lose all access",
+  "published_at": "2026-12-02T09:01:15.844641+00:00",
+  "file": "stories/dnsc-avertizare-credentiale-parole-tokenuri-2fa-en.png"
+ },
+ {
+  "slug": "anre-contoare-inteligente-3-35-milioane-2028",
+  "lang": "RO",
+  "title": "Peste 3,35 milioane de locuințe primesc contoare inteligente până la finalul lui 2028. ANRE a actualizat calendarul",
+  "published_at": "2026-12-02T09:00:21.319395+00:00",
+  "file": "stories/anre-contoare-inteligente-3-35-milioane-2028.png"
+ },
+ {
+  "slug": "anre-contoare-inteligente-3-35-milioane-2028-en",
+  "lang": "EN",
+  "title": "More than 3.35 million homes to receive smart meters by the end of 2028. ANRE updates timetable",
+  "published_at": "2026-12-02T09:00:21.319395+00:00",
+  "file": "stories/anre-contoare-inteligente-3-35-milioane-2028-en.png"
+ },
+ {
+  "slug": "nvidia-opreste-livrari-servere-ai-asia-de-sud-est",
+  "lang": "RO",
+  "title": "Nvidia oprește livrările de servere AI în Singapore, Malaezia, Thailanda și Indonezia, după noile reguli de export ale SUA",
+  "published_at": "2026-12-02T08:59:30.80921+00:00",
+  "file": "stories/nvidia-opreste-livrari-servere-ai-asia-de-sud-est.png"
+ },
+ {
+  "slug": "nvidia-opreste-livrari-servere-ai-asia-de-sud-est-en",
+  "lang": "EN",
+  "title": "Nvidia halts AI server shipments to Singapore, Malaysia, Thailand and Indonesia after new US export rules",
+  "published_at": "2026-12-02T08:59:30.80921+00:00",
+  "file": "stories/nvidia-opreste-livrari-servere-ai-asia-de-sud-est-en.png"
+ },
+ {
+  "slug": "mersul-autobuzelor-arr-platforma-curse-interjudetene",
+  "lang": "RO",
+  "title": "După Mersul trenurilor, avem și Mersul autobuzelor: ARR pune online toate cursele interjudețene",
+  "published_at": "2026-12-02T08:57:24.708493+00:00",
+  "file": "stories/mersul-autobuzelor-arr-platforma-curse-interjudetene.png"
+ },
+ {
+  "slug": "mersul-autobuzelor-arr-platforma-curse-interjudetene-en",
+  "lang": "EN",
+  "title": "After Mersul trenurilor, now Mersul autobuzelor: ARR puts all intercounty services online",
+  "published_at": "2026-12-02T08:57:24.708493+00:00",
+  "file": "stories/mersul-autobuzelor-arr-platforma-curse-interjudetene-en.png"
+ },
+ {
+  "slug": "start-up-nation-2026-cursuri-prelungite-30-decembrie",
+  "lang": "RO",
+  "title": "Start-Up Nation 2026: înscrierile la cursurile gratuite, prelungite până pe 30 decembrie. Mai sunt circa 9.000 de locuri",
+  "published_at": "2026-12-02T08:56:10.154915+00:00",
+  "file": "stories/start-up-nation-2026-cursuri-prelungite-30-decembrie.png"
+ },
+ {
+  "slug": "start-up-nation-2026-cursuri-prelungite-30-decembrie-en",
+  "lang": "EN",
+  "title": "Start-Up Nation 2026: Registration for free courses extended until December 30. Around 9,000 places remain",
+  "published_at": "2026-12-02T08:56:10.154915+00:00",
+  "file": "stories/start-up-nation-2026-cursuri-prelungite-30-decembrie-en.png"
+ },
+ {
+  "slug": "propunere-usr-impozit-dividende-10-la-suta-2030-en",
+  "lang": "EN",
+  "title": "Bill proposes returning dividend tax to 10% by 2030 in three steps",
+  "published_at": "2026-12-02T08:32:02.089966+00:00",
+  "file": "stories/propunere-usr-impozit-dividende-10-la-suta-2030-en.png"
+ },
+ {
+  "slug": "propunere-usr-impozit-dividende-10-la-suta-2030",
+  "lang": "RO",
+  "title": "Un proiect de lege propune revenirea impozitului pe dividende la 10% până în 2030, în trei pași",
+  "published_at": "2026-12-02T08:32:02.089966+00:00",
+  "file": "stories/propunere-usr-impozit-dividende-10-la-suta-2030.png"
+ },
+ {
+  "slug": "ordin-anaf-firme-inactive-fiscal-blocaj-onrc-en",
+  "lang": "EN",
+  "title": "ANAF will no longer declare companies inactive over delays at Registrul Comerțului. What documents must be filed",
+  "published_at": "2026-12-02T08:30:57.882798+00:00",
+  "file": "stories/ordin-anaf-firme-inactive-fiscal-blocaj-onrc-en.png"
+ },
+ {
+  "slug": "ordin-anaf-firme-inactive-fiscal-blocaj-onrc",
+  "lang": "RO",
+  "title": "ANAF nu mai declară inactive firmele blocate de întârzierile de la Registrul Comerțului. Ce acte trebuie depuse",
+  "published_at": "2026-12-02T08:30:57.882798+00:00",
+  "file": "stories/ordin-anaf-firme-inactive-fiscal-blocaj-onrc.png"
+ },
+ {
+  "slug": "eurowind-energy-turbine-galati-constanta-138-mw",
+  "lang": "RO",
+  "title": "Eurowind Energy începe montajul turbinelor la două parcuri eoliene din Galați și Constanța. Trei proiecte, 138 MW",
+  "published_at": "2026-12-02T08:22:29.954161+00:00",
+  "file": "stories/eurowind-energy-turbine-galati-constanta-138-mw.png"
+ },
+ {
+  "slug": "eurowind-energy-turbine-galati-constanta-138-mw-en",
+  "lang": "EN",
+  "title": "Eurowind Energy begins turbine installation at two wind farms in Galați and Constanța. Three projects, 138 MW",
+  "published_at": "2026-12-02T08:22:29.954161+00:00",
+  "file": "stories/eurowind-energy-turbine-galati-constanta-138-mw-en.png"
+ },
+ {
+  "slug": "sp-nvidia-rating-aa-supraveghere-retrogradare-guvernanta-en",
+  "lang": "EN",
+  "title": "S&P puts Nvidia's AA rating on watch for downgrade after Jensen Huang's return",
+  "published_at": "2026-12-02T08:20:38.849931+00:00",
+  "file": "stories/sp-nvidia-rating-aa-supraveghere-retrogradare-guvernanta-en.png"
+ },
+ {
+  "slug": "sp-nvidia-rating-aa-supraveghere-retrogradare-guvernanta",
+  "lang": "RO",
+  "title": "S&P pune ratingul AA al Nvidia sub supraveghere pentru retrogradare, după revenirea lui Jensen Huang",
+  "published_at": "2026-12-02T08:20:38.849931+00:00",
+  "file": "stories/sp-nvidia-rating-aa-supraveghere-retrogradare-guvernanta.png"
+ },
+ {
+  "slug": "huawei-studiu-romani-miscare-smartwatch-2026",
+  "lang": "RO",
+  "title": "Românii vor să facă mai multă mișcare, dar sunt pe ultimul loc în Europa la șapte din 12 tipuri de exerciții",
+  "published_at": "2026-12-02T08:19:39.237325+00:00",
+  "file": "stories/huawei-studiu-romani-miscare-smartwatch-2026.png"
+ },
+ {
+  "slug": "huawei-studiu-romani-miscare-smartwatch-2026-en",
+  "lang": "EN",
+  "title": "Romanians want to exercise more, but rank last in Europe in seven of 12 exercise categories",
+  "published_at": "2026-12-02T08:19:39.237325+00:00",
+  "file": "stories/huawei-studiu-romani-miscare-smartwatch-2026-en.png"
+ },
+ {
+  "slug": "x-control-parental-adolescenti-13-17-ani-en",
+  "lang": "EN",
+  "title": "X introduces first parental controls: time limits, follower approval and word filters for teenagers",
+  "published_at": "2026-12-02T08:17:13.600607+00:00",
+  "file": "stories/x-control-parental-adolescenti-13-17-ani-en.png"
+ },
+ {
+  "slug": "x-control-parental-adolescenti-13-17-ani",
+  "lang": "RO",
+  "title": "X introduce primele funcții de control parental: limită de timp, aprobarea urmăritorilor și filtre de cuvinte pentru adolescenți",
+  "published_at": "2026-12-02T08:17:13.600607+00:00",
+  "file": "stories/x-control-parental-adolescenti-13-17-ani.png"
+ },
+ {
+  "slug": "buletin-electronic-consulate-diaspora-2-decembrie-en",
+  "lang": "EN",
+  "title": "Romanians abroad can apply for electronic identity cards at consulates from December 2. First phase limited to those domiciled in Romania",
+  "published_at": "2026-12-02T08:15:14.563041+00:00",
+  "file": "stories/buletin-electronic-consulate-diaspora-2-decembrie-en.png"
+ },
+ {
+  "slug": "buletin-electronic-consulate-diaspora-2-decembrie",
+  "lang": "RO",
+  "title": "Românii din străinătate pot cere buletinul electronic la consulate din 2 decembrie. Prima etapă, doar pentru cei cu domiciliul în țară",
+  "published_at": "2026-12-02T08:15:14.563041+00:00",
+  "file": "stories/buletin-electronic-consulate-diaspora-2-decembrie.png"
+ },
+ {
+  "slug": "orange-master-securitate-cibernetica-politehnica-soc-juniori-en",
+  "lang": "EN",
+  "title": "Students in a new Politehnica master's program build their own security operations center with Orange",
+  "published_at": "2026-12-02T08:12:24.667015+00:00",
+  "file": "stories/orange-master-securitate-cibernetica-politehnica-soc-juniori-en.png"
+ },
+ {
+  "slug": "orange-master-securitate-cibernetica-politehnica-soc-juniori",
+  "lang": "RO",
+  "title": "Studenții unui master nou de la Politehnica își construiesc propriul centru de operațiuni de securitate, cu Orange",
+  "published_at": "2026-12-02T08:12:24.667015+00:00",
+  "file": "stories/orange-master-securitate-cibernetica-politehnica-soc-juniori.png"
+ },
+ {
+  "slug": "otopeni-sistem-bagaje-plecari-196-milioane-lei-en",
+  "lang": "EN",
+  "title": "Aeroportul Otopeni to completely overhaul its departures baggage system under contract worth about 196 million lei",
+  "published_at": "2026-12-02T08:10:27.242348+00:00",
+  "file": "stories/otopeni-sistem-bagaje-plecari-196-milioane-lei-en.png"
+ },
+ {
+  "slug": "otopeni-sistem-bagaje-plecari-196-milioane-lei",
+  "lang": "RO",
+  "title": "Aeroportul Otopeni își reface complet sistemul de bagaje de la plecări, într-un contract de circa 196 de milioane de lei",
+  "published_at": "2026-12-02T08:10:27.242348+00:00",
+  "file": "stories/otopeni-sistem-bagaje-plecari-196-milioane-lei.png"
+ },
+ {
+  "slug": "afm-stocare-energie-56944-cereri-803-milioane-lei-en",
+  "lang": "EN",
+  "title": "AFM home battery program: 56,944 applications seek 803 million lei, twice the budget",
+  "published_at": "2026-12-02T08:06:37.423547+00:00",
+  "file": "stories/afm-stocare-energie-56944-cereri-803-milioane-lei-en.png"
+ },
+ {
+  "slug": "afm-stocare-energie-56944-cereri-803-milioane-lei",
+  "lang": "RO",
+  "title": "Programul AFM pentru baterii acasă: 56.944 de cereri și 803 milioane de lei solicitați, dublu față de buget",
+  "published_at": "2026-12-02T08:06:37.423547+00:00",
+  "file": "stories/afm-stocare-energie-56944-cereri-803-milioane-lei.png"
+ },
+ {
+  "slug": "octavian-ichim-schwarz-digits-florin-popa-orange-atac-27-de-secunde",
+  "lang": "RO",
+  "title": "Octavian Ichim (Schwarz Digits) și Florin Popa (Orange Business): un atacator ajunge în infrastructura ta în 27 de secunde",
+  "published_at": "2026-12-02T07:52:36.859152+00:00",
+  "file": "stories/octavian-ichim-schwarz-digits-florin-popa-orange-atac-27-de-secunde.png"
+ },
+ {
+  "slug": "octavian-ichim-schwarz-digits-florin-popa-orange-atac-27-de-secunde-en",
+  "lang": "EN",
+  "title": "Octavian Ichim (Schwarz Digits) and Florin Popa (Orange Business): an attacker can reach your infrastructure in 27 seconds",
+  "published_at": "2026-12-02T07:52:36.859152+00:00",
+  "file": "stories/octavian-ichim-schwarz-digits-florin-popa-orange-atac-27-de-secunde-en.png"
+ },
+ {
+  "slug": "elo-digital-viva-telecom-digitalizarea-incepe-cu-analiza-proceselor",
+  "lang": "RO",
+  "title": "ELO Digital Office și Viva Telecom: digitalizarea începe cu analiza proceselor, nu cu cumpărarea soluției",
+  "published_at": "2026-12-02T07:52:20.072618+00:00",
+  "file": "stories/elo-digital-viva-telecom-digitalizarea-incepe-cu-analiza-proceselor.png"
+ },
+ {
+  "slug": "elo-digital-viva-telecom-digitalizarea-incepe-cu-analiza-proceselor-en",
+  "lang": "EN",
+  "title": "ELO Digital Office and Viva Telecom: digitalization starts with process analysis, not buying a solution",
+  "published_at": "2026-12-02T07:52:20.072618+00:00",
+  "file": "stories/elo-digital-viva-telecom-digitalizarea-incepe-cu-analiza-proceselor-en.png"
+ },
+ {
+  "slug": "luminite-craciun-priza-smart-cat-costa-sezonul",
+  "lang": "RO",
+  "title": "Luminițe de Crăciun cu priză smart: cât costă un sezon întreg și cât economisește un program orar",
+  "published_at": "2026-12-02T07:00:00+00:00",
+  "file": "stories/luminite-craciun-priza-smart-cat-costa-sezonul.png"
+ },
+ {
   "slug": "baterii-afm-cerere-dubla-cum-se-decide-cine-primeste-15000-lei",
   "lang": "RO",
   "title": "Baterii acasă prin AFM: cererea e dublă față de buget. Cum se decide cine primește cei 15.000 de lei",
@@ -343,13 +973,6 @@
   "file": "stories/outcome1-putinica-1-milion-euro-catalyst-agenti-ai.png"
  },
  {
-  "slug": "bucharest-smart-traffic-lights-92-intersections",
-  "lang": "EN",
-  "title": "Bucharest's smart traffic lights: 92 intersections, 190 million lei and funding that has to be found from scratch",
-  "published_at": "2026-11-25T10:27:21.312343+00:00",
-  "file": "stories/bucharest-smart-traffic-lights-92-intersections.png"
- },
- {
   "slug": "tokyo-named-smart-city-of-2026-barcelona",
   "lang": "EN",
   "title": "Tokyo named \"Smart City of 2026\" in Barcelona for a strategy built around its residents",
@@ -511,13 +1134,6 @@
   "file": "stories/google-home-chei-wallet-aliro-agenti-ai-automatizari.png"
  },
  {
-  "slug": "bucuresti-semaforizare-inteligenta-92-intersectii-190-milioane-lei",
-  "lang": "RO",
-  "title": "Semafoarele inteligente din București: 92 de intersecții, 190 de milioane de lei și o finanțare care trebuie găsită de la zero",
-  "published_at": "2026-11-25T10:27:21.312343+00:00",
-  "file": "stories/bucuresti-semaforizare-inteligenta-92-intersectii-190-milioane-lei.png"
- },
- {
   "slug": "arsc-1576-proiecte-smart-city-13-miliarde-euro-fragmentare",
   "lang": "RO",
   "title": "România are 1.576 de proiecte smart city și smart village, de peste 13 miliarde de euro. Problema e că nu vorbesc între ele",
@@ -621,6 +1237,20 @@
   "title": "Iași pornește, după peste zece ani, semafoarele inteligente cumpărate cu 20 de milioane de euro",
   "published_at": "2026-11-25T10:27:21.312343+00:00",
   "file": "stories/iasi-semafoare-inteligente-podu-ros-dimitrie-cantemir.png"
+ },
+ {
+  "slug": "bucuresti-semaforizare-inteligenta-92-intersectii-190-milioane-lei",
+  "lang": "RO",
+  "title": "Semafoarele inteligente din București: 92 de intersecții, 190 de milioane de lei și o finanțare care trebuie găsită de la zero",
+  "published_at": "2026-11-25T10:27:21.312343+00:00",
+  "file": "stories/bucuresti-semaforizare-inteligenta-92-intersectii-190-milioane-lei.png"
+ },
+ {
+  "slug": "bucharest-smart-traffic-lights-92-intersections",
+  "lang": "EN",
+  "title": "Bucharest's smart traffic lights: 92 intersections, 190 million lei and funding that must be secured from scratch",
+  "published_at": "2026-11-25T10:27:21.312343+00:00",
+  "file": "stories/bucharest-smart-traffic-lights-92-intersections.png"
  },
  {
   "slug": "actiuni-anthropic-sub-pretul-ipo-83-dolari",
@@ -889,18 +1519,18 @@
   "file": "stories/optimizely-atac-178-organizatii.png"
  },
  {
-  "slug": "ai-act-december-2-bans-labelling",
-  "lang": "EN",
-  "title": "AI Act: two new bans and a duty to label AI-generated content apply from December 2",
-  "published_at": "2026-11-24T18:52:35.329454+00:00",
-  "file": "stories/ai-act-december-2-bans-labelling.png"
- },
- {
   "slug": "ai-act-2-decembrie-interdictii-marcare",
   "lang": "RO",
   "title": "AI Act: de pe 2 decembrie intră în vigoare două interdicții noi și obligația de a marca conținutul generat de AI",
   "published_at": "2026-11-24T18:52:35.329454+00:00",
   "file": "stories/ai-act-2-decembrie-interdictii-marcare.png"
+ },
+ {
+  "slug": "ai-act-december-2-bans-labelling",
+  "lang": "EN",
+  "title": "AI Act: Two new bans and an obligation to mark AI-generated content take effect on 2 December",
+  "published_at": "2026-11-24T18:52:35.329454+00:00",
+  "file": "stories/ai-act-december-2-bans-labelling.png"
  },
  {
   "slug": "google-gemini-4-hydrogen-launch",
