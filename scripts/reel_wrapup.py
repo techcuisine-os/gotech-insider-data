@@ -142,7 +142,7 @@ def article_image(s, tmp):
     p.write_bytes(raw)
     return p
 
-CUVINTE = {'ANAF', 'SEAP', 'ANCOM', 'NATO', 'SAP', 'OPEC', 'FIFA', 'UNESCO', 'AROBS', 'NASA', 'ANPC', 'ANRE', 'UNICEF', 'CERN', 'CEC'}  # acronime citite ca un cuvânt
+CUVINTE = {'ANAF', 'SEAP', 'ANCOM', 'NATO', 'SAP', 'OPEC', 'FIFA', 'UNESCO', 'AROBS', 'NASA', 'ANPC', 'UNICEF', 'CERN', 'CEC'}  # acronime citite ca un cuvânt
 
 
 def num_en(n):
