@@ -1,6 +1,10 @@
 name: Wrap-up video zilnic
 on:
-  # fără program automat: din 3 decembrie 2026 wrap-up-ul se produce în sesiunea Claude (mai rapid); workflow-ul rămâne doar ca rezervă, pornit manual
+  schedule:
+    # gata în jur de 18:00 (generarea durează ~25 min); GitHub întârzie uneori jobul programat, așa că mai încercăm
+    # la 18:00 și 18:30; scriptul generează la prima rulare de după 17:30 și sare peste celelalte (fișierul există deja)
+    - cron: '31 15 * * 1-5'      # 17:31 ora României (iarna, UTC+2)
+    - cron: '1,31 16 * * 1-5'    # 18:01 și 18:31, rezervă
   workflow_dispatch:
     inputs:
       day:

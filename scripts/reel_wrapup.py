@@ -588,9 +588,9 @@ if __name__ == '__main__':
     args = sys.argv[1:]
     now = dt.datetime.now(TZ)
     DAY = dt.date.fromisoformat(args[args.index('--day') + 1]) if '--day' in args else now.date()
-    if '--day' not in args and '--now' not in args and os.environ.get('GITHUB_EVENT_NAME') == 'schedule' and not (17 <= now.hour <= 19):
-        # GitHub pornește jobul programat cu întârzieri mari; acceptăm orice rulare între 17:00 și 19:59 (ora României)
-        print(f'Ora locală e {now:%H:%M}; wrap-up-ul se generează între 17:00 și 20:00 (ora României).'); sys.exit(0)
+    if '--day' not in args and '--now' not in args and os.environ.get('GITHUB_EVENT_NAME') == 'schedule' and not ((17, 30) <= (now.hour, now.minute) <= (19, 59)):
+        # GitHub pornește jobul programat cu întârzieri mari; acceptăm orice rulare între 17:30 și 19:59 (ora României)
+        print(f'Ora locală e {now:%H:%M}; wrap-up-ul se generează între 17:30 și 20:00 (ora României).'); sys.exit(0)
     OUT.mkdir(exist_ok=True)
     dest = OUT / f'wrapup-{DAY.isoformat()}.mp4'
     en_only = '--en-only' in args
