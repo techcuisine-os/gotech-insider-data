@@ -1,0 +1,37 @@
+name: firme-ro
+# Toate firmele din România (non-IT): bilanțuri MF + registru, activități și reprezentanți ONRC, direct în baza de date
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: 'Câte firme să trimită (0 = toate, pentru test pune 2000)'
+        required: false
+        default: '0'
+      skip:
+        description: 'Reluare: câte firme deja trimise să sară (0 = de la început)'
+        required: false
+        default: '0'
+      t0:
+        description: 'Reluare: ora de start a primei rulări (ISO), altfel gol'
+        required: false
+        default: ''
+  schedule:
+    - cron: '41 2 3 * *'
+permissions:
+  contents: read
+  id-token: write
+concurrency: firme-ro
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python scripts/firme_ro.py
+        env:
+          LIMIT: ${{ inputs.limit || '0' }}
+          SKIP: ${{ inputs.skip || '0' }}
+          T0: ${{ inputs.t0 || '' }}
+          BATCH: '400'

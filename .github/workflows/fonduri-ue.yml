@@ -1,0 +1,20 @@
+name: fonduri-ue
+# Fonduri europene: proiectele contractate (MFE, data.gov.ro), legate de firme, direct în baza de date
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 4 12 * *'
+permissions:
+  contents: read
+  id-token: write
+concurrency: fonduri-ue
+jobs:
+  eu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install openpyxl && python -u scripts/fonduri_ue.py

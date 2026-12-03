@@ -1,0 +1,21 @@
+name: contacts
+# Datele de contact generale (telefon, email) de pe site-ul oficial al firmelor, direct în baza de date.
+# Doar site-urile care afișează CUI-ul firmei; fiecare site se reverifică la 90 de zile.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '29 3 * * *'
+permissions:
+  contents: read
+  id-token: write
+concurrency: contacts
+jobs:
+  contacts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -u scripts/contacts.py

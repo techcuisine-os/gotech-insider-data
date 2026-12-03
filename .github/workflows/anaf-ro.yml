@@ -1,0 +1,24 @@
+name: anaf-ro
+# Starea fiscală ANAF (activă/inactivă, TVA, e-Factura) pentru toate firmele. Se reia singur de unde a rămas.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 1 * * *'
+permissions:
+  contents: read
+  id-token: write
+concurrency:
+  group: anaf-ro
+  cancel-in-progress: false
+jobs:
+  anaf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -u scripts/anaf_ro.py
+        env:
+          BUDGET_MIN: '320'

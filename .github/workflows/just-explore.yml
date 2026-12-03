@@ -1,0 +1,12 @@
+name: just-explore
+# Verificare manuală: API-ul portalului instanțelor (portalquery.just.ro), fără salvare
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  x:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u scripts/just_explore.py
