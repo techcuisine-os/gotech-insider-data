@@ -1,0 +1,138 @@
+{
+ "generated": "2026-11-30",
+ "years": [
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "files": [
+  {
+   "file": "part-000.json",
+   "sha": "dccbea6a24dd",
+   "rows": 2500
+  },
+  {
+   "file": "part-001.json",
+   "sha": "7a88192d8ccc",
+   "rows": 2500
+  },
+  {
+   "file": "part-002.json",
+   "sha": "0e0d2f7c1b86",
+   "rows": 2500
+  },
+  {
+   "file": "part-003.json",
+   "sha": "f0161b8a6efc",
+   "rows": 2500
+  },
+  {
+   "file": "part-004.json",
+   "sha": "48d19bf96148",
+   "rows": 2500
+  },
+  {
+   "file": "part-005.json",
+   "sha": "82911f3fc892",
+   "rows": 2500
+  },
+  {
+   "file": "part-006.json",
+   "sha": "899c9b55c8b7",
+   "rows": 2500
+  },
+  {
+   "file": "part-007.json",
+   "sha": "e403c45bded8",
+   "rows": 2500
+  },
+  {
+   "file": "part-008.json",
+   "sha": "fb94deb35bc9",
+   "rows": 2500
+  },
+  {
+   "file": "part-009.json",
+   "sha": "f195796286a3",
+   "rows": 2500
+  },
+  {
+   "file": "part-010.json",
+   "sha": "d8deb79d7056",
+   "rows": 2500
+  },
+  {
+   "file": "part-011.json",
+   "sha": "33916349b6e5",
+   "rows": 2500
+  },
+  {
+   "file": "part-012.json",
+   "sha": "e80373e23901",
+   "rows": 2500
+  },
+  {
+   "file": "part-013.json",
+   "sha": "56af369d88e1",
+   "rows": 2500
+  },
+  {
+   "file": "part-014.json",
+   "sha": "a98195b0e7e8",
+   "rows": 2500
+  },
+  {
+   "file": "part-015.json",
+   "sha": "5870a193568e",
+   "rows": 2500
+  },
+  {
+   "file": "part-016.json",
+   "sha": "2b868ff97683",
+   "rows": 2500
+  },
+  {
+   "file": "part-017.json",
+   "sha": "b5c00a306646",
+   "rows": 2500
+  },
+  {
+   "file": "part-018.json",
+   "sha": "f1a5c1bc887f",
+   "rows": 2500
+  },
+  {
+   "file": "part-019.json",
+   "sha": "27876a36296b",
+   "rows": 2500
+  },
+  {
+   "file": "part-020.json",
+   "sha": "c571bca735fd",
+   "rows": 2500
+  },
+  {
+   "file": "part-021.json",
+   "sha": "6a35185c5330",
+   "rows": 2500
+  },
+  {
+   "file": "part-022.json",
+   "sha": "a9cd7cba9a0e",
+   "rows": 2500
+  },
+  {
+   "file": "part-023.json",
+   "sha": "9c14d4e5185c",
+   "rows": 2500
+  },
+  {
+   "file": "part-024.json",
+   "sha": "8f326a8822b0",
+   "rows": 1235
+  }
+ ]
+}
