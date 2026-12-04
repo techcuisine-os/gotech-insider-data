@@ -329,18 +329,18 @@
   "file": "stories/amcham-plafon-plati-numerar-50000-lei-evaziune-en.png"
  },
  {
-  "slug": "platforme-digitale-uber-bolt-glovo-wolt-oug-pfa-8-ore-registru",
-  "lang": "RO",
-  "title": "Uber, Bolt, Glovo și Wolt, reguli noi: PFA limitate la 8 ore pe zi, registru al lucrătorilor și rezidență fiscală în România",
-  "published_at": "2026-12-03T12:29:56.454088+00:00",
-  "file": "stories/platforme-digitale-uber-bolt-glovo-wolt-oug-pfa-8-ore-registru.png"
- },
- {
   "slug": "platforme-digitale-uber-bolt-glovo-wolt-oug-pfa-8-ore-registru-en",
   "lang": "EN",
   "title": "Uber, Bolt, Glovo and Wolt face new rules: PFAs limited to 8 hours a day, worker register and tax residence in Romania",
   "published_at": "2026-12-03T12:29:56.454088+00:00",
   "file": "stories/platforme-digitale-uber-bolt-glovo-wolt-oug-pfa-8-ore-registru-en.png"
+ },
+ {
+  "slug": "platforme-digitale-uber-bolt-glovo-wolt-oug-pfa-8-ore-registru",
+  "lang": "RO",
+  "title": "Uber, Bolt, Glovo și Wolt, reguli noi: PFA limitate la 8 ore pe zi, registru al lucrătorilor și rezidență fiscală în România",
+  "published_at": "2026-12-03T12:29:56.454088+00:00",
+  "file": "stories/platforme-digitale-uber-bolt-glovo-wolt-oug-pfa-8-ore-registru.png"
  },
  {
   "slug": "comisia-europeana-meta-dsa-reclame-inselatoare-amenda-6-la-suta",
@@ -819,18 +819,18 @@
   "file": "stories/aws-greenlight-reguli-agenti-ai-automated-reasoning-en.png"
  },
  {
-  "slug": "amazon-ergo-model-open-weight-1-1-trilioane-parametri-trainium3sr",
-  "lang": "RO",
-  "title": "Amazon lansează Ergo, un model AI open-weight de 1,1 trilioane de parametri, și un cip care îl face de cinci ori mai rapid",
-  "published_at": "2026-12-02T12:10:11.723412+00:00",
-  "file": "stories/amazon-ergo-model-open-weight-1-1-trilioane-parametri-trainium3sr.png"
- },
- {
   "slug": "amazon-ergo-model-open-weight-1-1-trilioane-parametri-trainium3sr-en",
   "lang": "EN",
   "title": "Amazon launches Ergo, a 1.1 trillion-parameter open-weight AI model, and a chip that makes it five times faster",
   "published_at": "2026-12-02T12:10:11.723412+00:00",
   "file": "stories/amazon-ergo-model-open-weight-1-1-trilioane-parametri-trainium3sr-en.png"
+ },
+ {
+  "slug": "amazon-ergo-model-open-weight-1-1-trilioane-parametri-trainium3sr",
+  "lang": "RO",
+  "title": "Amazon lansează Ergo, un model AI open-weight de 1,1 trilioane de parametri, și un cip care îl face de cinci ori mai rapid",
+  "published_at": "2026-12-02T12:10:11.723412+00:00",
+  "file": "stories/amazon-ergo-model-open-weight-1-1-trilioane-parametri-trainium3sr.png"
  },
  {
   "slug": "nvidia-kyber-galaxy-spacex-centre-de-date-orbita-nemotron-4",
