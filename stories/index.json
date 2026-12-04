@@ -1,5 +1,285 @@
 [
  {
+  "slug": "cashclub-merchant-magazine-online-cost-per-vanzare",
+  "lang": "RO",
+  "title": "CashClub lansează Merchant: magazinele online se listează gratuit și plătesc doar pentru vânzările generate",
+  "published_at": "2026-12-04T06:38:49.520223+00:00",
+  "file": "stories/cashclub-merchant-magazine-online-cost-per-vanzare.png"
+ },
+ {
+  "slug": "cashclub-merchant-magazine-online-cost-per-vanzare-en",
+  "lang": "EN",
+  "title": "CashClub launches Merchant: online stores list for free and pay only for sales generated",
+  "published_at": "2026-12-04T06:38:49.520223+00:00",
+  "file": "stories/cashclub-merchant-magazine-online-cost-per-vanzare-en.png"
+ },
+ {
+  "slug": "amdaris-devine-insight-romania-bucuresti-timisoara",
+  "lang": "RO",
+  "title": "Amdaris devine Insight în România. Echipele de software din București și Timișoara trec sub brandul grupului american",
+  "published_at": "2026-12-04T06:37:17.682863+00:00",
+  "file": "stories/amdaris-devine-insight-romania-bucuresti-timisoara.png"
+ },
+ {
+  "slug": "amdaris-devine-insight-romania-bucuresti-timisoara-en",
+  "lang": "EN",
+  "title": "Amdaris becomes Insight in Romania. Software teams in Bucharest and Timișoara move under the US group's brand",
+  "published_at": "2026-12-04T06:37:17.682863+00:00",
+  "file": "stories/amdaris-devine-insight-romania-bucuresti-timisoara-en.png"
+ },
+ {
+  "slug": "bucuresti-semaforizare-inteligenta-contract-finantare-85-milioane-lei",
+  "lang": "RO",
+  "title": "București: Primăria a semnat contractul de finanțare pentru semafoarele inteligente din 92 de intersecții. 85 de milioane de lei vin din fonduri europene",
+  "published_at": "2026-12-04T06:35:02.590889+00:00",
+  "file": "stories/bucuresti-semaforizare-inteligenta-contract-finantare-85-milioane-lei.png"
+ },
+ {
+  "slug": "bucuresti-semaforizare-inteligenta-contract-finantare-85-milioane-lei-en",
+  "lang": "EN",
+  "title": "Bucharest: City Hall signs financing contract for smart traffic lights at 92 intersections. 85 million lei will come from EU funds",
+  "published_at": "2026-12-04T06:35:02.590889+00:00",
+  "file": "stories/bucuresti-semaforizare-inteligenta-contract-finantare-85-milioane-lei-en.png"
+ },
+ {
+  "slug": "energie-electrica-pzu-524-euro-mwh-3-decembrie-europa",
+  "lang": "RO",
+  "title": "Energia electrică s-a scumpit cu 67% într-o zi pe bursa din România, la 524 de euro pe MWh. Vârful de seară a trecut de 900 de euro",
+  "published_at": "2026-12-04T05:59:15.866401+00:00",
+  "file": "stories/energie-electrica-pzu-524-euro-mwh-3-decembrie-europa.png"
+ },
+ {
+  "slug": "energie-electrica-pzu-524-euro-mwh-3-decembrie-europa-en",
+  "lang": "EN",
+  "title": "Electricity prices on Romania's exchange jump 67% in one day to 524 euros per MWh. Evening peak exceeds 900 euros",
+  "published_at": "2026-12-04T05:59:15.866401+00:00",
+  "file": "stories/energie-electrica-pzu-524-euro-mwh-3-decembrie-europa-en.png"
+ },
+ {
+  "slug": "ppc-ore-smart-plus-tarif-dinamic-electrocasnice-cat-economisesti",
+  "lang": "RO",
+  "title": "Tariful dinamic PPC Ore Smart+, pe înțelesul tuturor: cât economisești dacă muți mașina de spălat vase noaptea",
+  "published_at": "2026-12-03T13:00:00+00:00",
+  "file": "stories/ppc-ore-smart-plus-tarif-dinamic-electrocasnice-cat-economisesti.png"
+ },
+ {
+  "slug": "perplexity-atac-ai-autonom-cairn-amazon-bedrock",
+  "lang": "RO",
+  "title": "Perplexity a respins un atac cibernetic condus de AI care încerca să-i preia contul Amazon Bedrock",
+  "published_at": "2026-12-03T12:38:32.187511+00:00",
+  "file": "stories/perplexity-atac-ai-autonom-cairn-amazon-bedrock.png"
+ },
+ {
+  "slug": "perplexity-atac-ai-autonom-cairn-amazon-bedrock-en",
+  "lang": "EN",
+  "title": "Perplexity thwarted an AI-driven cyberattack that attempted to take over its Amazon Bedrock account",
+  "published_at": "2026-12-03T12:38:32.187511+00:00",
+  "file": "stories/perplexity-atac-ai-autonom-cairn-amazon-bedrock-en.png"
+ },
+ {
+  "slug": "amcham-plafon-plati-numerar-50000-lei-evaziune",
+  "lang": "RO",
+  "title": "AmCham cere ca legea care ridică plafonul plăților în numerar la 50.000 de lei pe zi să nu fie promulgată",
+  "published_at": "2026-12-03T12:33:39.078473+00:00",
+  "file": "stories/amcham-plafon-plati-numerar-50000-lei-evaziune.png"
+ },
+ {
+  "slug": "amcham-plafon-plati-numerar-50000-lei-evaziune-en",
+  "lang": "EN",
+  "title": "AmCham calls for law raising daily cash payment limit to 50,000 lei not to be promulgated",
+  "published_at": "2026-12-03T12:33:39.078473+00:00",
+  "file": "stories/amcham-plafon-plati-numerar-50000-lei-evaziune-en.png"
+ },
+ {
+  "slug": "platforme-digitale-uber-bolt-glovo-wolt-oug-pfa-8-ore-registru",
+  "lang": "RO",
+  "title": "Uber, Bolt, Glovo și Wolt, reguli noi: PFA limitate la 8 ore pe zi, registru al lucrătorilor și rezidență fiscală în România",
+  "published_at": "2026-12-03T12:29:56.454088+00:00",
+  "file": "stories/platforme-digitale-uber-bolt-glovo-wolt-oug-pfa-8-ore-registru.png"
+ },
+ {
+  "slug": "platforme-digitale-uber-bolt-glovo-wolt-oug-pfa-8-ore-registru-en",
+  "lang": "EN",
+  "title": "Uber, Bolt, Glovo and Wolt face new rules: PFAs limited to 8 hours a day, worker register and tax residence in Romania",
+  "published_at": "2026-12-03T12:29:56.454088+00:00",
+  "file": "stories/platforme-digitale-uber-bolt-glovo-wolt-oug-pfa-8-ore-registru-en.png"
+ },
+ {
+  "slug": "comisia-europeana-meta-dsa-reclame-inselatoare-amenda-6-la-suta",
+  "lang": "RO",
+  "title": "Comisia Europeană: Meta a încălcat DSA pentru că nu i-a protejat pe utilizatorii Facebook și Instagram de reclamele înșelătoare",
+  "published_at": "2026-12-03T12:19:51.927176+00:00",
+  "file": "stories/comisia-europeana-meta-dsa-reclame-inselatoare-amenda-6-la-suta.png"
+ },
+ {
+  "slug": "comisia-europeana-meta-dsa-reclame-inselatoare-amenda-6-la-suta-en",
+  "lang": "EN",
+  "title": "European Commission: Meta breached DSA by failing to protect Facebook and Instagram users from deceptive ads",
+  "published_at": "2026-12-03T12:19:51.927176+00:00",
+  "file": "stories/comisia-europeana-meta-dsa-reclame-inselatoare-amenda-6-la-suta-en.png"
+ },
+ {
+  "slug": "nsa-criptare-post-cuantica-anthropic-openai-apple-google-microsoft",
+  "lang": "RO",
+  "title": "NSA cere trecerea urgentă la criptarea post-cuantică după descoperiri făcute cu modele AI. Anthropic, OpenAI, Apple și Google o susțin",
+  "published_at": "2026-12-03T12:16:42.602111+00:00",
+  "file": "stories/nsa-criptare-post-cuantica-anthropic-openai-apple-google-microsoft.png"
+ },
+ {
+  "slug": "nsa-criptare-post-cuantica-anthropic-openai-apple-google-microsoft-en",
+  "lang": "EN",
+  "title": "NSA calls for urgent shift to post-quantum encryption after discoveries made using AI models. Anthropic, OpenAI, Apple and Google back it",
+  "published_at": "2026-12-03T12:16:42.602111+00:00",
+  "file": "stories/nsa-criptare-post-cuantica-anthropic-openai-apple-google-microsoft-en.png"
+ },
+ {
+  "slug": "whatsapp-mesaje-programate-14-zile-offline",
+  "lang": "RO",
+  "title": "WhatsApp permite programarea mesajelor cu până la 14 zile înainte, chiar dacă telefonul e închis",
+  "published_at": "2026-12-03T09:01:39.227506+00:00",
+  "file": "stories/whatsapp-mesaje-programate-14-zile-offline.png"
+ },
+ {
+  "slug": "whatsapp-mesaje-programate-14-zile-offline-en",
+  "lang": "EN",
+  "title": "WhatsApp allows messages to be scheduled up to 14 days in advance, even if the phone is switched off",
+  "published_at": "2026-12-03T09:01:39.227506+00:00",
+  "file": "stories/whatsapp-mesaje-programate-14-zile-offline-en.png"
+ },
+ {
+  "slug": "florin-popa-orange-business-live-intelligence-53000-angajati-ai-zilnic",
+  "lang": "RO",
+  "title": "Florin Popa, Orange Business: 53.000 de angajați Orange folosesc zilnic platforma internă de AI, iar datele nu pleacă din Europa",
+  "published_at": "2026-12-03T09:00:00+00:00",
+  "file": "stories/florin-popa-orange-business-live-intelligence-53000-angajati-ai-zilnic.png"
+ },
+ {
+  "slug": "openai-aws-gpt-6-cyber-bedrock-25-milioane-credite",
+  "lang": "RO",
+  "title": "OpenAI și AWS aduc modelele de securitate cibernetică pe Bedrock și oferă 25 de milioane de dolari în credite",
+  "published_at": "2026-12-03T08:59:44.397666+00:00",
+  "file": "stories/openai-aws-gpt-6-cyber-bedrock-25-milioane-credite.png"
+ },
+ {
+  "slug": "openai-aws-gpt-6-cyber-bedrock-25-milioane-credite-en",
+  "lang": "EN",
+  "title": "OpenAI and AWS bring cybersecurity models to Bedrock and offer $25 million in credits",
+  "published_at": "2026-12-03T08:59:44.397666+00:00",
+  "file": "stories/openai-aws-gpt-6-cyber-bedrock-25-milioane-credite-en.png"
+ },
+ {
+  "slug": "jeff-dean-discovery-loop-runda-seed-1-2-miliarde",
+  "lang": "RO",
+  "title": "Discovery Loop, startup-ul lui Jeff Dean, strânge 1,2 miliarde de dolari, una dintre cele mai mari runde seed din istorie",
+  "published_at": "2026-12-03T08:57:14.21243+00:00",
+  "file": "stories/jeff-dean-discovery-loop-runda-seed-1-2-miliarde.png"
+ },
+ {
+  "slug": "jeff-dean-discovery-loop-runda-seed-1-2-miliarde-en",
+  "lang": "EN",
+  "title": "Jeff Dean's startup Discovery Loop raises $1.2 billion in one of the largest seed rounds in history",
+  "published_at": "2026-12-03T08:57:14.21243+00:00",
+  "file": "stories/jeff-dean-discovery-loop-runda-seed-1-2-miliarde-en.png"
+ },
+ {
+  "slug": "openai-dots-chatgpt-plus-europa-asistent-proactiv",
+  "lang": "RO",
+  "title": "OpenAI aduce Dots, asistentul proactiv din ChatGPT, pe abonamentul Plus de 20 de dolari, inclusiv în Europa",
+  "published_at": "2026-12-03T08:54:45.834036+00:00",
+  "file": "stories/openai-dots-chatgpt-plus-europa-asistent-proactiv.png"
+ },
+ {
+  "slug": "openai-dots-chatgpt-plus-europa-asistent-proactiv-en",
+  "lang": "EN",
+  "title": "OpenAI brings Dots, ChatGPT's proactive assistant, to the $20 Plus plan, including in Europe",
+  "published_at": "2026-12-03T08:54:45.834036+00:00",
+  "file": "stories/openai-dots-chatgpt-plus-europa-asistent-proactiv-en.png"
+ },
+ {
+  "slug": "tech-creators-airbus-asml-bmw-mistral-sap-siemens-ai-europa",
+  "lang": "RO",
+  "title": "Opt giganți europeni, de la Airbus și ASML la Mistral și SAP, își unesc forțele pentru AI la summitul de la Élysée",
+  "published_at": "2026-12-03T08:52:41.155104+00:00",
+  "file": "stories/tech-creators-airbus-asml-bmw-mistral-sap-siemens-ai-europa.png"
+ },
+ {
+  "slug": "tech-creators-airbus-asml-bmw-mistral-sap-siemens-ai-europa-en",
+  "lang": "EN",
+  "title": "Eight European giants, from Airbus and ASML to Mistral and SAP, join forces on AI at Élysée summit",
+  "published_at": "2026-12-03T08:52:41.155104+00:00",
+  "file": "stories/tech-creators-airbus-asml-bmw-mistral-sap-siemens-ai-europa-en.png"
+ },
+ {
+  "slug": "android-drop-decembrie-2026-tap-to-share-gemini-android-auto",
+  "lang": "RO",
+  "title": "Actualizarea Android din decembrie aduce Gemini în Android Auto și extinde Tap to share pe telefoane Xiaomi, Oppo și Motorola",
+  "published_at": "2026-12-03T08:47:47.467771+00:00",
+  "file": "stories/android-drop-decembrie-2026-tap-to-share-gemini-android-auto.png"
+ },
+ {
+  "slug": "android-drop-decembrie-2026-tap-to-share-gemini-android-auto-en",
+  "lang": "EN",
+  "title": "December Android update brings Gemini to Android Auto and expands Tap to share to Xiaomi, Oppo and Motorola phones",
+  "published_at": "2026-12-03T08:47:47.467771+00:00",
+  "file": "stories/android-drop-decembrie-2026-tap-to-share-gemini-android-auto-en.png"
+ },
+ {
+  "slug": "google-gemini-4-live-translate-70-limbi",
+  "lang": "RO",
+  "title": "Google lansează Gemini 4 Live: răspunde vocal de peste trei ori mai repede și traduce în timp real în peste 70 de limbi",
+  "published_at": "2026-12-03T08:45:02.18211+00:00",
+  "file": "stories/google-gemini-4-live-translate-70-limbi.png"
+ },
+ {
+  "slug": "google-gemini-4-live-translate-70-limbi-en",
+  "lang": "EN",
+  "title": "Google launches Gemini 4 Live: responds by voice more than three times faster and translates in real time in over 70 languages",
+  "published_at": "2026-12-03T08:45:02.18211+00:00",
+  "file": "stories/google-gemini-4-live-translate-70-limbi-en.png"
+ },
+ {
+  "slug": "nucleo-ventures-4-milioane-euro-14-startup-uri",
+  "lang": "RO",
+  "title": "Nucleo Ventures, fostul Fortech Ventures, a finanțat 14 startup-uri în șase luni, cu aproape 4 milioane de euro",
+  "published_at": "2026-12-03T08:41:20.465484+00:00",
+  "file": "stories/nucleo-ventures-4-milioane-euro-14-startup-uri.png"
+ },
+ {
+  "slug": "nucleo-ventures-4-milioane-euro-14-startup-uri-en",
+  "lang": "EN",
+  "title": "Nucleo Ventures, formerly Fortech Ventures, has funded 14 startups in six months with nearly 4 million euros",
+  "published_at": "2026-12-03T08:41:20.465484+00:00",
+  "file": "stories/nucleo-ventures-4-milioane-euro-14-startup-uri-en.png"
+ },
+ {
+  "slug": "nhs-cari-heart-ai-risc-infarct-10-ani",
+  "lang": "RO",
+  "title": "Sistemul de sănătate britanic adoptă un AI care prezice riscul de infarct cu până la zece ani înainte",
+  "published_at": "2026-12-03T08:39:40.906033+00:00",
+  "file": "stories/nhs-cari-heart-ai-risc-infarct-10-ani.png"
+ },
+ {
+  "slug": "nhs-cari-heart-ai-risc-infarct-10-ani-en",
+  "lang": "EN",
+  "title": "British health system adopts AI that predicts heart attack risk up to ten years in advance",
+  "published_at": "2026-12-03T08:39:40.906033+00:00",
+  "file": "stories/nhs-cari-heart-ai-risc-infarct-10-ani-en.png"
+ },
+ {
+  "slug": "atacuri-cibernetice-ai-raspundere-companii-reuters-next",
+  "lang": "RO",
+  "title": "Atacurile cibernetice făcute cu AI au compromis peste 100 de site-uri în câteva săptămâni. Cine plătește?",
+  "published_at": "2026-12-03T08:37:27.365605+00:00",
+  "file": "stories/atacuri-cibernetice-ai-raspundere-companii-reuters-next.png"
+ },
+ {
+  "slug": "atacuri-cibernetice-ai-raspundere-companii-reuters-next-en",
+  "lang": "EN",
+  "title": "AI-powered cyberattacks compromised more than 100 websites in a matter of weeks. Who pays?",
+  "published_at": "2026-12-03T08:37:27.365605+00:00",
+  "file": "stories/atacuri-cibernetice-ai-raspundere-companii-reuters-next-en.png"
+ },
+ {
   "slug": "samsung-robot-umanoid-ces-2027-fabrici",
   "lang": "RO",
   "title": "Samsung își va prezenta primul robot umanoid la CES 2027. Va lucra mai întâi la asamblarea telefoanelor",
