@@ -1,5 +1,243 @@
 [
  {
+  "slug": "gemini-for-home-alexa-plus-europa-cand-vorbesc-romaneste",
+  "lang": "RO",
+  "title": "Gemini for Home și Alexa+ au ajuns în mare parte din Europa. Româna nu e încă pe listă",
+  "published_at": "2026-12-04T13:00:00+00:00",
+  "file": "stories/gemini-for-home-alexa-plus-europa-cand-vorbesc-romaneste.png"
+ },
+ {
+  "slug": "microsoft-plecari-voluntare-60000-angajati-termen-9-decembrie",
+  "lang": "RO",
+  "title": "Microsoft: termenul pentru plecările voluntare oferite la 60.000 de angajați expiră pe 9 decembrie",
+  "published_at": "2026-12-04T10:54:54.162088+00:00",
+  "file": "stories/microsoft-plecari-voluntare-60000-angajati-termen-9-decembrie.png"
+ },
+ {
+  "slug": "microsoft-plecari-voluntare-60000-angajati-termen-9-decembrie-en",
+  "lang": "EN",
+  "title": "Microsoft: deadline for voluntary departure offer to 60,000 employees expires December 9",
+  "published_at": "2026-12-04T10:54:54.162088+00:00",
+  "file": "stories/microsoft-plecari-voluntare-60000-angajati-termen-9-decembrie-en.png"
+ },
+ {
+  "slug": "agenti-ai-black-friday-sub-1-la-suta-cumparaturi",
+  "lang": "RO",
+  "title": "Agenții AI au fost peste tot de Black Friday, dar au cumpărat foarte puțin: sub 1% din comenzi",
+  "published_at": "2026-12-04T10:52:49.710222+00:00",
+  "file": "stories/agenti-ai-black-friday-sub-1-la-suta-cumparaturi.png"
+ },
+ {
+  "slug": "agenti-ai-black-friday-sub-1-la-suta-cumparaturi-en",
+  "lang": "EN",
+  "title": "AI agents were everywhere on Black Friday, but bought very little: less than 1% of orders",
+  "published_at": "2026-12-04T10:52:49.710222+00:00",
+  "file": "stories/agenti-ai-black-friday-sub-1-la-suta-cumparaturi-en.png"
+ },
+ {
+  "slug": "taxa-digitala-ue-3-la-suta-big-tech-lobby-opozitie",
+  "lang": "RO",
+  "title": "Big Tech și lobby-ul tech european se unesc împotriva taxei digitale de 3% propuse în UE",
+  "published_at": "2026-12-04T10:44:05.114747+00:00",
+  "file": "stories/taxa-digitala-ue-3-la-suta-big-tech-lobby-opozitie.png"
+ },
+ {
+  "slug": "taxa-digitala-ue-3-la-suta-big-tech-lobby-opozitie-en",
+  "lang": "EN",
+  "title": "Big Tech and European tech lobby unite against proposed 3% EU digital tax",
+  "published_at": "2026-12-04T10:44:05.114747+00:00",
+  "file": "stories/taxa-digitala-ue-3-la-suta-big-tech-lobby-opozitie-en.png"
+ },
+ {
+  "slug": "cognition-devin-runda-3-miliarde-evaluare-78-miliarde",
+  "lang": "RO",
+  "title": "Cognition, compania din spatele agentului de programare Devin, strânge peste 3 miliarde de dolari la o evaluare de 78 de miliarde",
+  "published_at": "2026-12-04T10:40:08.892384+00:00",
+  "file": "stories/cognition-devin-runda-3-miliarde-evaluare-78-miliarde.png"
+ },
+ {
+  "slug": "cognition-devin-runda-3-miliarde-evaluare-78-miliarde-en",
+  "lang": "EN",
+  "title": "Cognition, the company behind coding agent Devin, raises more than $3 billion at a $78 billion valuation",
+  "published_at": "2026-12-04T10:40:08.892384+00:00",
+  "file": "stories/cognition-devin-runda-3-miliarde-evaluare-78-miliarde-en.png"
+ },
+ {
+  "slug": "tenderingos-startup-licitatii-seap-540000-euro",
+  "lang": "RO",
+  "title": "TenderingOS, startup-ul românesc care analizează o licitație din SEAP în 30 de minute, țintește venituri de 2 milioane de euro în 2027",
+  "published_at": "2026-12-04T10:31:27.687312+00:00",
+  "file": "stories/tenderingos-startup-licitatii-seap-540000-euro.png"
+ },
+ {
+  "slug": "tenderingos-startup-licitatii-seap-540000-euro-en",
+  "lang": "EN",
+  "title": "TenderingOS, the Romanian startup that analyzes a SEAP tender in 30 minutes, targets €2 million in revenue in 2027",
+  "published_at": "2026-12-04T10:31:27.687312+00:00",
+  "file": "stories/tenderingos-startup-licitatii-seap-540000-euro-en.png"
+ },
+ {
+  "slug": "google-sediu-afi-central-tower-fosta-cladire-bancorex-10000-mp",
+  "lang": "RO",
+  "title": "Google își mută sediul din București în fosta clădire Bancorex, pe circa 10.000 de metri pătrați",
+  "published_at": "2026-12-04T10:28:39.120882+00:00",
+  "file": "stories/google-sediu-afi-central-tower-fosta-cladire-bancorex-10000-mp.png"
+ },
+ {
+  "slug": "google-sediu-afi-central-tower-fosta-cladire-bancorex-10000-mp-en",
+  "lang": "EN",
+  "title": "Google to move Bucharest headquarters to former Bancorex building, taking around 10,000 square meters",
+  "published_at": "2026-12-04T10:28:39.120882+00:00",
+  "file": "stories/google-sediu-afi-central-tower-fosta-cladire-bancorex-10000-mp-en.png"
+ },
+ {
+  "slug": "cloudxedge-liberty-global-extindere-alte-tari-2027",
+  "lang": "RO",
+  "title": "CloudXEdge, firma de cloud a Liberty Global pornită din România, vrea să se extindă în alte țări din 2027",
+  "published_at": "2026-12-04T10:24:35.922255+00:00",
+  "file": "stories/cloudxedge-liberty-global-extindere-alte-tari-2027.png"
+ },
+ {
+  "slug": "cloudxedge-liberty-global-extindere-alte-tari-2027-en",
+  "lang": "EN",
+  "title": "CloudXEdge, Liberty Global’s cloud company launched in Romania, plans to expand into other countries from 2027",
+  "published_at": "2026-12-04T10:24:35.922255+00:00",
+  "file": "stories/cloudxedge-liberty-global-extindere-alte-tari-2027-en.png"
+ },
+ {
+  "slug": "marea-britanie-interzice-plata-rascumpararilor-ransomware-sector-public",
+  "lang": "RO",
+  "title": "Marea Britanie interzice spitalelor, școlilor și primăriilor să plătească răscumpărări după atacuri ransomware",
+  "published_at": "2026-12-04T08:26:04.81399+00:00",
+  "file": "stories/marea-britanie-interzice-plata-rascumpararilor-ransomware-sector-public.png"
+ },
+ {
+  "slug": "marea-britanie-interzice-plata-rascumpararilor-ransomware-sector-public-en",
+  "lang": "EN",
+  "title": "UK bans hospitals, schools and local councils from paying ransoms after ransomware attacks",
+  "published_at": "2026-12-04T08:26:04.81399+00:00",
+  "file": "stories/marea-britanie-interzice-plata-rascumpararilor-ransomware-sector-public-en.png"
+ },
+ {
+  "slug": "premji-invest-fund-v-1-5-miliarde-ai-cipuri-robotica",
+  "lang": "RO",
+  "title": "Premji Invest, fondul fondatorului Wipro, pune 1,5 miliarde de dolari într-un fond nou pentru AI, cipuri și robotică",
+  "published_at": "2026-12-04T08:23:01.799862+00:00",
+  "file": "stories/premji-invest-fund-v-1-5-miliarde-ai-cipuri-robotica.png"
+ },
+ {
+  "slug": "premji-invest-fund-v-1-5-miliarde-ai-cipuri-robotica-en",
+  "lang": "EN",
+  "title": "Premji Invest, Wipro founder's fund, commits $1.5 billion to new fund for AI, chips and robotics",
+  "published_at": "2026-12-04T08:23:01.799862+00:00",
+  "file": "stories/premji-invest-fund-v-1-5-miliarde-ai-cipuri-robotica-en.png"
+ },
+ {
+  "slug": "databricks-runda-tpg-evaluare-232-miliarde",
+  "lang": "RO",
+  "title": "Databricks negociază o rundă de până la 3 miliarde de dolari la o evaluare de 232 de miliarde",
+  "published_at": "2026-12-04T08:20:22.662816+00:00",
+  "file": "stories/databricks-runda-tpg-evaluare-232-miliarde.png"
+ },
+ {
+  "slug": "databricks-runda-tpg-evaluare-232-miliarde-en",
+  "lang": "EN",
+  "title": "Databricks in talks for up to $3 billion funding round at $232 billion valuation",
+  "published_at": "2026-12-04T08:20:22.662816+00:00",
+  "file": "stories/databricks-runda-tpg-evaluare-232-miliarde-en.png"
+ },
+ {
+  "slug": "bibde-startup-voluntari-evenimente-monetizare-2027",
+  "lang": "RO",
+  "title": "bibde, startup-ul românesc care coordonează voluntarii la evenimente, trece la monetizare în 2027",
+  "published_at": "2026-12-04T08:18:27.245617+00:00",
+  "file": "stories/bibde-startup-voluntari-evenimente-monetizare-2027.png"
+ },
+ {
+  "slug": "bibde-startup-voluntari-evenimente-monetizare-2027-en",
+  "lang": "EN",
+  "title": "bibde, the Romanian startup that coordinates event volunteers, to begin monetizing in 2027",
+  "published_at": "2026-12-04T08:18:27.245617+00:00",
+  "file": "stories/bibde-startup-voluntari-evenimente-monetizare-2027-en.png"
+ },
+ {
+  "slug": "openai-discutii-preluare-cowboy-labs-marketplace-agenti",
+  "lang": "RO",
+  "title": "OpenAI a discutat preluarea Cowboy Labs, o piață pe care dezvoltatorii vând agenți AI",
+  "published_at": "2026-12-04T08:13:09.781625+00:00",
+  "file": "stories/openai-discutii-preluare-cowboy-labs-marketplace-agenti.png"
+ },
+ {
+  "slug": "openai-discutii-preluare-cowboy-labs-marketplace-agenti-en",
+  "lang": "EN",
+  "title": "OpenAI discussed acquiring Cowboy Labs, a marketplace where developers sell AI agents",
+  "published_at": "2026-12-04T08:13:09.781625+00:00",
+  "file": "stories/openai-discutii-preluare-cowboy-labs-marketplace-agenti-en.png"
+ },
+ {
+  "slug": "timisoara-cityapp-lansare-6000-utilizatori-asistent-timi",
+  "lang": "RO",
+  "title": "Timișoara CityApp, lansată oficial: peste 6.000 de utilizatori și un asistent AI care a răspuns la 28.000 de întrebări",
+  "published_at": "2026-12-04T08:11:29.849796+00:00",
+  "file": "stories/timisoara-cityapp-lansare-6000-utilizatori-asistent-timi.png"
+ },
+ {
+  "slug": "timisoara-cityapp-lansare-6000-utilizatori-asistent-timi-en",
+  "lang": "EN",
+  "title": "Timișoara CityApp officially launched: over 6,000 users and an AI assistant that has answered 28,000 questions",
+  "published_at": "2026-12-04T08:11:29.849796+00:00",
+  "file": "stories/timisoara-cityapp-lansare-6000-utilizatori-asistent-timi-en.png"
+ },
+ {
+  "slug": "uipath-trimestrul-trei-venituri-461-milioane-arr-2-miliarde",
+  "lang": "RO",
+  "title": "UiPath depășește estimările: venituri de 461 de milioane de dolari în trimestrul trei și ARR de aproape 2 miliarde",
+  "published_at": "2026-12-04T08:07:49.045413+00:00",
+  "file": "stories/uipath-trimestrul-trei-venituri-461-milioane-arr-2-miliarde.png"
+ },
+ {
+  "slug": "uipath-trimestrul-trei-venituri-461-milioane-arr-2-miliarde-en",
+  "lang": "EN",
+  "title": "UiPath beats estimates: $461 million in third-quarter revenue and ARR of nearly $2 billion",
+  "published_at": "2026-12-04T08:07:49.045413+00:00",
+  "file": "stories/uipath-trimestrul-trei-venituri-461-milioane-arr-2-miliarde-en.png"
+ },
+ {
+  "slug": "f5-cumpara-zenity-700-milioane-securitate-agenti-ai",
+  "lang": "RO",
+  "title": "F5 cumpără Zenity, specialistul în securitatea agenților AI, pentru aproximativ 700 de milioane de dolari",
+  "published_at": "2026-12-04T08:06:20.898992+00:00",
+  "file": "stories/f5-cumpara-zenity-700-milioane-securitate-agenti-ai.png"
+ },
+ {
+  "slug": "f5-cumpara-zenity-700-milioane-securitate-agenti-ai-en",
+  "lang": "EN",
+  "title": "F5 to buy AI agent security specialist Zenity for approximately $700 million",
+  "published_at": "2026-12-04T08:06:20.898992+00:00",
+  "file": "stories/f5-cumpara-zenity-700-milioane-securitate-agenti-ai-en.png"
+ },
+ {
+  "slug": "nicusor-dan-digitalizare-anaf-etapa-trei-din-noua",
+  "lang": "RO",
+  "title": "Nicușor Dan: digitalizarea ANAF e abia la etapa a treia din nouă și mai durează un an și jumătate",
+  "published_at": "2026-12-04T08:04:05.343291+00:00",
+  "file": "stories/nicusor-dan-digitalizare-anaf-etapa-trei-din-noua.png"
+ },
+ {
+  "slug": "nicusor-dan-digitalizare-anaf-etapa-trei-din-noua-en",
+  "lang": "EN",
+  "title": "Nicușor Dan: ANAF digitalization is only at stage three of nine and will take another year and a half",
+  "published_at": "2026-12-04T08:04:05.343291+00:00",
+  "file": "stories/nicusor-dan-digitalizare-anaf-etapa-trei-din-noua-en.png"
+ },
+ {
+  "slug": "prosumatori-baterii-cernavoda-august-bonus-electrica-iarna",
+  "lang": "RO",
+  "title": "Bateriile prosumatorilor au acoperit aproape un reactor de la Cernavodă în august. Ce pot face iarna",
+  "published_at": "2026-12-04T07:00:00+00:00",
+  "file": "stories/prosumatori-baterii-cernavoda-august-bonus-electrica-iarna.png"
+ },
+ {
   "slug": "cashclub-merchant-magazine-online-cost-per-vanzare",
   "lang": "RO",
   "title": "CashClub lansează Merchant: magazinele online se listează gratuit și plătesc doar pentru vânzările generate",
@@ -779,7 +1017,7 @@
  {
   "slug": "sp-nvidia-rating-aa-supraveghere-retrogradare-guvernanta-en",
   "lang": "EN",
-  "title": "S&P puts Nvidia's AA rating on watch for downgrade after Jensen Huang's return",
+  "title": "S&P places Nvidia’s AA rating on watch for downgrade after Jensen Huang’s return",
   "published_at": "2026-12-02T08:20:38.849931+00:00",
   "file": "stories/sp-nvidia-rating-aa-supraveghere-retrogradare-guvernanta-en.png"
  },
