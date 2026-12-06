@@ -315,18 +315,18 @@
   "file": "stories/ppc-ore-smart-plus-tarif-dinamic-electrocasnice-cat-economisesti.png"
  },
  {
-  "slug": "perplexity-atac-ai-autonom-cairn-amazon-bedrock",
-  "lang": "RO",
-  "title": "Perplexity a respins un atac cibernetic condus de AI care încerca să-i preia contul Amazon Bedrock",
-  "published_at": "2026-12-03T12:38:32.187511+00:00",
-  "file": "stories/perplexity-atac-ai-autonom-cairn-amazon-bedrock.png"
- },
- {
   "slug": "perplexity-atac-ai-autonom-cairn-amazon-bedrock-en",
   "lang": "EN",
   "title": "Perplexity thwarted an AI-driven cyberattack that attempted to take over its Amazon Bedrock account",
   "published_at": "2026-12-03T12:38:32.187511+00:00",
   "file": "stories/perplexity-atac-ai-autonom-cairn-amazon-bedrock-en.png"
+ },
+ {
+  "slug": "perplexity-atac-ai-autonom-cairn-amazon-bedrock",
+  "lang": "RO",
+  "title": "Perplexity a respins un atac cibernetic condus de AI care încerca să-i preia contul Amazon Bedrock",
+  "published_at": "2026-12-03T12:38:32.187511+00:00",
+  "file": "stories/perplexity-atac-ai-autonom-cairn-amazon-bedrock.png"
  },
  {
   "slug": "amcham-plafon-plati-numerar-50000-lei-evaziune",
@@ -574,18 +574,18 @@
   "file": "stories/tiger-technology-serie-a-10-milioane-catalyst-romania-en.png"
  },
  {
-  "slug": "orange-laborator-5g-cluj-utcn-dual-use-investitii-1-milion",
-  "lang": "RO",
-  "title": "Orange a investit peste 1 milion de euro în trei laboratoare 5G. Cel nou, de la Cluj, lucrează pe aplicații dual-use",
-  "published_at": "2026-12-03T08:06:08.703256+00:00",
-  "file": "stories/orange-laborator-5g-cluj-utcn-dual-use-investitii-1-milion.png"
- },
- {
   "slug": "orange-laborator-5g-cluj-utcn-dual-use-investitii-1-milion-en",
   "lang": "EN",
   "title": "Orange has invested more than 1 million euros in three 5G labs. Its new lab in Cluj is working on dual-use applications",
   "published_at": "2026-12-03T08:06:08.703256+00:00",
   "file": "stories/orange-laborator-5g-cluj-utcn-dual-use-investitii-1-milion-en.png"
+ },
+ {
+  "slug": "orange-laborator-5g-cluj-utcn-dual-use-investitii-1-milion",
+  "lang": "RO",
+  "title": "Orange a investit peste 1 milion de euro în trei laboratoare 5G. Cel nou, de la Cluj, lucrează pe aplicații dual-use",
+  "published_at": "2026-12-03T08:06:08.703256+00:00",
+  "file": "stories/orange-laborator-5g-cluj-utcn-dual-use-investitii-1-milion.png"
  },
  {
   "slug": "adr-fara-conducere-presedinte-vicepresedinti-roeid-seap-cloud",
@@ -623,18 +623,18 @@
   "file": "stories/roku-iese-din-smart-home-ce-faci-cand-producatorul-abandoneaza.png"
  },
  {
-  "slug": "amazon-quick-docs-sheets-slides-rival-word-excel-powerpoint",
-  "lang": "RO",
-  "title": "Amazon lansează Quick Docs, Sheets și Slides, rivali pentru Word, Excel și PowerPoint construiți pentru lucrul cu agenți AI",
-  "published_at": "2026-12-02T12:46:01.349347+00:00",
-  "file": "stories/amazon-quick-docs-sheets-slides-rival-word-excel-powerpoint.png"
- },
- {
   "slug": "amazon-quick-docs-sheets-slides-rival-word-excel-powerpoint-en",
   "lang": "EN",
   "title": "Amazon launches Quick Docs, Sheets and Slides, rivals to Word, Excel and PowerPoint built for working with AI agents",
   "published_at": "2026-12-02T12:46:01.349347+00:00",
   "file": "stories/amazon-quick-docs-sheets-slides-rival-word-excel-powerpoint-en.png"
+ },
+ {
+  "slug": "amazon-quick-docs-sheets-slides-rival-word-excel-powerpoint",
+  "lang": "RO",
+  "title": "Amazon lansează Quick Docs, Sheets și Slides, rivali pentru Word, Excel și PowerPoint construiți pentru lucrul cu agenți AI",
+  "published_at": "2026-12-02T12:46:01.349347+00:00",
+  "file": "stories/amazon-quick-docs-sheets-slides-rival-word-excel-powerpoint.png"
  },
  {
   "slug": "indrive-romania-recrutare-flote-comision-zero-bucuresti",
@@ -665,18 +665,18 @@
   "file": "stories/dnsc-curatenie-digitala-inainte-de-sarbatori-conturi-aplicatii-en.png"
  },
  {
-  "slug": "emag-wallet-comanda-cu-avans-flexibil-rate-heyblu",
-  "lang": "RO",
-  "title": "eMAG lansează Comanda cu Avans Flexibil: plătești o parte cu cardul, restul în 4, 6 sau 12 rate",
-  "published_at": "2026-12-02T12:42:33.537116+00:00",
-  "file": "stories/emag-wallet-comanda-cu-avans-flexibil-rate-heyblu.png"
- },
- {
   "slug": "emag-wallet-comanda-cu-avans-flexibil-rate-heyblu-en",
   "lang": "EN",
   "title": "eMAG launches Comanda cu Avans Flexibil: pay part by card, the rest in 4, 6 or 12 installments",
   "published_at": "2026-12-02T12:42:33.537116+00:00",
   "file": "stories/emag-wallet-comanda-cu-avans-flexibil-rate-heyblu-en.png"
+ },
+ {
+  "slug": "emag-wallet-comanda-cu-avans-flexibil-rate-heyblu",
+  "lang": "RO",
+  "title": "eMAG lansează Comanda cu Avans Flexibil: plătești o parte cu cardul, restul în 4, 6 sau 12 rate",
+  "published_at": "2026-12-02T12:42:33.537116+00:00",
+  "file": "stories/emag-wallet-comanda-cu-avans-flexibil-rate-heyblu.png"
  },
  {
   "slug": "goodtech-climaccelerator-2026-startup-climate-tech-nord-est-moldova",
@@ -721,18 +721,18 @@
   "file": "stories/skyy-network-drone-medlife-extindere-bucuresti-30-drone-en.png"
  },
  {
-  "slug": "romania-fondatoare-dsrb-banca-aparare-securitate-rezilienta-birou-bucuresti",
-  "lang": "RO",
-  "title": "România e țară fondatoare a noii Bănci pentru Apărare, Securitate și Reziliență. Bucureștiul primește biroul regional",
-  "published_at": "2026-12-02T12:35:31.753082+00:00",
-  "file": "stories/romania-fondatoare-dsrb-banca-aparare-securitate-rezilienta-birou-bucuresti.png"
- },
- {
   "slug": "romania-fondatoare-dsrb-banca-aparare-securitate-rezilienta-birou-bucuresti-en",
   "lang": "EN",
   "title": "Romania is a founding country of the new Defence, Security and Resilience Bank. Bucharest to host regional office",
   "published_at": "2026-12-02T12:35:31.753082+00:00",
   "file": "stories/romania-fondatoare-dsrb-banca-aparare-securitate-rezilienta-birou-bucuresti-en.png"
+ },
+ {
+  "slug": "romania-fondatoare-dsrb-banca-aparare-securitate-rezilienta-birou-bucuresti",
+  "lang": "RO",
+  "title": "România e țară fondatoare a noii Bănci pentru Apărare, Securitate și Reziliență. Bucureștiul primește biroul regional",
+  "published_at": "2026-12-02T12:35:31.753082+00:00",
+  "file": "stories/romania-fondatoare-dsrb-banca-aparare-securitate-rezilienta-birou-bucuresti.png"
  },
  {
   "slug": "anthropic-amana-antrenarea-urmatorului-model-sase-saptamani-amodei-legi",
@@ -763,18 +763,18 @@
   "file": "stories/regiunea-centru-granturi-digitalizare-imm-15000-200000-euro-depunere-en.png"
  },
  {
-  "slug": "pnrr-cererea-6-aprobata-partial-23-jaloane-neindeplinite",
-  "lang": "RO",
-  "title": "PNRR: Comisia aprobă doar parțial ultima cerere de plată. 23 de obiective, inclusiv reforma ANAF, nu sunt îndeplinite",
-  "published_at": "2026-12-02T12:29:44.211783+00:00",
-  "file": "stories/pnrr-cererea-6-aprobata-partial-23-jaloane-neindeplinite.png"
- },
- {
   "slug": "pnrr-cererea-6-aprobata-partial-23-jaloane-neindeplinite-en",
   "lang": "EN",
   "title": "PNRR: Commission only partially approves final payment request. 23 objectives, including ANAF reform, not met",
   "published_at": "2026-12-02T12:29:44.211783+00:00",
   "file": "stories/pnrr-cererea-6-aprobata-partial-23-jaloane-neindeplinite-en.png"
+ },
+ {
+  "slug": "pnrr-cererea-6-aprobata-partial-23-jaloane-neindeplinite",
+  "lang": "RO",
+  "title": "PNRR: Comisia aprobă doar parțial ultima cerere de plată. 23 de obiective, inclusiv reforma ANAF, nu sunt îndeplinite",
+  "published_at": "2026-12-02T12:29:44.211783+00:00",
+  "file": "stories/pnrr-cererea-6-aprobata-partial-23-jaloane-neindeplinite.png"
  },
  {
   "slug": "roboost-fond-de-fonduri-startup-imm-bei-fei-nazare",
@@ -791,18 +791,18 @@
   "file": "stories/roboost-fond-de-fonduri-startup-imm-bei-fei-nazare-en.png"
  },
  {
-  "slug": "parinti-dau-in-judecata-google-gemini-scoli-chromebook-consimtamant",
-  "lang": "RO",
-  "title": "Părinți din opt state americane dau în judecată Google ca să scoată Gemini din Chromebook-urile școlare",
-  "published_at": "2026-12-02T12:20:53.994699+00:00",
-  "file": "stories/parinti-dau-in-judecata-google-gemini-scoli-chromebook-consimtamant.png"
- },
- {
   "slug": "parinti-dau-in-judecata-google-gemini-scoli-chromebook-consimtamant-en",
   "lang": "EN",
   "title": "Parents from eight US states sue Google to remove Gemini from school Chromebooks",
   "published_at": "2026-12-02T12:20:53.994699+00:00",
   "file": "stories/parinti-dau-in-judecata-google-gemini-scoli-chromebook-consimtamant-en.png"
+ },
+ {
+  "slug": "parinti-dau-in-judecata-google-gemini-scoli-chromebook-consimtamant",
+  "lang": "RO",
+  "title": "Părinți din opt state americane dau în judecată Google ca să scoată Gemini din Chromebook-urile școlare",
+  "published_at": "2026-12-02T12:20:53.994699+00:00",
+  "file": "stories/parinti-dau-in-judecata-google-gemini-scoli-chromebook-consimtamant.png"
  },
  {
   "slug": "openai-runda-20-miliarde-evaluare-1-25-trilioane-cash-burn-45-miliarde",
@@ -875,18 +875,18 @@
   "file": "stories/ford-opreste-productia-germania-koln-2028-craiova-spania-en.png"
  },
  {
-  "slug": "warren-buffett-a-murit-96-ani-berkshire-hathaway-en",
-  "lang": "EN",
-  "title": "Warren Buffett dies at 96. Berkshire Hathaway moves forward with Greg Abel and Howard Buffett",
-  "published_at": "2026-12-02T11:42:57.144642+00:00",
-  "file": "stories/warren-buffett-a-murit-96-ani-berkshire-hathaway-en.png"
- },
- {
   "slug": "warren-buffett-a-murit-96-ani-berkshire-hathaway",
   "lang": "RO",
   "title": "A murit Warren Buffett, la 96 de ani. Berkshire Hathaway merge mai departe cu Greg Abel și Howard Buffett",
   "published_at": "2026-12-02T11:42:57.144642+00:00",
   "file": "stories/warren-buffett-a-murit-96-ani-berkshire-hathaway.png"
+ },
+ {
+  "slug": "warren-buffett-a-murit-96-ani-berkshire-hathaway-en",
+  "lang": "EN",
+  "title": "Warren Buffett dies at 96. Berkshire Hathaway moves forward with Greg Abel and Howard Buffett",
+  "published_at": "2026-12-02T11:42:57.144642+00:00",
+  "file": "stories/warren-buffett-a-murit-96-ani-berkshire-hathaway-en.png"
  },
  {
   "slug": "uber-sfantu-gheorghe-40-orase-romania",
@@ -1043,13 +1043,6 @@
   "file": "stories/sp-nvidia-rating-aa-supraveghere-retrogradare-guvernanta.png"
  },
  {
-  "slug": "huawei-studiu-romani-miscare-smartwatch-2026",
-  "lang": "RO",
-  "title": "Românii vor să facă mai multă mișcare, dar sunt pe ultimul loc în Europa la șapte din 12 tipuri de exerciții",
-  "published_at": "2026-12-02T08:19:39.237325+00:00",
-  "file": "stories/huawei-studiu-romani-miscare-smartwatch-2026.png"
- },
- {
   "slug": "huawei-studiu-romani-miscare-smartwatch-2026-en",
   "lang": "EN",
   "title": "Romanians want to exercise more, but rank last in Europe in seven of 12 exercise categories",
@@ -1057,11 +1050,11 @@
   "file": "stories/huawei-studiu-romani-miscare-smartwatch-2026-en.png"
  },
  {
-  "slug": "x-control-parental-adolescenti-13-17-ani-en",
-  "lang": "EN",
-  "title": "X introduces first parental controls: time limits, follower approval and word filters for teenagers",
-  "published_at": "2026-12-02T08:17:13.600607+00:00",
-  "file": "stories/x-control-parental-adolescenti-13-17-ani-en.png"
+  "slug": "huawei-studiu-romani-miscare-smartwatch-2026",
+  "lang": "RO",
+  "title": "Românii vor să facă mai multă mișcare, dar sunt pe ultimul loc în Europa la șapte din 12 tipuri de exerciții",
+  "published_at": "2026-12-02T08:19:39.237325+00:00",
+  "file": "stories/huawei-studiu-romani-miscare-smartwatch-2026.png"
  },
  {
   "slug": "x-control-parental-adolescenti-13-17-ani",
@@ -1071,11 +1064,11 @@
   "file": "stories/x-control-parental-adolescenti-13-17-ani.png"
  },
  {
-  "slug": "buletin-electronic-consulate-diaspora-2-decembrie-en",
+  "slug": "x-control-parental-adolescenti-13-17-ani-en",
   "lang": "EN",
-  "title": "Romanians abroad can apply for electronic identity cards at consulates from December 2. First phase limited to those domiciled in Romania",
-  "published_at": "2026-12-02T08:15:14.563041+00:00",
-  "file": "stories/buletin-electronic-consulate-diaspora-2-decembrie-en.png"
+  "title": "X introduces first parental controls: time limits, follower approval and word filters for teenagers",
+  "published_at": "2026-12-02T08:17:13.600607+00:00",
+  "file": "stories/x-control-parental-adolescenti-13-17-ani-en.png"
  },
  {
   "slug": "buletin-electronic-consulate-diaspora-2-decembrie",
@@ -1085,11 +1078,11 @@
   "file": "stories/buletin-electronic-consulate-diaspora-2-decembrie.png"
  },
  {
-  "slug": "orange-master-securitate-cibernetica-politehnica-soc-juniori-en",
+  "slug": "buletin-electronic-consulate-diaspora-2-decembrie-en",
   "lang": "EN",
-  "title": "Students in a new Politehnica master's program build their own security operations center with Orange",
-  "published_at": "2026-12-02T08:12:24.667015+00:00",
-  "file": "stories/orange-master-securitate-cibernetica-politehnica-soc-juniori-en.png"
+  "title": "Romanians abroad can apply for electronic identity cards at consulates from December 2. First phase limited to those domiciled in Romania",
+  "published_at": "2026-12-02T08:15:14.563041+00:00",
+  "file": "stories/buletin-electronic-consulate-diaspora-2-decembrie-en.png"
  },
  {
   "slug": "orange-master-securitate-cibernetica-politehnica-soc-juniori",
@@ -1097,6 +1090,13 @@
   "title": "Studenții unui master nou de la Politehnica își construiesc propriul centru de operațiuni de securitate, cu Orange",
   "published_at": "2026-12-02T08:12:24.667015+00:00",
   "file": "stories/orange-master-securitate-cibernetica-politehnica-soc-juniori.png"
+ },
+ {
+  "slug": "orange-master-securitate-cibernetica-politehnica-soc-juniori-en",
+  "lang": "EN",
+  "title": "Students in a new Politehnica master's program build their own security operations center with Orange",
+  "published_at": "2026-12-02T08:12:24.667015+00:00",
+  "file": "stories/orange-master-securitate-cibernetica-politehnica-soc-juniori-en.png"
  },
  {
   "slug": "otopeni-sistem-bagaje-plecari-196-milioane-lei-en",
@@ -1267,18 +1267,18 @@
   "file": "stories/counterpoint-smartphone-2026-scadere-14-la-suta-memorii.png"
  },
  {
-  "slug": "connections-consult-cybersecurity-platform-72-million-lei",
-  "lang": "EN",
-  "title": "Connections Consult is a subcontractor in a winning bid for a cybersecurity platform. Its share: 72.5 million lei",
-  "published_at": "2026-11-27T09:00:00+00:00",
-  "file": "stories/connections-consult-cybersecurity-platform-72-million-lei.png"
- },
- {
   "slug": "connections-consult-platforma-securitate-cibernetica-72-milioane-lei",
   "lang": "RO",
   "title": "Connections Consult, subcontractor într-o licitație câștigată pentru o platformă de securitate cibernetică. Partea sa: 72,5 milioane de lei",
   "published_at": "2026-11-27T09:00:00+00:00",
   "file": "stories/connections-consult-platforma-securitate-cibernetica-72-milioane-lei.png"
+ },
+ {
+  "slug": "connections-consult-cybersecurity-platform-72-million-lei",
+  "lang": "EN",
+  "title": "Connections Consult is a subcontractor in a winning bid for a cybersecurity platform. Its share: 72.5 million lei",
+  "published_at": "2026-11-27T09:00:00+00:00",
+  "file": "stories/connections-consult-cybersecurity-platform-72-million-lei.png"
  },
  {
   "slug": "comisia-europeana-mind-the-gap-2026-romania-digitalizare-anaf",
