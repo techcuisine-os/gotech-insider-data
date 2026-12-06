@@ -1,5 +1,19 @@
 [
  {
+  "slug": "smart-home-parinti-care-locuiesc-singuri",
+  "lang": "RO",
+  "title": "Smart home pentru părinții care locuiesc singuri: senzori discreți în loc de camere",
+  "published_at": "2026-12-06T13:00:00+00:00",
+  "file": "stories/smart-home-parinti-care-locuiesc-singuri.png"
+ },
+ {
+  "slug": "senzor-inundatie-50-lei-vs-daune-asigurare",
+  "lang": "RO",
+  "title": "Un senzor de inundație de 50 de lei față de o inundație la vecinul de jos. Ce acoperă asigurarea și ce nu",
+  "published_at": "2026-12-06T07:00:00+00:00",
+  "file": "stories/senzor-inundatie-50-lei-vs-daune-asigurare.png"
+ },
+ {
   "slug": "smart-home-pentru-chiriasi-fara-gauri-in-pereti",
   "lang": "RO",
   "title": "Smart home pentru chiriași: ce poți automatiza fără să dai o gaură în perete",
@@ -1337,13 +1351,6 @@
   "file": "stories/siegfried-jaeken-accenture-ai-problema-de-strategie-nu-de-tehnologie-en.png"
  },
  {
-  "slug": "audiobolt-uipath-future-forward-hackathon-2026",
-  "lang": "RO",
-  "title": "AudioBolt, agentul AI care află unde și când a fost făcută o înregistrare după zgomotul avioanelor, câștigă hackathonul UiPath",
-  "published_at": "2026-11-26T14:20:00+00:00",
-  "file": "stories/audiobolt-uipath-future-forward-hackathon-2026.png"
- },
- {
   "slug": "audiobolt-uipath-future-forward-hackathon-2026-en",
   "lang": "EN",
   "title": "AudioBolt, the AI agent that uses aircraft noise to determine where and when a recording was made, wins UiPath hackathon",
@@ -1351,11 +1358,11 @@
   "file": "stories/audiobolt-uipath-future-forward-hackathon-2026-en.png"
  },
  {
-  "slug": "adam-sheridan-ipsos-andrea-navone-ce-trebuie-sa-ramana-uman-ai",
+  "slug": "audiobolt-uipath-future-forward-hackathon-2026",
   "lang": "RO",
-  "title": "Adam Sheridan (Ipsos) și Andrea Navone: întrebarea corectă nu e ce putem automatiza cu AI, ci ce trebuie să rămână uman",
-  "published_at": "2026-11-26T13:30:00+00:00",
-  "file": "stories/adam-sheridan-ipsos-andrea-navone-ce-trebuie-sa-ramana-uman-ai.png"
+  "title": "AudioBolt, agentul AI care află unde și când a fost făcută o înregistrare după zgomotul avioanelor, câștigă hackathonul UiPath",
+  "published_at": "2026-11-26T14:20:00+00:00",
+  "file": "stories/audiobolt-uipath-future-forward-hackathon-2026.png"
  },
  {
   "slug": "adam-sheridan-ipsos-andrea-navone-ce-trebuie-sa-ramana-uman-ai-en",
@@ -1365,11 +1372,11 @@
   "file": "stories/adam-sheridan-ipsos-andrea-navone-ce-trebuie-sa-ramana-uman-ai-en.png"
  },
  {
-  "slug": "andrei-georgescu-white-image-personalizare-ai-nu-inventeaza-relevanta",
+  "slug": "adam-sheridan-ipsos-andrea-navone-ce-trebuie-sa-ramana-uman-ai",
   "lang": "RO",
-  "title": "Andrei Georgescu, White Image: AI-ul nu inventează relevanța. Personalizarea activă dă rezultate de 2,3 ori mai bune",
-  "published_at": "2026-11-26T12:40:00+00:00",
-  "file": "stories/andrei-georgescu-white-image-personalizare-ai-nu-inventeaza-relevanta.png"
+  "title": "Adam Sheridan (Ipsos) și Andrea Navone: întrebarea corectă nu e ce putem automatiza cu AI, ci ce trebuie să rămână uman",
+  "published_at": "2026-11-26T13:30:00+00:00",
+  "file": "stories/adam-sheridan-ipsos-andrea-navone-ce-trebuie-sa-ramana-uman-ai.png"
  },
  {
   "slug": "andrei-georgescu-white-image-personalizare-ai-nu-inventeaza-relevanta-en",
@@ -1377,6 +1384,13 @@
   "title": "Andrei Georgescu, White Image: AI does not invent relevance. Active personalization delivers results 2.3 times better",
   "published_at": "2026-11-26T12:40:00+00:00",
   "file": "stories/andrei-georgescu-white-image-personalizare-ai-nu-inventeaza-relevanta-en.png"
+ },
+ {
+  "slug": "andrei-georgescu-white-image-personalizare-ai-nu-inventeaza-relevanta",
+  "lang": "RO",
+  "title": "Andrei Georgescu, White Image: AI-ul nu inventează relevanța. Personalizarea activă dă rezultate de 2,3 ori mai bune",
+  "published_at": "2026-11-26T12:40:00+00:00",
+  "file": "stories/andrei-georgescu-white-image-personalizare-ai-nu-inventeaza-relevanta.png"
  },
  {
   "slug": "gijs-den-butter-senseglove-manusi-haptice-antrenare-roboti",
@@ -1505,20 +1519,6 @@
   "file": "stories/outcome1-putinica-1-milion-euro-catalyst-agenti-ai.png"
  },
  {
-  "slug": "tokyo-named-smart-city-of-2026-barcelona",
-  "lang": "EN",
-  "title": "Tokyo named \"Smart City of 2026\" in Barcelona for a strategy built around its residents",
-  "published_at": "2026-11-25T10:27:21.312343+00:00",
-  "file": "stories/tokyo-named-smart-city-of-2026-barcelona.png"
- },
- {
-  "slug": "apple-homeview-launches-not-sold-in-eu",
-  "lang": "EN",
-  "title": "Apple launches HomeView, its smart home display, but does not sell it in the European Union",
-  "published_at": "2026-11-25T10:27:21.312343+00:00",
-  "file": "stories/apple-homeview-launches-not-sold-in-eu.png"
- },
- {
   "slug": "ring-robotics-drone-cam-indoor-flying-camera",
   "lang": "EN",
   "title": "Ring, Amazon's security company, launches a camera that flies through the house and a patrol robot for businesses",
@@ -1531,6 +1531,48 @@
   "title": "Alba Iulia is building an AI virtual civil servant for 19 administrative processes. 83% of tax payments are already cashless",
   "published_at": "2026-11-25T10:27:21.312343+00:00",
   "file": "stories/alba-iulia-ai-virtual-civil-servant-cashless-payments.png"
+ },
+ {
+  "slug": "iasi-smart-traffic-lights-podu-ros",
+  "lang": "EN",
+  "title": "Iași switches on, after more than ten years, the smart traffic lights it bought for 20 million euros",
+  "published_at": "2026-11-25T10:27:21.312343+00:00",
+  "file": "stories/iasi-smart-traffic-lights-podu-ros.png"
+ },
+ {
+  "slug": "cyber-resilience-act-reporting-smart-devices",
+  "lang": "EN",
+  "title": "Smart device makers must report exploited vulnerabilities in the EU. The first Cyber Resilience Act obligation is already in force",
+  "published_at": "2026-11-25T10:27:21.312343+00:00",
+  "file": "stories/cyber-resilience-act-reporting-smart-devices.png"
+ },
+ {
+  "slug": "smart-street-lighting-energy-alert-tulcea-focsani",
+  "lang": "EN",
+  "title": "August's energy alert showed which cities have smart lighting: Tulcea cut use by 53% without switching off streets",
+  "published_at": "2026-11-25T10:27:21.312343+00:00",
+  "file": "stories/smart-street-lighting-energy-alert-tulcea-focsani.png"
+ },
+ {
+  "slug": "smart-home-romania-iot-use-knx-pnrr",
+  "lang": "EN",
+  "title": "The smart home in Romania: 56.6% of adults use connected devices, below the EU average. Public projects show what works",
+  "published_at": "2026-11-25T10:27:21.312343+00:00",
+  "file": "stories/smart-home-romania-iot-use-knx-pnrr.png"
+ },
+ {
+  "slug": "tokyo-named-smart-city-of-2026-barcelona",
+  "lang": "EN",
+  "title": "Tokyo named \"Smart City of 2026\" in Barcelona for a strategy built around its residents",
+  "published_at": "2026-11-25T10:27:21.312343+00:00",
+  "file": "stories/tokyo-named-smart-city-of-2026-barcelona.png"
+ },
+ {
+  "slug": "apple-homeview-launches-not-sold-in-eu",
+  "lang": "EN",
+  "title": "Apple launches HomeView, its smart home display, but does not sell it in the European Union",
+  "published_at": "2026-11-25T10:27:21.312343+00:00",
+  "file": "stories/apple-homeview-launches-not-sold-in-eu.png"
  },
  {
   "slug": "amazon-echo-dot-smart-home-hub-eero",
@@ -1552,6 +1594,41 @@
   "title": "Alba Iulia pregătește un funcționar virtual cu AI pentru 19 procese administrative. 83% din plățile de taxe sunt deja fără numerar",
   "published_at": "2026-11-25T10:27:21.312343+00:00",
   "file": "stories/alba-iulia-functionar-virtual-ai-19-procese-plati-cashless.png"
+ },
+ {
+  "slug": "oradea-bei-50-milioane-euro-infrastructura-urbana",
+  "lang": "RO",
+  "title": "Oradea ia un nou credit-cadru de 50 de milioane de euro de la BEI pentru infrastructură urbană",
+  "published_at": "2026-11-25T10:27:21.312343+00:00",
+  "file": "stories/oradea-bei-50-milioane-euro-infrastructura-urbana.png"
+ },
+ {
+  "slug": "hunter-ecobee-opresc-functii-smart-dispozitive-matter",
+  "lang": "RO",
+  "title": "Hunter și Ecobee opresc funcții smart pe dispozitive deja vândute. Ce înseamnă pentru oricine cumpără acum pentru casă",
+  "published_at": "2026-11-25T10:27:21.312343+00:00",
+  "file": "stories/hunter-ecobee-opresc-functii-smart-dispozitive-matter.png"
+ },
+ {
+  "slug": "apple-homeview-lansat-nu-se-vinde-in-ue",
+  "lang": "RO",
+  "title": "Apple a lansat HomeView, ecranul pentru casa inteligentă, dar nu îl vinde în Uniunea Europeană",
+  "published_at": "2026-11-25T10:27:21.312343+00:00",
+  "file": "stories/apple-homeview-lansat-nu-se-vinde-in-ue.png"
+ },
+ {
+  "slug": "bucuresti-122-statii-incarcare-autobuze-electrice-depouri-stb",
+  "lang": "RO",
+  "title": "Bucureștiul construiește 122 de stații de încărcare în depourile STB, ca autobuzele electrice cumpărate în 2023 să poată ieși toate pe traseu",
+  "published_at": "2026-11-25T10:27:21.312343+00:00",
+  "file": "stories/bucuresti-122-statii-incarcare-autobuze-electrice-depouri-stb.png"
+ },
+ {
+  "slug": "iasi-semafoare-inteligente-podu-ros-dimitrie-cantemir",
+  "lang": "RO",
+  "title": "Iași pornește, după peste zece ani, semafoarele inteligente cumpărate cu 20 de milioane de euro",
+  "published_at": "2026-11-25T10:27:21.312343+00:00",
+  "file": "stories/iasi-semafoare-inteligente-podu-ros-dimitrie-cantemir.png"
  },
  {
   "slug": "hunter-ecobee-switch-off-smart-features-matter",
@@ -1589,20 +1666,6 @@
   "file": "stories/data-act-access-by-design-connected-home-devices.png"
  },
  {
-  "slug": "iasi-smart-traffic-lights-podu-ros",
-  "lang": "EN",
-  "title": "Iași switches on, after more than ten years, the smart traffic lights it bought for 20 million euros",
-  "published_at": "2026-11-25T10:27:21.312343+00:00",
-  "file": "stories/iasi-smart-traffic-lights-podu-ros.png"
- },
- {
-  "slug": "cyber-resilience-act-reporting-smart-devices",
-  "lang": "EN",
-  "title": "Smart device makers must report exploited vulnerabilities in the EU. The first Cyber Resilience Act obligation is already in force",
-  "published_at": "2026-11-25T10:27:21.312343+00:00",
-  "file": "stories/cyber-resilience-act-reporting-smart-devices.png"
- },
- {
   "slug": "oradea-eib-50-million-euro-urban-infrastructure",
   "lang": "EN",
   "title": "Oradea takes a new 50 million euro framework loan from the EIB for urban infrastructure",
@@ -1617,18 +1680,18 @@
   "file": "stories/lg-smart-tvs-data-collection-claims-response.png"
  },
  {
-  "slug": "smart-street-lighting-energy-alert-tulcea-focsani",
-  "lang": "EN",
-  "title": "August's energy alert showed which cities have smart lighting: Tulcea cut use by 53% without switching off streets",
+  "slug": "arad-600-senzori-parcare-inactivi-pnrr",
+  "lang": "RO",
+  "title": "600 de senzori de parcare montați în Arad nu au fost niciodată porniți. Ce poate învăța orice primărie din asta",
   "published_at": "2026-11-25T10:27:21.312343+00:00",
-  "file": "stories/smart-street-lighting-energy-alert-tulcea-focsani.png"
+  "file": "stories/arad-600-senzori-parcare-inactivi-pnrr.png"
  },
  {
-  "slug": "smart-home-romania-iot-use-knx-pnrr",
-  "lang": "EN",
-  "title": "The smart home in Romania: 56.6% of adults use connected devices, below the EU average. Public projects show what works",
+  "slug": "google-home-chei-wallet-aliro-agenti-ai-automatizari",
+  "lang": "RO",
+  "title": "Google Home adaugă chei de casă în Google Wallet și lasă agenții AI personali să creeze automatizări",
   "published_at": "2026-11-25T10:27:21.312343+00:00",
-  "file": "stories/smart-home-romania-iot-use-knx-pnrr.png"
+  "file": "stories/google-home-chei-wallet-aliro-agenti-ai-automatizari.png"
  },
  {
   "slug": "bucharest-122-electric-bus-chargers-stb-depots",
@@ -1652,20 +1715,6 @@
   "file": "stories/cyber-resilience-act-raportare-vulnerabilitati-dispozitive-smart.png"
  },
  {
-  "slug": "arad-600-senzori-parcare-inactivi-pnrr",
-  "lang": "RO",
-  "title": "600 de senzori de parcare montați în Arad nu au fost niciodată porniți. Ce poate învăța orice primărie din asta",
-  "published_at": "2026-11-25T10:27:21.312343+00:00",
-  "file": "stories/arad-600-senzori-parcare-inactivi-pnrr.png"
- },
- {
-  "slug": "google-home-chei-wallet-aliro-agenti-ai-automatizari",
-  "lang": "RO",
-  "title": "Google Home adaugă chei de casă în Google Wallet și lasă agenții AI personali să creeze automatizări",
-  "published_at": "2026-11-25T10:27:21.312343+00:00",
-  "file": "stories/google-home-chei-wallet-aliro-agenti-ai-automatizari.png"
- },
- {
   "slug": "arsc-1576-proiecte-smart-city-13-miliarde-euro-fragmentare",
   "lang": "RO",
   "title": "România are 1.576 de proiecte smart city și smart village, de peste 13 miliarde de euro. Problema e că nu vorbesc între ele",
@@ -1685,13 +1734,6 @@
   "title": "Din septembrie, orice dispozitiv conectat nou vândut în UE trebuie să-ți dea acces direct la datele tale. Ce se schimbă pentru casa inteligentă",
   "published_at": "2026-11-25T10:27:21.312343+00:00",
   "file": "stories/data-act-access-by-design-dispozitive-conectate-casa.png"
- },
- {
-  "slug": "oradea-bei-50-milioane-euro-infrastructura-urbana",
-  "lang": "RO",
-  "title": "Oradea ia un nou credit-cadru de 50 de milioane de euro de la BEI pentru infrastructură urbană",
-  "published_at": "2026-11-25T10:27:21.312343+00:00",
-  "file": "stories/oradea-bei-50-milioane-euro-infrastructura-urbana.png"
  },
  {
   "slug": "ring-robotics-drone-cam-camera-zburatoare-interior",
@@ -1722,20 +1764,6 @@
   "file": "stories/televizoare-lg-colectare-date-acuzatii-raspuns.png"
  },
  {
-  "slug": "hunter-ecobee-opresc-functii-smart-dispozitive-matter",
-  "lang": "RO",
-  "title": "Hunter și Ecobee opresc funcții smart pe dispozitive deja vândute. Ce înseamnă pentru oricine cumpără acum pentru casă",
-  "published_at": "2026-11-25T10:27:21.312343+00:00",
-  "file": "stories/hunter-ecobee-opresc-functii-smart-dispozitive-matter.png"
- },
- {
-  "slug": "apple-homeview-lansat-nu-se-vinde-in-ue",
-  "lang": "RO",
-  "title": "Apple a lansat HomeView, ecranul pentru casa inteligentă, dar nu îl vinde în Uniunea Europeană",
-  "published_at": "2026-11-25T10:27:21.312343+00:00",
-  "file": "stories/apple-homeview-lansat-nu-se-vinde-in-ue.png"
- },
- {
   "slug": "iluminat-public-telegestiune-alerta-energetica-tulcea-focsani",
   "lang": "RO",
   "title": "Alerta energetică din august a arătat ce orașe au iluminat inteligent: Tulcea a redus consumul cu 53% fără să stingă străzile",
@@ -1755,20 +1783,6 @@
   "title": "Casa inteligentă în România: 56,6% dintre adulți folosesc dispozitive conectate, sub media UE. Proiectele publice arată ce funcționează",
   "published_at": "2026-11-25T10:27:21.312343+00:00",
   "file": "stories/casa-inteligenta-romania-iot-56-la-suta-knx-pnrr.png"
- },
- {
-  "slug": "bucuresti-122-statii-incarcare-autobuze-electrice-depouri-stb",
-  "lang": "RO",
-  "title": "Bucureștiul construiește 122 de stații de încărcare în depourile STB, ca autobuzele electrice cumpărate în 2023 să poată ieși toate pe traseu",
-  "published_at": "2026-11-25T10:27:21.312343+00:00",
-  "file": "stories/bucuresti-122-statii-incarcare-autobuze-electrice-depouri-stb.png"
- },
- {
-  "slug": "iasi-semafoare-inteligente-podu-ros-dimitrie-cantemir",
-  "lang": "RO",
-  "title": "Iași pornește, după peste zece ani, semafoarele inteligente cumpărate cu 20 de milioane de euro",
-  "published_at": "2026-11-25T10:27:21.312343+00:00",
-  "file": "stories/iasi-semafoare-inteligente-podu-ros-dimitrie-cantemir.png"
  },
  {
   "slug": "bucuresti-semaforizare-inteligenta-92-intersectii-190-milioane-lei",
@@ -1799,18 +1813,32 @@
   "file": "stories/emag-90-la-suta-flip-alin-luca-iese.png"
  },
  {
-  "slug": "bitdefender-ion-georgescu-romania-should-build-ip-not-sell-hours",
-  "lang": "EN",
-  "title": "Bitdefender's Ion Georgescu: Romania must stop selling hours of services and build its own intellectual property",
-  "published_at": "2026-11-25T08:29:36.966437+00:00",
-  "file": "stories/bitdefender-ion-georgescu-romania-should-build-ip-not-sell-hours.png"
- },
- {
   "slug": "cia-odni-hit-by-cyberattack-osint-network",
   "lang": "EN",
   "title": "CIA and the Office of the Director of National Intelligence hit by a cyberattack on an OSINT analysis network",
   "published_at": "2026-11-25T08:29:36.966437+00:00",
   "file": "stories/cia-odni-hit-by-cyberattack-osint-network.png"
+ },
+ {
+  "slug": "anthropic-shares-fall-below-83-dollar-ipo-price",
+  "lang": "EN",
+  "title": "Anthropic shares slip below their $83 IPO price just four sessions after the debut",
+  "published_at": "2026-11-25T08:29:36.966437+00:00",
+  "file": "stories/anthropic-shares-fall-below-83-dollar-ipo-price.png"
+ },
+ {
+  "slug": "huawei-vinovata-10-din-12-acuzatii-brooklyn",
+  "lang": "RO",
+  "title": "Huawei, găsită vinovată de un juriu american pe 10 din 12 capete de acuzare, inclusiv conspirație pentru furt de secrete comerciale",
+  "published_at": "2026-11-25T08:29:36.966437+00:00",
+  "file": "stories/huawei-vinovata-10-din-12-acuzatii-brooklyn.png"
+ },
+ {
+  "slug": "bitdefender-ion-georgescu-romania-should-build-ip-not-sell-hours",
+  "lang": "EN",
+  "title": "Bitdefender's Ion Georgescu: Romania must stop selling hours of services and build its own intellectual property",
+  "published_at": "2026-11-25T08:29:36.966437+00:00",
+  "file": "stories/bitdefender-ion-georgescu-romania-should-build-ip-not-sell-hours.png"
  },
  {
   "slug": "emag-raises-flip-stake-to-90-percent",
@@ -1827,13 +1855,6 @@
   "file": "stories/huawei-convicted-10-of-12-counts-brooklyn.png"
  },
  {
-  "slug": "anthropic-shares-fall-below-83-dollar-ipo-price",
-  "lang": "EN",
-  "title": "Anthropic shares slip below their $83 IPO price just four sessions after the debut",
-  "published_at": "2026-11-25T08:29:36.966437+00:00",
-  "file": "stories/anthropic-shares-fall-below-83-dollar-ipo-price.png"
- },
- {
   "slug": "ion-georgescu-bitdefender-proprietate-intelectuala-nu-ore-de-servicii",
   "lang": "RO",
   "title": "Ion Georgescu, Bitdefender: România trebuie să nu mai vândă ore de servicii și să își creeze proprietate intelectuală",
@@ -1848,11 +1869,11 @@
   "file": "stories/cia-odni-atac-cibernetic-retea-osint.png"
  },
  {
-  "slug": "huawei-vinovata-10-din-12-acuzatii-brooklyn",
+  "slug": "concentrix-centre-excelenta-romania-400-angajari",
   "lang": "RO",
-  "title": "Huawei, găsită vinovată de un juriu american pe 10 din 12 capete de acuzare, inclusiv conspirație pentru furt de secrete comerciale",
-  "published_at": "2026-11-25T08:29:36.966437+00:00",
-  "file": "stories/huawei-vinovata-10-din-12-acuzatii-brooklyn.png"
+  "title": "Concentrix face din România centru global pentru Trust & Safety și angajează cel puțin 400 de oameni",
+  "published_at": "2026-11-24T20:11:36.439553+00:00",
+  "file": "stories/concentrix-centre-excelenta-romania-400-angajari.png"
  },
  {
   "slug": "concentrix-centres-of-excellence-romania-400-hires",
@@ -1860,13 +1881,6 @@
   "title": "Concentrix makes Romania its global Trust & Safety hub and plans to hire at least 400 people",
   "published_at": "2026-11-24T20:11:36.439553+00:00",
   "file": "stories/concentrix-centres-of-excellence-romania-400-hires.png"
- },
- {
-  "slug": "concentrix-centre-excelenta-romania-400-angajari",
-  "lang": "RO",
-  "title": "Concentrix face din România centru global pentru Trust & Safety și angajează cel puțin 400 de oameni",
-  "published_at": "2026-11-24T20:11:36.439553+00:00",
-  "file": "stories/concentrix-centre-excelenta-romania-400-angajari.png"
  },
  {
   "slug": "bittnet-dendrio-44-million-government-contract",
