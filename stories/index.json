@@ -2079,18 +2079,18 @@
   "file": "stories/ai-act-december-2-bans-labelling.png"
  },
  {
-  "slug": "google-gemini-4-hydrogen-launch",
-  "lang": "EN",
-  "title": "Google brings Gemini 4 to everyone with Hydrogen, a fast model for agents",
-  "published_at": "2026-11-24T18:45:35.329454+00:00",
-  "file": "stories/google-gemini-4-hydrogen-launch.png"
- },
- {
   "slug": "google-gemini-4-hydrogen",
   "lang": "RO",
   "title": "Google aduce Gemini 4 la toți utilizatorii prin Hydrogen, un model rapid pentru agenți",
   "published_at": "2026-11-24T18:45:35.329454+00:00",
   "file": "stories/google-gemini-4-hydrogen.png"
+ },
+ {
+  "slug": "google-gemini-4-hydrogen-launch",
+  "lang": "EN",
+  "title": "Google brings Gemini 4 to everyone with Hydrogen, a fast model for agents",
+  "published_at": "2026-11-24T18:45:35.329454+00:00",
+  "file": "stories/google-gemini-4-hydrogen-launch.png"
  },
  {
   "slug": "dropbox-acquires-tigris-data",
@@ -2128,18 +2128,18 @@
   "file": "stories/ai-companies-ministries-cotroceni-ro-wallet.png"
  },
  {
-  "slug": "cosmio-online-accounting-200000-euros",
-  "lang": "EN",
-  "title": "Cosmio enters online accounting with €200,000 and a target of 500 clients in its first year",
-  "published_at": "2026-11-24T13:57:53.947728+00:00",
-  "file": "stories/cosmio-online-accounting-200000-euros.png"
- },
- {
   "slug": "cosmio-contabilitate-online-200000-euro",
   "lang": "RO",
   "title": "Cosmio intră pe piața contabilității online cu 200.000 de euro și ținta de 500 de clienți în primul an",
   "published_at": "2026-11-24T13:57:53.947728+00:00",
   "file": "stories/cosmio-contabilitate-online-200000-euro.png"
+ },
+ {
+  "slug": "cosmio-online-accounting-200000-euros",
+  "lang": "EN",
+  "title": "Cosmio enters online accounting with €200,000 and a target of 500 clients in its first year",
+  "published_at": "2026-11-24T13:57:53.947728+00:00",
+  "file": "stories/cosmio-online-accounting-200000-euros.png"
  },
  {
   "slug": "ai-firme-ministere-cotroceni-ro-wallet",
@@ -2163,18 +2163,18 @@
   "file": "stories/runware-fabrica-36-milioane-euro-centre-de-date-ai-containere.png"
  },
  {
-  "slug": "it-budgets-2027-what-novembers-numbers-say",
-  "lang": "EN",
-  "title": "IT budgets for 2027: what November's numbers say about how much companies will spend",
-  "published_at": "2026-11-22T07:00:00+00:00",
-  "file": "stories/it-budgets-2027-what-novembers-numbers-say.png"
- },
- {
   "slug": "bugete-it-2027-ce-spun-cifrele-din-noiembrie",
   "lang": "RO",
   "title": "Bugetele de IT pentru 2027: ce spun cifrele din noiembrie despre cât vor cheltui companiile",
   "published_at": "2026-11-22T07:00:00+00:00",
   "file": "stories/bugete-it-2027-ce-spun-cifrele-din-noiembrie.png"
+ },
+ {
+  "slug": "it-budgets-2027-what-novembers-numbers-say",
+  "lang": "EN",
+  "title": "IT budgets for 2027: what November's numbers say about how much companies will spend",
+  "published_at": "2026-11-22T07:00:00+00:00",
+  "file": "stories/it-budgets-2027-what-novembers-numbers-say.png"
  },
  {
   "slug": "vest-ventures-first-investments-hambar-fiora5",
