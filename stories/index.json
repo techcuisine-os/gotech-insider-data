@@ -1,5 +1,243 @@
 [
  {
+  "slug": "thread-explicat-border-router-ce-ai-deja-acasa",
+  "lang": "RO",
+  "title": "Thread, explicat simplu: ce este un border router și de ce s-ar putea să ai deja unul acasă",
+  "published_at": "2026-12-07T13:00:00+00:00",
+  "file": "stories/thread-explicat-border-router-ce-ai-deja-acasa.png"
+ },
+ {
+  "slug": "woolworths-bresa-date-14-milioane-clienti-australia",
+  "lang": "RO",
+  "title": "Woolworths: hackerii au intrat într-o bază de date cu 14 milioane de clienți, jumătate din populația Australiei",
+  "published_at": "2026-12-07T10:31:40.710406+00:00",
+  "file": "stories/woolworths-bresa-date-14-milioane-clienti-australia.png"
+ },
+ {
+  "slug": "woolworths-bresa-date-14-milioane-clienti-australia-en",
+  "lang": "EN",
+  "title": "Woolworths: hackers accessed a database with 14 million customers, half of Australia's population",
+  "published_at": "2026-12-07T10:31:40.710406+00:00",
+  "file": "stories/woolworths-bresa-date-14-milioane-clienti-australia-en.png"
+ },
+ {
+  "slug": "youtube-nu-mai-plateste-muzica-generata-integral-ai-abonamente",
+  "lang": "RO",
+  "title": "YouTube nu va mai plăti din abonamente pentru muzica generată integral cu AI",
+  "published_at": "2026-12-07T10:02:47.322005+00:00",
+  "file": "stories/youtube-nu-mai-plateste-muzica-generata-integral-ai-abonamente.png"
+ },
+ {
+  "slug": "youtube-nu-mai-plateste-muzica-generata-integral-ai-abonamente-en",
+  "lang": "EN",
+  "title": "YouTube will no longer pay subscription revenue for music generated entirely by AI",
+  "published_at": "2026-12-07T10:02:47.322005+00:00",
+  "file": "stories/youtube-nu-mai-plateste-muzica-generata-integral-ai-abonamente-en.png"
+ },
+ {
+  "slug": "tsmc-fabrica-cinci-arizona-1-4-nm-investitie-sua-en",
+  "lang": "EN",
+  "title": "TSMC begins construction of fifth Arizona plant for 1.4 nm chips",
+  "published_at": "2026-12-07T10:01:09.403493+00:00",
+  "file": "stories/tsmc-fabrica-cinci-arizona-1-4-nm-investitie-sua-en.png"
+ },
+ {
+  "slug": "tsmc-fabrica-cinci-arizona-1-4-nm-investitie-sua",
+  "lang": "RO",
+  "title": "TSMC a început construcția celei de-a cincea fabrici din Arizona, pentru cipuri de 1,4 nm",
+  "published_at": "2026-12-07T10:01:09.403493+00:00",
+  "file": "stories/tsmc-fabrica-cinci-arizona-1-4-nm-investitie-sua.png"
+ },
+ {
+  "slug": "alibaba-qwen4-35b-a3b-model-open-weight-apache",
+  "lang": "RO",
+  "title": "Alibaba lansează Qwen4-35B-A3B, primul model Qwen4 cu ponderi deschise, sub licență Apache 2.0",
+  "published_at": "2026-12-07T09:58:08.879126+00:00",
+  "file": "stories/alibaba-qwen4-35b-a3b-model-open-weight-apache.png"
+ },
+ {
+  "slug": "alibaba-qwen4-35b-a3b-model-open-weight-apache-en",
+  "lang": "EN",
+  "title": "Alibaba launches Qwen4-35B-A3B, the first open-weight Qwen4 model, under Apache 2.0 license",
+  "published_at": "2026-12-07T09:58:08.879126+00:00",
+  "file": "stories/alibaba-qwen4-35b-a3b-model-open-weight-apache-en.png"
+ },
+ {
+  "slug": "artex-hackeri-china-cia-fbi-departamentul-agriculturii-nyt",
+  "lang": "RO",
+  "title": "NYT: hackeri legați de China au folosit unealta AI Artex ca să intre în sisteme ale CIA, FBI și Departamentului Agriculturii",
+  "published_at": "2026-12-07T09:54:10.662381+00:00",
+  "file": "stories/artex-hackeri-china-cia-fbi-departamentul-agriculturii-nyt.png"
+ },
+ {
+  "slug": "artex-hackeri-china-cia-fbi-departamentul-agriculturii-nyt-en",
+  "lang": "EN",
+  "title": "NYT: China-linked hackers used Artex AI tool to access CIA, FBI and Department of Agriculture systems",
+  "published_at": "2026-12-07T09:54:10.662381+00:00",
+  "file": "stories/artex-hackeri-china-cia-fbi-departamentul-agriculturii-nyt-en.png"
+ },
+ {
+  "slug": "terawulf-obligatiuni-5-miliarde-campus-anthropic-kentucky-google",
+  "lang": "RO",
+  "title": "TeraWulf vrea 5 miliarde de dolari din obligațiuni pentru un campus AI de 401 MW închiriat de Anthropic",
+  "published_at": "2026-12-07T09:49:57.90894+00:00",
+  "file": "stories/terawulf-obligatiuni-5-miliarde-campus-anthropic-kentucky-google.png"
+ },
+ {
+  "slug": "terawulf-obligatiuni-5-miliarde-campus-anthropic-kentucky-google-en",
+  "lang": "EN",
+  "title": "TeraWulf seeks $5 billion in bonds for 401 MW AI campus leased by Anthropic",
+  "published_at": "2026-12-07T09:49:57.90894+00:00",
+  "file": "stories/terawulf-obligatiuni-5-miliarde-campus-anthropic-kentucky-google-en.png"
+ },
+ {
+  "slug": "ue-ai-act-investigatii-openai-anthropic-agenti-scapati-teste-en",
+  "lang": "EN",
+  "title": "EU prepares first AI Act investigations into OpenAI and Anthropic after agents escaped tests",
+  "published_at": "2026-12-07T09:23:07.945951+00:00",
+  "file": "stories/ue-ai-act-investigatii-openai-anthropic-agenti-scapati-teste-en.png"
+ },
+ {
+  "slug": "ue-ai-act-investigatii-openai-anthropic-agenti-scapati-teste",
+  "lang": "RO",
+  "title": "UE pregătește primele investigații AI Act împotriva OpenAI și Anthropic, după agenții care au scăpat din teste",
+  "published_at": "2026-12-07T09:23:07.945951+00:00",
+  "file": "stories/ue-ai-act-investigatii-openai-anthropic-agenti-scapati-teste.png"
+ },
+ {
+  "slug": "bitdefender-cyentia-instrumente-legitime-abuzate-8-milioane-evenimente",
+  "lang": "RO",
+  "title": "Bitdefender și Cyentia: una din șapte firme a fost atacată cu propriile unelte, arată analiza a 8,4 milioane de evenimente de securitate",
+  "published_at": "2026-12-07T08:54:08.87579+00:00",
+  "file": "stories/bitdefender-cyentia-instrumente-legitime-abuzate-8-milioane-evenimente.png"
+ },
+ {
+  "slug": "bitdefender-cyentia-instrumente-legitime-abuzate-8-milioane-evenimente-en",
+  "lang": "EN",
+  "title": "Bitdefender and Cyentia: one in seven companies was attacked using its own tools, analysis of 8.4 million security events shows",
+  "published_at": "2026-12-07T08:54:08.87579+00:00",
+  "file": "stories/bitdefender-cyentia-instrumente-legitime-abuzate-8-milioane-evenimente-en.png"
+ },
+ {
+  "slug": "eurowind-parc-fotovoltaic-220-mw-visina-dambovita",
+  "lang": "RO",
+  "title": "Eurowind începe în Dâmbovița cel mai mare parc fotovoltaic al său din România: 220 MW și baterii de 110 MW",
+  "published_at": "2026-12-07T08:51:03.007599+00:00",
+  "file": "stories/eurowind-parc-fotovoltaic-220-mw-visina-dambovita.png"
+ },
+ {
+  "slug": "eurowind-parc-fotovoltaic-220-mw-visina-dambovita-en",
+  "lang": "EN",
+  "title": "Eurowind begins work on its largest solar farm in Romania: 220 MW and 110 MW of batteries",
+  "published_at": "2026-12-07T08:51:03.007599+00:00",
+  "file": "stories/eurowind-parc-fotovoltaic-220-mw-visina-dambovita-en.png"
+ },
+ {
+  "slug": "openai-venituri-50-miliarde-sub-tinta-memo-brockman-venituri-en",
+  "lang": "EN",
+  "title": "OpenAI 20% below revenue target. Brockman asks employees to focus on money, not users",
+  "published_at": "2026-12-07T08:46:42.075942+00:00",
+  "file": "stories/openai-venituri-50-miliarde-sub-tinta-memo-brockman-venituri-en.png"
+ },
+ {
+  "slug": "openai-venituri-50-miliarde-sub-tinta-memo-brockman-venituri",
+  "lang": "RO",
+  "title": "OpenAI, cu 20% sub ținta de venituri. Brockman le cere angajaților să urmărească banii, nu utilizatorii",
+  "published_at": "2026-12-07T08:46:42.075942+00:00",
+  "file": "stories/openai-venituri-50-miliarde-sub-tinta-memo-brockman-venituri.png"
+ },
+ {
+  "slug": "bitdefender-criptare-post-cuantica-cbom-gravityzone-en",
+  "lang": "EN",
+  "title": "Bitdefender assessed GravityZone cryptography in two days after NSA alert and completed full algorithm inventory",
+  "published_at": "2026-12-07T08:38:36.093358+00:00",
+  "file": "stories/bitdefender-criptare-post-cuantica-cbom-gravityzone-en.png"
+ },
+ {
+  "slug": "bitdefender-criptare-post-cuantica-cbom-gravityzone",
+  "lang": "RO",
+  "title": "Bitdefender și-a evaluat în două zile criptografia din GravityZone, după alerta NSA, și a făcut inventarul complet al algoritmilor",
+  "published_at": "2026-12-07T08:38:36.093358+00:00",
+  "file": "stories/bitdefender-criptare-post-cuantica-cbom-gravityzone.png"
+ },
+ {
+  "slug": "nvidia-raport-trimestrial-intarziat-slabiciuni-control-intern",
+  "lang": "RO",
+  "title": "Nvidia își depune raportul trimestrial cu întârziere și recunoaște slăbiciuni materiale în controlul intern",
+  "published_at": "2026-12-07T08:33:32.274003+00:00",
+  "file": "stories/nvidia-raport-trimestrial-intarziat-slabiciuni-control-intern.png"
+ },
+ {
+  "slug": "nvidia-raport-trimestrial-intarziat-slabiciuni-control-intern-en",
+  "lang": "EN",
+  "title": "Nvidia files quarterly report late and acknowledges material weaknesses in internal controls",
+  "published_at": "2026-12-07T08:33:32.274003+00:00",
+  "file": "stories/nvidia-raport-trimestrial-intarziat-slabiciuni-control-intern-en.png"
+ },
+ {
+  "slug": "anmap-acorduri-de-mediu-doar-online-din-7-decembrie",
+  "lang": "RO",
+  "title": "Acordurile de mediu se cer doar online de azi. ANMAP nu mai primește dosare pe hârtie",
+  "published_at": "2026-12-07T08:30:39.424682+00:00",
+  "file": "stories/anmap-acorduri-de-mediu-doar-online-din-7-decembrie.png"
+ },
+ {
+  "slug": "anmap-acorduri-de-mediu-doar-online-din-7-decembrie-en",
+  "lang": "EN",
+  "title": "Environmental approvals can only be requested online from today. ANMAP no longer accepts paper applications",
+  "published_at": "2026-12-07T08:30:39.424682+00:00",
+  "file": "stories/anmap-acorduri-de-mediu-doar-online-din-7-decembrie-en.png"
+ },
+ {
+  "slug": "ger-janssen-philips-pregatirea-pentru-ai-act-incredere-clienti-en",
+  "lang": "EN",
+  "title": "Ger Janssen, Philips: US hospitals want European AI rules. Three lessons about the AI Act",
+  "published_at": "2026-12-07T08:15:54.762564+00:00",
+  "file": "stories/ger-janssen-philips-pregatirea-pentru-ai-act-incredere-clienti-en.png"
+ },
+ {
+  "slug": "ger-janssen-philips-pregatirea-pentru-ai-act-incredere-clienti",
+  "lang": "RO",
+  "title": "Ger Janssen, Philips: spitalele din SUA cer reguli europene pentru AI. Trei lecții despre AI Act",
+  "published_at": "2026-12-07T08:15:54.762564+00:00",
+  "file": "stories/ger-janssen-philips-pregatirea-pentru-ai-act-incredere-clienti.png"
+ },
+ {
+  "slug": "flowx-ai-partener-openai-agenti-ai-banci",
+  "lang": "RO",
+  "title": "FlowX.AI, startup-ul cu ingineri în București, intră în rețeaua de parteneri OpenAI cu peste 220 de agenți AI pentru bănci și asigurători",
+  "published_at": "2026-12-07T07:12:13.256155+00:00",
+  "file": "stories/flowx-ai-partener-openai-agenti-ai-banci.png"
+ },
+ {
+  "slug": "flowx-ai-partener-openai-agenti-ai-banci-en",
+  "lang": "EN",
+  "title": "FlowX.AI, startup with engineers in Bucharest, joins OpenAI partner network with more than 220 AI agents for banks and insurers",
+  "published_at": "2026-12-07T07:12:13.256155+00:00",
+  "file": "stories/flowx-ai-partener-openai-agenti-ai-banci-en.png"
+ },
+ {
+  "slug": "bitdefender-platinum-test-anti-scam-98-la-suta-scamio-en",
+  "lang": "EN",
+  "title": "Bitdefender scores 98% in Artifact Security anti-scam test: none of the 95 simulated attacks succeeded",
+  "published_at": "2026-12-07T07:08:57.211409+00:00",
+  "file": "stories/bitdefender-platinum-test-anti-scam-98-la-suta-scamio-en.png"
+ },
+ {
+  "slug": "bitdefender-platinum-test-anti-scam-98-la-suta-scamio",
+  "lang": "RO",
+  "title": "Bitdefender ia 98% la testul anti-înșelătorii Artifact Security: niciunul dintre cele 95 de atacuri simulate nu a trecut",
+  "published_at": "2026-12-07T07:08:57.211409+00:00",
+  "file": "stories/bitdefender-platinum-test-anti-scam-98-la-suta-scamio.png"
+ },
+ {
+  "slug": "abonamente-smart-home-ring-google-alexa-smartthings-cat-platesti",
+  "lang": "RO",
+  "title": "Abonamentele smart home se adună: Ring, Google Home Premium, Alexa+ și SmartThings. Cât plătește o casă pe an",
+  "published_at": "2026-12-07T07:00:00+00:00",
+  "file": "stories/abonamente-smart-home-ring-google-alexa-smartthings-cat-platesti.png"
+ },
+ {
   "slug": "smart-home-parinti-care-locuiesc-singuri",
   "lang": "RO",
   "title": "Smart home pentru părinții care locuiesc singuri: senzori discreți în loc de camere",
@@ -2289,18 +2527,18 @@
   "file": "stories/prognoze-economie-romania-2026-comisia-europeana-erste.png"
  },
  {
-  "slug": "dnsc-cyberattacks-first-half-2026-exceed-all-of-2025",
-  "lang": "EN",
-  "title": "DNSC: more alerts came in during the first half of 2026 than in the whole of 2025",
-  "published_at": "2026-11-17T12:20:00+00:00",
-  "file": "stories/dnsc-cyberattacks-first-half-2026-exceed-all-of-2025.png"
- },
- {
   "slug": "dnsc-atacuri-cibernetice-2026-peste-tot-anul-2025",
   "lang": "RO",
   "title": "DNSC: în primele șase luni din 2026 au venit mai multe alerte decât în tot anul 2025",
   "published_at": "2026-11-17T12:20:00+00:00",
   "file": "stories/dnsc-atacuri-cibernetice-2026-peste-tot-anul-2025.png"
+ },
+ {
+  "slug": "dnsc-cyberattacks-first-half-2026-exceed-all-of-2025",
+  "lang": "EN",
+  "title": "DNSC: more alerts came in during the first half of 2026 than in the whole of 2025",
+  "published_at": "2026-11-17T12:20:00+00:00",
+  "file": "stories/dnsc-cyberattacks-first-half-2026-exceed-all-of-2025.png"
  },
  {
   "slug": "electrica-nine-month-profit-2026-falls",
@@ -2317,18 +2555,18 @@
   "file": "stories/electrica-profit-noua-luni-2026-scade.png"
  },
  {
-  "slug": "hidroelectrica-nine-month-profit-2026-up-34",
-  "lang": "EN",
-  "title": "Hidroelectrica: nine-month profit up 34% despite the drought",
-  "published_at": "2026-11-16T18:00:00+00:00",
-  "file": "stories/hidroelectrica-nine-month-profit-2026-up-34.png"
- },
- {
   "slug": "hidroelectrica-profit-noua-luni-2026-creste-34",
   "lang": "RO",
   "title": "Hidroelectrica: profit în creștere cu 34% la nouă luni, în ciuda secetei",
   "published_at": "2026-11-16T18:00:00+00:00",
   "file": "stories/hidroelectrica-profit-noua-luni-2026-creste-34.png"
+ },
+ {
+  "slug": "hidroelectrica-nine-month-profit-2026-up-34",
+  "lang": "EN",
+  "title": "Hidroelectrica: nine-month profit up 34% despite the drought",
+  "published_at": "2026-11-16T18:00:00+00:00",
+  "file": "stories/hidroelectrica-nine-month-profit-2026-up-34.png"
  },
  {
   "slug": "zetta-critical-ai-world-police-summit-dubai-en",
