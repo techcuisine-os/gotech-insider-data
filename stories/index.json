@@ -1,5 +1,103 @@
 [
  {
+  "slug": "licitatii-it-deschise-decembrie-2026-568-milioane-lei",
+  "lang": "RO",
+  "title": "Statul are deschise 60 de licitații IT de 568 de milioane de lei. Instituțiile de ordine publică și apărare cer 70% din bani",
+  "published_at": "2026-12-07T16:08:22.035212+00:00",
+  "file": "stories/licitatii-it-deschise-decembrie-2026-568-milioane-lei.png"
+ },
+ {
+  "slug": "licitatii-it-deschise-decembrie-2026-568-milioane-lei-en",
+  "lang": "EN",
+  "title": "Romanian state has 60 open IT tenders worth 568 million lei. Public order and defense institutions account for 70% of the value",
+  "published_at": "2026-12-07T16:08:22.035212+00:00",
+  "file": "stories/licitatii-it-deschise-decembrie-2026-568-milioane-lei-en.png"
+ },
+ {
+  "slug": "uipath-agenti-ai-automation-suite-linux-servere-proprii",
+  "lang": "RO",
+  "title": "UiPath aduce agenții AI pe serverele Linux ale companiilor, pentru bănci și instituții care nu pot muta datele în cloud",
+  "published_at": "2026-12-07T15:53:35.638669+00:00",
+  "file": "stories/uipath-agenti-ai-automation-suite-linux-servere-proprii.png"
+ },
+ {
+  "slug": "uipath-agenti-ai-automation-suite-linux-servere-proprii-en",
+  "lang": "EN",
+  "title": "UiPath brings AI agents to companies' Linux servers, targeting banks and institutions that cannot move data to the cloud",
+  "published_at": "2026-12-07T15:53:35.638669+00:00",
+  "file": "stories/uipath-agenti-ai-automation-suite-linux-servere-proprii-en.png"
+ },
+ {
+  "slug": "apple-app-store-agenti-ai-gurman-bloomberg",
+  "lang": "RO",
+  "title": "Apple discută un App Store pentru agenți AI: aplicațiile și-ar instala automat propriul agent",
+  "published_at": "2026-12-07T15:11:41.808345+00:00",
+  "file": "stories/apple-app-store-agenti-ai-gurman-bloomberg.png"
+ },
+ {
+  "slug": "apple-app-store-agenti-ai-gurman-bloomberg-en",
+  "lang": "EN",
+  "title": "Apple discusses an App Store for AI agents: apps would automatically install their own agents",
+  "published_at": "2026-12-07T15:11:41.808345+00:00",
+  "file": "stories/apple-app-store-agenti-ai-gurman-bloomberg-en.png"
+ },
+ {
+  "slug": "arc-prize-2026-castigatori-arc-agi-2-marele-premiu-en",
+  "lang": "EN",
+  "title": "ARC-AGI-2 grand prize won after two years: 91% on the reasoning test that stumped AI models",
+  "published_at": "2026-12-07T15:11:30.655737+00:00",
+  "file": "stories/arc-prize-2026-castigatori-arc-agi-2-marele-premiu-en.png"
+ },
+ {
+  "slug": "arc-prize-2026-castigatori-arc-agi-2-marele-premiu",
+  "lang": "RO",
+  "title": "Marele premiu ARC-AGI-2 a fost câștigat după doi ani: 91% pe testul de raționament care bloca modelele AI",
+  "published_at": "2026-12-07T15:11:30.655737+00:00",
+  "file": "stories/arc-prize-2026-castigatori-arc-agi-2-marele-premiu.png"
+ },
+ {
+  "slug": "aikido-security-370-milioane-evaluare-4-miliarde-securitate-europa",
+  "lang": "RO",
+  "title": "Aikido Security strânge 370 de milioane de dolari și devine cel mai valoros startup european de securitate cibernetică",
+  "published_at": "2026-12-07T15:11:19.567824+00:00",
+  "file": "stories/aikido-security-370-milioane-evaluare-4-miliarde-securitate-europa.png"
+ },
+ {
+  "slug": "aikido-security-370-milioane-evaluare-4-miliarde-securitate-europa-en",
+  "lang": "EN",
+  "title": "Aikido Security raises $370 million, becomes Europe's most valuable cybersecurity startup",
+  "published_at": "2026-12-07T15:11:19.567824+00:00",
+  "file": "stories/aikido-security-370-milioane-evaluare-4-miliarde-securitate-europa-en.png"
+ },
+ {
+  "slug": "sunrise-robotics-40-milioane-atomico-celule-robotice-fabrici",
+  "lang": "RO",
+  "title": "Sunrise Robotics, startup-ul din Ljubljana care face celule robotice pentru fabrici, ia 40 de milioane de dolari de la Atomico",
+  "published_at": "2026-12-07T15:11:05.088502+00:00",
+  "file": "stories/sunrise-robotics-40-milioane-atomico-celule-robotice-fabrici.png"
+ },
+ {
+  "slug": "sunrise-robotics-40-milioane-atomico-celule-robotice-fabrici-en",
+  "lang": "EN",
+  "title": "Sunrise Robotics, the Ljubljana startup making robotic cells for factories, raises $40 million from Atomico",
+  "published_at": "2026-12-07T15:11:05.088502+00:00",
+  "file": "stories/sunrise-robotics-40-milioane-atomico-celule-robotice-fabrici-en.png"
+ },
+ {
+  "slug": "finantari-tech-europa-noiembrie-11-9-miliarde-euro-isomorphic-en",
+  "lang": "EN",
+  "title": "Funding for European tech startups doubled in November to €11.9 billion",
+  "published_at": "2026-12-07T15:10:49.569993+00:00",
+  "file": "stories/finantari-tech-europa-noiembrie-11-9-miliarde-euro-isomorphic-en.png"
+ },
+ {
+  "slug": "finantari-tech-europa-noiembrie-11-9-miliarde-euro-isomorphic",
+  "lang": "RO",
+  "title": "Finanțările pentru startup-urile tech din Europa s-au dublat în noiembrie, la 11,9 miliarde de euro",
+  "published_at": "2026-12-07T15:10:49.569993+00:00",
+  "file": "stories/finantari-tech-europa-noiembrie-11-9-miliarde-euro-isomorphic.png"
+ },
+ {
   "slug": "thread-explicat-border-router-ce-ai-deja-acasa",
   "lang": "RO",
   "title": "Thread, explicat simplu: ce este un border router și de ce s-ar putea să ai deja unul acasă",
