@@ -1,5 +1,173 @@
 [
  {
+  "slug": "contor-consum-100-lei-ce-afli-despre-factura",
+  "lang": "RO",
+  "title": "Ce afli despre factură cu un contor de consum de 100 de lei",
+  "published_at": "2026-12-10T13:00:00+00:00",
+  "file": "stories/contor-consum-100-lei-ce-afli-despre-factura.png"
+ },
+ {
+  "slug": "thomas-moller-lybaek-lego-model-talent-bazat-pe-competente-ai-en",
+  "lang": "EN",
+  "title": "LEGO receives 400,000 applications a year and lets AI rank them. Thomas Møller Lybæk: “Skills get you into the conversation, they don't get you the job”",
+  "published_at": "2026-12-10T11:48:01.826642+00:00",
+  "file": "stories/thomas-moller-lybaek-lego-model-talent-bazat-pe-competente-ai-en.png"
+ },
+ {
+  "slug": "thomas-moller-lybaek-lego-model-talent-bazat-pe-competente-ai",
+  "lang": "RO",
+  "title": "LEGO primește 400.000 de candidaturi pe an și lasă AI-ul să le ordoneze. Thomas Møller Lybæk: „Competențele te aduc în discuție, nu îți aduc jobul”",
+  "published_at": "2026-12-10T11:48:01.826642+00:00",
+  "file": "stories/thomas-moller-lybaek-lego-model-talent-bazat-pe-competente-ai.png"
+ },
+ {
+  "slug": "askwhiz-600000-euro-early-game-ventures-asistent-ai-tehnicieni-en",
+  "lang": "EN",
+  "title": "AskWhiz, Romanian startup helping technicians repair equipment with an AI assistant, raises 600,000 euros from Early Game Ventures",
+  "published_at": "2026-12-10T11:21:30.246277+00:00",
+  "file": "stories/askwhiz-600000-euro-early-game-ventures-asistent-ai-tehnicieni-en.png"
+ },
+ {
+  "slug": "askwhiz-600000-euro-early-game-ventures-asistent-ai-tehnicieni",
+  "lang": "RO",
+  "title": "AskWhiz, startup-ul românesc care îi ajută pe tehnicieni să repare echipamente cu un asistent AI, ia 600.000 de euro de la Early Game Ventures",
+  "published_at": "2026-12-10T11:21:30.246277+00:00",
+  "file": "stories/askwhiz-600000-euro-early-game-ventures-asistent-ai-tehnicieni.png"
+ },
+ {
+  "slug": "sparking-capital-pnrr-burger-index-4-milioane-dolari-en",
+  "lang": "EN",
+  "title": "Sparking Capital, Romanian fund backed in part by PNRR, joins Burger Index’s $4 million funding round",
+  "published_at": "2026-12-10T11:19:12.82704+00:00",
+  "file": "stories/sparking-capital-pnrr-burger-index-4-milioane-dolari-en.png"
+ },
+ {
+  "slug": "sparking-capital-pnrr-burger-index-4-milioane-dolari",
+  "lang": "RO",
+  "title": "Sparking Capital, fond românesc finanțat și din PNRR, intră în runda de 4 milioane de dolari a Burger Index, startup-ul de date pentru industria alimentară",
+  "published_at": "2026-12-10T11:19:12.82704+00:00",
+  "file": "stories/sparking-capital-pnrr-burger-index-4-milioane-dolari.png"
+ },
+ {
+  "slug": "google-cautari-romani-2026-claude-top-10-en",
+  "lang": "EN",
+  "title": "Claude enters top Google searches among Romanians in 2026, the only AI tool in the top 10",
+  "published_at": "2026-12-10T11:15:03.000293+00:00",
+  "file": "stories/google-cautari-romani-2026-claude-top-10-en.png"
+ },
+ {
+  "slug": "google-cautari-romani-2026-claude-top-10",
+  "lang": "RO",
+  "title": "Claude intră în topul celor mai populare căutări ale românilor pe Google în 2026, singurul instrument AI din top 10",
+  "published_at": "2026-12-10T11:15:03.000293+00:00",
+  "file": "stories/google-cautari-romani-2026-claude-top-10.png"
+ },
+ {
+  "slug": "eleven-ventures-echipa-bucuresti-fond-iv-100-milioane-en",
+  "lang": "EN",
+  "title": "Eleven, the fund that invested in Payhawk, to build a Bucharest team from 2027. Initial investments: €300,000 to €1.5 million",
+  "published_at": "2026-12-10T11:09:32.99251+00:00",
+  "file": "stories/eleven-ventures-echipa-bucuresti-fond-iv-100-milioane-en.png"
+ },
+ {
+  "slug": "eleven-ventures-echipa-bucuresti-fond-iv-100-milioane",
+  "lang": "RO",
+  "title": "Eleven, fondul care a investit în Payhawk, își face echipă la București din 2027. Primele investiții: între 300.000 și 1,5 milioane de euro",
+  "published_at": "2026-12-10T11:09:32.99251+00:00",
+  "file": "stories/eleven-ventures-echipa-bucuresti-fond-iv-100-milioane.png"
+ },
+ {
+  "slug": "samsung-pay-romania-bcr-prima-banca",
+  "lang": "RO",
+  "title": "Samsung Pay se lansează în România, iar BCR e singura bancă parteneră deocamdată. Pot plăti și firmele, și utilizatorii de la 14 ani",
+  "published_at": "2026-12-10T10:55:05.092156+00:00",
+  "file": "stories/samsung-pay-romania-bcr-prima-banca.png"
+ },
+ {
+  "slug": "samsung-pay-romania-bcr-prima-banca-en",
+  "lang": "EN",
+  "title": "Samsung Pay launches in Romania, with BCR the only partner bank for now. Businesses and users aged 14 and over can pay",
+  "published_at": "2026-12-10T10:55:05.092156+00:00",
+  "file": "stories/samsung-pay-romania-bcr-prima-banca-en.png"
+ },
+ {
+  "slug": "google-gemini-agent-workspace-minis-lansare-globala",
+  "lang": "RO",
+  "title": "Google lansează global agentul Gemini în Workspace și aduce „minis”, colegi virtuali AI cu adresă de email proprie",
+  "published_at": "2026-12-10T10:53:16.074686+00:00",
+  "file": "stories/google-gemini-agent-workspace-minis-lansare-globala.png"
+ },
+ {
+  "slug": "google-gemini-agent-workspace-minis-lansare-globala-en",
+  "lang": "EN",
+  "title": "Google launches Gemini agent globally in Workspace and introduces “minis”, AI virtual colleagues with their own email addresses",
+  "published_at": "2026-12-10T10:53:16.074686+00:00",
+  "file": "stories/google-gemini-agent-workspace-minis-lansare-globala-en.png"
+ },
+ {
+  "slug": "cma-ancheta-meta-whatsapp-agenti-ai-rivali",
+  "lang": "RO",
+  "title": "Autoritatea britanică de concurență deschide o anchetă împotriva Meta: ar bloca agenții AI rivali pe WhatsApp și și-i promovează pe ai săi",
+  "published_at": "2026-12-10T10:30:34.307091+00:00",
+  "file": "stories/cma-ancheta-meta-whatsapp-agenti-ai-rivali.png"
+ },
+ {
+  "slug": "cma-ancheta-meta-whatsapp-agenti-ai-rivali-en",
+  "lang": "EN",
+  "title": "UK competition authority opens investigation into Meta over alleged blocking of rival AI agents on WhatsApp while promoting its own",
+  "published_at": "2026-12-10T10:30:34.307091+00:00",
+  "file": "stories/cma-ancheta-meta-whatsapp-agenti-ai-rivali-en.png"
+ },
+ {
+  "slug": "spotify-concediaza-400-angajati-inchide-birou-olanda-en",
+  "lang": "EN",
+  "title": "Spotify lays off around 400 employees, 5% of its workforce, and closes Netherlands office. Another 250 jobs could go in 2027",
+  "published_at": "2026-12-10T10:18:37.0168+00:00",
+  "file": "stories/spotify-concediaza-400-angajati-inchide-birou-olanda-en.png"
+ },
+ {
+  "slug": "spotify-concediaza-400-angajati-inchide-birou-olanda",
+  "lang": "RO",
+  "title": "Spotify concediază circa 400 de angajați, 5% din personal, și închide biroul din Olanda. Alte 250 de posturi ar putea dispărea în 2027",
+  "published_at": "2026-12-10T10:18:37.0168+00:00",
+  "file": "stories/spotify-concediaza-400-angajati-inchide-birou-olanda.png"
+ },
+ {
+  "slug": "nokia-sk-telecom-geaman-digital-retea-5g-precizie-92",
+  "lang": "RO",
+  "title": "Nokia a construit cu SK Telecom o copie virtuală a unei rețele 5G reale. Semnalul simulat se potrivește în proporție de 92% cu măsurătorile din teren",
+  "published_at": "2026-12-10T10:15:57.728604+00:00",
+  "file": "stories/nokia-sk-telecom-geaman-digital-retea-5g-precizie-92.png"
+ },
+ {
+  "slug": "nokia-sk-telecom-geaman-digital-retea-5g-precizie-92-en",
+  "lang": "EN",
+  "title": "Nokia and SK Telecom built a virtual replica of a real 5G network. The simulated signal matches field measurements by 92%",
+  "published_at": "2026-12-10T10:15:57.728604+00:00",
+  "file": "stories/nokia-sk-telecom-geaman-digital-retea-5g-precizie-92-en.png"
+ },
+ {
+  "slug": "softbinator-dividend-rascumparare-actiuni-3-milioane-lei",
+  "lang": "RO",
+  "title": "Softbinator: acționarii aprobă un dividend de 2 milioane de lei și un program de răscumpărare de acțiuni de până la 3 milioane de lei",
+  "published_at": "2026-12-10T10:08:45.344946+00:00",
+  "file": "stories/softbinator-dividend-rascumparare-actiuni-3-milioane-lei.png"
+ },
+ {
+  "slug": "softbinator-dividend-rascumparare-actiuni-3-milioane-lei-en",
+  "lang": "EN",
+  "title": "Softbinator: shareholders approve 2 million lei dividend and share buyback program of up to 3 million lei",
+  "published_at": "2026-12-10T10:08:45.344946+00:00",
+  "file": "stories/softbinator-dividend-rascumparare-actiuni-3-milioane-lei-en.png"
+ },
+ {
+  "slug": "camerele-intra-in-matter-1-5-ce-inseamna",
+  "lang": "RO",
+  "title": "Camerele intră în Matter: ce schimbă standardul pentru cine vrea să scape de aplicațiile separate",
+  "published_at": "2026-12-10T07:00:00+00:00",
+  "file": "stories/camerele-intra-in-matter-1-5-ce-inseamna.png"
+ },
+ {
   "slug": "shelly-crestere-29-8-la-suta-noua-luni-2026",
   "lang": "RO",
   "title": "Shelly crește cu 29,8% în primele nouă luni, la 112,8 milioane de euro, chiar înainte de preluarea de către Schneider",
