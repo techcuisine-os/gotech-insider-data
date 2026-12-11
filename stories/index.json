@@ -1,10 +1,227 @@
 [
  {
+  "slug": "ancom-reia-concedierile-inalta-curte-160-posturi-desfiintate",
+  "lang": "RO",
+  "title": "ANCOM reia concedierile după decizia Înaltei Curți: 160 de posturi desființate, dintre care 89 ocupate",
+  "published_at": "2026-12-11T13:50:24.93523+00:00",
+  "file": "stories/ancom-reia-concedierile-inalta-curte-160-posturi-desfiintate.png"
+ },
+ {
+  "slug": "ancom-reia-concedierile-inalta-curte-160-posturi-desfiintate-en",
+  "lang": "EN",
+  "title": "ANCOM resumes layoffs after Înalta Curte ruling: 160 positions eliminated, including 89 filled",
+  "published_at": "2026-12-11T13:50:24.93523+00:00",
+  "file": "stories/ancom-reia-concedierile-inalta-curte-160-posturi-desfiintate-en.png"
+ },
+ {
+  "slug": "midjourney-v9-previzualizare-live-upscaler-4k-thinking-mode",
+  "lang": "RO",
+  "title": "Midjourney V9 arată imaginea în timp ce scrii promptul și vine cu un upscaler pentru 4K și un mod de „gândire” pentru cereri complexe",
+  "published_at": "2026-12-11T13:43:45.496883+00:00",
+  "file": "stories/midjourney-v9-previzualizare-live-upscaler-4k-thinking-mode.png"
+ },
+ {
+  "slug": "midjourney-v9-previzualizare-live-upscaler-4k-thinking-mode-en",
+  "lang": "EN",
+  "title": "Midjourney V9 shows the image as you write the prompt and comes with a 4K upscaler and a 'thinking' mode for complex requests",
+  "published_at": "2026-12-11T13:43:45.496883+00:00",
+  "file": "stories/midjourney-v9-previzualizare-live-upscaler-4k-thinking-mode-en.png"
+ },
+ {
+  "slug": "deepseek-listare-shanghai-evaluare-250-miliarde-dolari",
+  "lang": "RO",
+  "title": "DeepSeek țintește o evaluare de 250 de miliarde de dolari la listarea de la Shanghai, de aproape trei ori mai mult decât în octombrie",
+  "published_at": "2026-12-11T13:37:40.843125+00:00",
+  "file": "stories/deepseek-listare-shanghai-evaluare-250-miliarde-dolari.png"
+ },
+ {
+  "slug": "deepseek-listare-shanghai-evaluare-250-miliarde-dolari-en",
+  "lang": "EN",
+  "title": "DeepSeek targets $250 billion valuation in Shanghai listing, nearly three times its October valuation",
+  "published_at": "2026-12-11T13:37:40.843125+00:00",
+  "file": "stories/deepseek-listare-shanghai-evaluare-250-miliarde-dolari-en.png"
+ },
+ {
+  "slug": "apartamente-noi-2026-smart-home-supraevaluat-ce-cer-cumparatorii",
+  "lang": "RO",
+  "title": "Dezvoltatorii spun că termenul „smart home” e supraevaluat. Ce cer de fapt cumpărătorii de apartamente noi în 2026",
+  "published_at": "2026-12-11T13:00:00+00:00",
+  "file": "stories/apartamente-noi-2026-smart-home-supraevaluat-ce-cer-cumparatorii.png"
+ },
+ {
+  "slug": "apartamente-noi-2026-smart-home-supraevaluat-ce-cer-cumparatorii-en",
+  "lang": "EN",
+  "title": "Developers say the term 'smart home' is overrated. What buyers of new apartments really want in 2026",
+  "published_at": "2026-12-11T13:00:00+00:00",
+  "file": "stories/apartamente-noi-2026-smart-home-supraevaluat-ce-cer-cumparatorii-en.png"
+ },
+ {
+  "slug": "baseten-3-miliarde-dolari-serie-g-evaluare-30-miliarde-inferenta",
+  "lang": "RO",
+  "title": "Baseten, platforma pe care companiile își rulează propriile modele AI, a strâns 3 miliarde de dolari la o evaluare de până la 30 de miliarde",
+  "published_at": "2026-12-11T10:28:46.849732+00:00",
+  "file": "stories/baseten-3-miliarde-dolari-serie-g-evaluare-30-miliarde-inferenta.png"
+ },
+ {
+  "slug": "baseten-3-miliarde-dolari-serie-g-evaluare-30-miliarde-inferenta-en",
+  "lang": "EN",
+  "title": "Baseten, the platform companies use to run their own AI models, raises $3 billion at a valuation of up to $30 billion",
+  "published_at": "2026-12-11T10:28:46.849732+00:00",
+  "file": "stories/baseten-3-miliarde-dolari-serie-g-evaluare-30-miliarde-inferenta-en.png"
+ },
+ {
+  "slug": "orange-vodafone-number-verification-verificare-fara-cod-sms",
+  "lang": "RO",
+  "title": "Orange și Vodafone lansează împreună verificarea numărului de telefon fără cod prin SMS. Aplicațiile pot confirma clientul direct prin rețea",
+  "published_at": "2026-12-11T10:23:42.453927+00:00",
+  "file": "stories/orange-vodafone-number-verification-verificare-fara-cod-sms.png"
+ },
+ {
+  "slug": "orange-vodafone-number-verification-verificare-fara-cod-sms-en",
+  "lang": "EN",
+  "title": "Orange and Vodafone jointly launch phone number verification without SMS codes. Apps can confirm a customer's number directly through the network",
+  "published_at": "2026-12-11T10:23:42.453927+00:00",
+  "file": "stories/orange-vodafone-number-verification-verificare-fara-cod-sms-en.png"
+ },
+ {
+  "slug": "wall-street-scadere-3-la-suta-temeri-ai-fed-nvidia-nscale-en",
+  "lang": "EN",
+  "title": "Wall Street loses 3% in a day on fears AI boom is stalling. Nvidia falls 5.5% as Nscale scales back plans",
+  "published_at": "2026-12-11T10:10:10.322883+00:00",
+  "file": "stories/wall-street-scadere-3-la-suta-temeri-ai-fed-nvidia-nscale-en.png"
+ },
+ {
+  "slug": "wall-street-scadere-3-la-suta-temeri-ai-fed-nvidia-nscale",
+  "lang": "RO",
+  "title": "Wall Street pierde 3% într-o zi pe temeri că boomul AI se oprește. Nvidia scade cu 5,5%, iar Nscale își reduce planurile",
+  "published_at": "2026-12-11T10:10:10.322883+00:00",
+  "file": "stories/wall-street-scadere-3-la-suta-temeri-ai-fed-nvidia-nscale.png"
+ },
+ {
+  "slug": "seap-oprit-preventiv-adr-alerta-dnsc-vulnerabilitati-microsoft",
+  "lang": "RO",
+  "title": "SEAP, oprit preventiv de ADR după o alertă DNSC privind vulnerabilități critice Microsoft. Licitații cu termen joi la ora 15:00 au rămas în aer",
+  "published_at": "2026-12-11T10:06:47.965857+00:00",
+  "file": "stories/seap-oprit-preventiv-adr-alerta-dnsc-vulnerabilitati-microsoft.png"
+ },
+ {
+  "slug": "seap-oprit-preventiv-adr-alerta-dnsc-vulnerabilitati-microsoft-en",
+  "lang": "EN",
+  "title": "SEAP shut down as precaution by ADR after DNSC alert over critical Microsoft vulnerabilities. Tenders due Thursday at 15:00 left in limbo",
+  "published_at": "2026-12-11T10:06:47.965857+00:00",
+  "file": "stories/seap-oprit-preventiv-adr-alerta-dnsc-vulnerabilitati-microsoft-en.png"
+ },
+ {
+  "slug": "nucleo-ventures-granturi-catalitice-1-76-milioane-origin-bci",
+  "lang": "RO",
+  "title": "Nucleo Ventures dă granturi nerambursabile de 1,76 milioane de euro startup-urilor tech. Primul beneficiar e Origin BCI, care face o mână robotică",
+  "published_at": "2026-12-11T09:42:50.969663+00:00",
+  "file": "stories/nucleo-ventures-granturi-catalitice-1-76-milioane-origin-bci.png"
+ },
+ {
+  "slug": "nucleo-ventures-granturi-catalitice-1-76-milioane-origin-bci-en",
+  "lang": "EN",
+  "title": "Nucleo Ventures offers €1.76 million in non-repayable grants to tech startups. First recipient is Origin BCI, which is developing a robotic hand",
+  "published_at": "2026-12-11T09:42:50.969663+00:00",
+  "file": "stories/nucleo-ventures-granturi-catalitice-1-76-milioane-origin-bci-en.png"
+ },
+ {
+  "slug": "claude-duet-iese-din-research-preview-openai-retrage-gpt-5-o3-api",
+  "lang": "RO",
+  "title": "Claude Duet iese din testare fără listă de așteptare, dar nu și în UE. Aceeași săptămână, OpenAI scoate GPT-5 și o3 din API",
+  "published_at": "2026-12-11T09:21:59.011462+00:00",
+  "file": "stories/claude-duet-iese-din-research-preview-openai-retrage-gpt-5-o3-api.png"
+ },
+ {
+  "slug": "claude-duet-iese-din-research-preview-openai-retrage-gpt-5-o3-api-en",
+  "lang": "EN",
+  "title": "Claude Duet exits testing with no waitlist, but not in the EU. The same week, OpenAI removes GPT-5 and o3 from its API",
+  "published_at": "2026-12-11T09:21:59.011462+00:00",
+  "file": "stories/claude-duet-iese-din-research-preview-openai-retrage-gpt-5-o3-api-en.png"
+ },
+ {
+  "slug": "rxtx-radar-avertizare-timpurie-nato-innovation-fund-underline-ventures",
+  "lang": "RO",
+  "title": "Fondul NATO și Underline Ventures din România investesc într-un radar bulgar care vede dronele de la joasă altitudine. Runda RXTX: 3,2 milioane de euro",
+  "published_at": "2026-12-11T09:14:33.247352+00:00",
+  "file": "stories/rxtx-radar-avertizare-timpurie-nato-innovation-fund-underline-ventures.png"
+ },
+ {
+  "slug": "rxtx-radar-avertizare-timpurie-nato-innovation-fund-underline-ventures-en",
+  "lang": "EN",
+  "title": "NATO fund and Romania's Underline Ventures invest in Bulgarian radar that detects drones at low altitudes. RXTX round: 3.2 million euros",
+  "published_at": "2026-12-11T09:14:33.247352+00:00",
+  "file": "stories/rxtx-radar-avertizare-timpurie-nato-innovation-fund-underline-ventures-en.png"
+ },
+ {
+  "slug": "data-revolt-300000-euro-tehnologie-ai-produse-proprii-2029",
+  "lang": "RO",
+  "title": "Agenția românească Data Revolt a pus 300.000 de euro în tehnologie și AI. Vrea ca produsele proprii să aducă majoritatea veniturilor până în 2029",
+  "published_at": "2026-12-11T09:11:56.252112+00:00",
+  "file": "stories/data-revolt-300000-euro-tehnologie-ai-produse-proprii-2029.png"
+ },
+ {
+  "slug": "data-revolt-300000-euro-tehnologie-ai-produse-proprii-2029-en",
+  "lang": "EN",
+  "title": "Romanian agency Data Revolt invested 300,000 euros in technology and AI. It wants its own products to generate the majority of revenue by 2029",
+  "published_at": "2026-12-11T09:11:56.252112+00:00",
+  "file": "stories/data-revolt-300000-euro-tehnologie-ai-produse-proprii-2029-en.png"
+ },
+ {
+  "slug": "orange-cyberdefense-victime-extorcare-europa-aproape-dublu",
+  "lang": "RO",
+  "title": "Orange Cyberdefense: numărul firmelor europene victime ale extorcării cibernetice aproape s-a dublat în 2026, la 1.762",
+  "published_at": "2026-12-11T07:51:48.494936+00:00",
+  "file": "stories/orange-cyberdefense-victime-extorcare-europa-aproape-dublu.png"
+ },
+ {
+  "slug": "orange-cyberdefense-victime-extorcare-europa-aproape-dublu-en",
+  "lang": "EN",
+  "title": "Orange Cyberdefense: number of European companies targeted by cyber extortion nearly doubled in 2026 to 1,762",
+  "published_at": "2026-12-11T07:51:48.494936+00:00",
+  "file": "stories/orange-cyberdefense-victime-extorcare-europa-aproape-dublu-en.png"
+ },
+ {
+  "slug": "ibm-calcul-cuantic-venituri-30-miliarde-dolari",
+  "lang": "RO",
+  "title": "IBM pune pentru prima dată o cifră pe afacerea de calcul cuantic: 30 de miliarde de dolari pe an, într-un deceniu",
+  "published_at": "2026-12-11T07:48:22.84694+00:00",
+  "file": "stories/ibm-calcul-cuantic-venituri-30-miliarde-dolari.png"
+ },
+ {
+  "slug": "ibm-calcul-cuantic-venituri-30-miliarde-dolari-en",
+  "lang": "EN",
+  "title": "IBM puts a figure on its quantum computing business for the first time: $30 billion a year within a decade",
+  "published_at": "2026-12-11T07:48:22.84694+00:00",
+  "file": "stories/ibm-calcul-cuantic-venituri-30-miliarde-dolari-en.png"
+ },
+ {
+  "slug": "ikea-matter-gama-noua-ce-inseamna-pentru-cumparatori",
+  "lang": "RO",
+  "title": "IKEA trece toată gama smart pe Matter: priza la 9 euro și becurile ieftine schimbă pragul de intrare",
+  "published_at": "2026-12-11T07:00:00+00:00",
+  "file": "stories/ikea-matter-gama-noua-ce-inseamna-pentru-cumparatori.png"
+ },
+ {
+  "slug": "ikea-matter-gama-noua-ce-inseamna-pentru-cumparatori-en",
+  "lang": "EN",
+  "title": "IKEA moves its entire smart range to Matter: 9-euro plug and low-cost bulbs lower the entry barrier",
+  "published_at": "2026-12-11T07:00:00+00:00",
+  "file": "stories/ikea-matter-gama-noua-ce-inseamna-pentru-cumparatori-en.png"
+ },
+ {
   "slug": "contor-consum-100-lei-ce-afli-despre-factura",
   "lang": "RO",
   "title": "Ce afli despre factură cu un contor de consum de 100 de lei",
   "published_at": "2026-12-10T13:00:00+00:00",
   "file": "stories/contor-consum-100-lei-ce-afli-despre-factura.png"
+ },
+ {
+  "slug": "contor-consum-100-lei-ce-afli-despre-factura-en",
+  "lang": "EN",
+  "title": "What a 100-lei energy meter can tell you about your bill",
+  "published_at": "2026-12-10T13:00:00+00:00",
+  "file": "stories/contor-consum-100-lei-ce-afli-despre-factura-en.png"
  },
  {
   "slug": "thomas-moller-lybaek-lego-model-talent-bazat-pe-competente-ai-en",
@@ -168,6 +385,20 @@
   "file": "stories/camerele-intra-in-matter-1-5-ce-inseamna.png"
  },
  {
+  "slug": "camerele-intra-in-matter-1-5-ce-inseamna-en",
+  "lang": "EN",
+  "title": "Cameras join Matter: what the standard changes for those who want to ditch separate apps",
+  "published_at": "2026-12-10T07:00:00+00:00",
+  "file": "stories/camerele-intra-in-matter-1-5-ce-inseamna-en.png"
+ },
+ {
+  "slug": "shelly-crestere-29-8-la-suta-noua-luni-2026-en",
+  "lang": "EN",
+  "title": "Shelly grows 29.8% to €112.8 million in first nine months, just ahead of Schneider takeover",
+  "published_at": "2026-12-09T13:00:00+00:00",
+  "file": "stories/shelly-crestere-29-8-la-suta-noua-luni-2026-en.png"
+ },
+ {
   "slug": "shelly-crestere-29-8-la-suta-noua-luni-2026",
   "lang": "RO",
   "title": "Shelly crește cu 29,8% în primele nouă luni, la 112,8 milioane de euro, chiar înainte de preluarea de către Schneider",
@@ -294,11 +525,25 @@
   "file": "stories/home-assistant-2026-12-smartthings-fitbit-voce-locala.png"
  },
  {
+  "slug": "home-assistant-2026-12-smartthings-fitbit-voce-locala-en",
+  "lang": "EN",
+  "title": "Home Assistant 2026.12: new SmartThings integration, Fitbit removed and local wake word verification",
+  "published_at": "2026-12-09T07:00:00+00:00",
+  "file": "stories/home-assistant-2026-12-smartthings-fitbit-voce-locala-en.png"
+ },
+ {
   "slug": "pompa-caldura-termostat-smart-cost-lunar-iarna-romania",
   "lang": "RO",
   "title": "Pompă de căldură și termostat smart: cât costă o lună de iarnă într-o casă din România",
   "published_at": "2026-12-08T13:00:00+00:00",
   "file": "stories/pompa-caldura-termostat-smart-cost-lunar-iarna-romania.png"
+ },
+ {
+  "slug": "pompa-caldura-termostat-smart-cost-lunar-iarna-romania-en",
+  "lang": "EN",
+  "title": "Heat pump and smart thermostat: the cost of a winter month in a Romanian home",
+  "published_at": "2026-12-08T13:00:00+00:00",
+  "file": "stories/pompa-caldura-termostat-smart-cost-lunar-iarna-romania-en.png"
  },
  {
   "slug": "centre-de-date-ai-romania-bulgaria-asamblare-racire-greenscale",
@@ -455,6 +700,13 @@
   "file": "stories/endava-wtw-echipa-varsovia-asigurari-trei-ani-en.png"
  },
  {
+  "slug": "philips-hue-custom-ai-behaviors-hue-bridge-pro-en",
+  "lang": "EN",
+  "title": "Philips Hue launches AI-created automations, but only for Hue Bridge Pro, whose price has risen 50%",
+  "published_at": "2026-12-08T07:00:00+00:00",
+  "file": "stories/philips-hue-custom-ai-behaviors-hue-bridge-pro-en.png"
+ },
+ {
   "slug": "philips-hue-custom-ai-behaviors-hue-bridge-pro",
   "lang": "RO",
   "title": "Philips Hue lansează automatizări create cu AI, dar doar pentru Hue Bridge Pro, al cărei preț a crescut cu 50%",
@@ -565,6 +817,13 @@
   "title": "Thread, explicat simplu: ce este un border router și de ce s-ar putea să ai deja unul acasă",
   "published_at": "2026-12-07T13:00:00+00:00",
   "file": "stories/thread-explicat-border-router-ce-ai-deja-acasa.png"
+ },
+ {
+  "slug": "thread-explicat-border-router-ce-ai-deja-acasa-en",
+  "lang": "EN",
+  "title": "Thread, explained simply: what a border router is and why you may already have one at home",
+  "published_at": "2026-12-07T13:00:00+00:00",
+  "file": "stories/thread-explicat-border-router-ce-ai-deja-acasa-en.png"
  },
  {
   "slug": "woolworths-bresa-date-14-milioane-clienti-australia",
@@ -798,6 +1057,20 @@
   "file": "stories/abonamente-smart-home-ring-google-alexa-smartthings-cat-platesti.png"
  },
  {
+  "slug": "abonamente-smart-home-ring-google-alexa-smartthings-cat-platesti-en",
+  "lang": "EN",
+  "title": "Smart home subscriptions add up: Ring, Google Home Premium, Alexa+ and SmartThings. What a household pays per year",
+  "published_at": "2026-12-07T07:00:00+00:00",
+  "file": "stories/abonamente-smart-home-ring-google-alexa-smartthings-cat-platesti-en.png"
+ },
+ {
+  "slug": "smart-home-parinti-care-locuiesc-singuri-en",
+  "lang": "EN",
+  "title": "Smart homes for parents living alone: discreet sensors instead of cameras",
+  "published_at": "2026-12-06T13:00:00+00:00",
+  "file": "stories/smart-home-parinti-care-locuiesc-singuri-en.png"
+ },
+ {
   "slug": "smart-home-parinti-care-locuiesc-singuri",
   "lang": "RO",
   "title": "Smart home pentru părinții care locuiesc singuri: senzori discreți în loc de camere",
@@ -812,11 +1085,25 @@
   "file": "stories/senzor-inundatie-50-lei-vs-daune-asigurare.png"
  },
  {
+  "slug": "senzor-inundatie-50-lei-vs-daune-asigurare-en",
+  "lang": "EN",
+  "title": "A 50-lei flood sensor versus flooding the neighbor downstairs. What insurance covers and what it does not",
+  "published_at": "2026-12-06T07:00:00+00:00",
+  "file": "stories/senzor-inundatie-50-lei-vs-daune-asigurare-en.png"
+ },
+ {
   "slug": "smart-home-pentru-chiriasi-fara-gauri-in-pereti",
   "lang": "RO",
   "title": "Smart home pentru chiriași: ce poți automatiza fără să dai o gaură în perete",
   "published_at": "2026-12-05T13:00:00+00:00",
   "file": "stories/smart-home-pentru-chiriasi-fara-gauri-in-pereti.png"
+ },
+ {
+  "slug": "smart-home-pentru-chiriasi-fara-gauri-in-pereti-en",
+  "lang": "EN",
+  "title": "Smart home for renters: what you can automate without drilling a hole in the wall",
+  "published_at": "2026-12-05T13:00:00+00:00",
+  "file": "stories/smart-home-pentru-chiriasi-fara-gauri-in-pereti-en.png"
  },
  {
   "slug": "cadouri-smart-home-sub-200-lei-fara-abonament",
@@ -826,11 +1113,25 @@
   "file": "stories/cadouri-smart-home-sub-200-lei-fara-abonament.png"
  },
  {
+  "slug": "cadouri-smart-home-sub-200-lei-fara-abonament-en",
+  "lang": "EN",
+  "title": "Smart home gifts under 200 lei, no subscription required: what is worth putting under the tree",
+  "published_at": "2026-12-05T07:00:00+00:00",
+  "file": "stories/cadouri-smart-home-sub-200-lei-fara-abonament-en.png"
+ },
+ {
   "slug": "gemini-for-home-alexa-plus-europa-cand-vorbesc-romaneste",
   "lang": "RO",
   "title": "Gemini for Home și Alexa+ au ajuns în mare parte din Europa. Româna nu e încă pe listă",
   "published_at": "2026-12-04T13:00:00+00:00",
   "file": "stories/gemini-for-home-alexa-plus-europa-cand-vorbesc-romaneste.png"
+ },
+ {
+  "slug": "gemini-for-home-alexa-plus-europa-cand-vorbesc-romaneste-en",
+  "lang": "EN",
+  "title": "Gemini for Home and Alexa+ reach much of Europe. Romanian is not yet on the list",
+  "published_at": "2026-12-04T13:00:00+00:00",
+  "file": "stories/gemini-for-home-alexa-plus-europa-cand-vorbesc-romaneste-en.png"
  },
  {
   "slug": "microsoft-plecari-voluntare-60000-angajati-termen-9-decembrie",
@@ -903,18 +1204,18 @@
   "file": "stories/tenderingos-startup-licitatii-seap-540000-euro.png"
  },
  {
-  "slug": "google-sediu-afi-central-tower-fosta-cladire-bancorex-10000-mp",
-  "lang": "RO",
-  "title": "Google își mută sediul din București în fosta clădire Bancorex, pe circa 10.000 de metri pătrați",
-  "published_at": "2026-12-04T10:28:39.120882+00:00",
-  "file": "stories/google-sediu-afi-central-tower-fosta-cladire-bancorex-10000-mp.png"
- },
- {
   "slug": "google-sediu-afi-central-tower-fosta-cladire-bancorex-10000-mp-en",
   "lang": "EN",
   "title": "Google to move Bucharest headquarters to former Bancorex building, taking around 10,000 square meters",
   "published_at": "2026-12-04T10:28:39.120882+00:00",
   "file": "stories/google-sediu-afi-central-tower-fosta-cladire-bancorex-10000-mp-en.png"
+ },
+ {
+  "slug": "google-sediu-afi-central-tower-fosta-cladire-bancorex-10000-mp",
+  "lang": "RO",
+  "title": "Google își mută sediul din București în fosta clădire Bancorex, pe circa 10.000 de metri pătrați",
+  "published_at": "2026-12-04T10:28:39.120882+00:00",
+  "file": "stories/google-sediu-afi-central-tower-fosta-cladire-bancorex-10000-mp.png"
  },
  {
   "slug": "cloudxedge-liberty-global-extindere-alte-tari-2027",
@@ -1064,6 +1365,13 @@
   "file": "stories/prosumatori-baterii-cernavoda-august-bonus-electrica-iarna.png"
  },
  {
+  "slug": "prosumatori-baterii-cernavoda-august-bonus-electrica-iarna-en",
+  "lang": "EN",
+  "title": "Prosumer batteries covered nearly a Cernavodă reactor's output in August. What they can do in winter",
+  "published_at": "2026-12-04T07:00:00+00:00",
+  "file": "stories/prosumatori-baterii-cernavoda-august-bonus-electrica-iarna-en.png"
+ },
+ {
   "slug": "cashclub-merchant-magazine-online-cost-per-vanzare",
   "lang": "RO",
   "title": "CashClub lansează Merchant: magazinele online se listează gratuit și plătesc doar pentru vânzările generate",
@@ -1125,6 +1433,13 @@
   "title": "Tariful dinamic PPC Ore Smart+, pe înțelesul tuturor: cât economisești dacă muți mașina de spălat vase noaptea",
   "published_at": "2026-12-03T13:00:00+00:00",
   "file": "stories/ppc-ore-smart-plus-tarif-dinamic-electrocasnice-cat-economisesti.png"
+ },
+ {
+  "slug": "ppc-ore-smart-plus-tarif-dinamic-electrocasnice-cat-economisesti-en",
+  "lang": "EN",
+  "title": "PPC Ore Smart+ dynamic pricing explained: how much you save by running the dishwasher at night",
+  "published_at": "2026-12-03T13:00:00+00:00",
+  "file": "stories/ppc-ore-smart-plus-tarif-dinamic-electrocasnice-cat-economisesti-en.png"
  },
  {
   "slug": "perplexity-atac-ai-autonom-cairn-amazon-bedrock-en",
@@ -1216,6 +1531,13 @@
   "title": "Florin Popa, Orange Business: 53.000 de angajați Orange folosesc zilnic platforma internă de AI, iar datele nu pleacă din Europa",
   "published_at": "2026-12-03T09:00:00+00:00",
   "file": "stories/florin-popa-orange-business-live-intelligence-53000-angajati-ai-zilnic.png"
+ },
+ {
+  "slug": "florin-popa-orange-business-live-intelligence-53000-angajati-ai-zilnic-en",
+  "lang": "EN",
+  "title": "Florin Popa, Orange Business: 53,000 Orange employees use the internal AI platform daily, and data does not leave Europe",
+  "published_at": "2026-12-03T09:00:00+00:00",
+  "file": "stories/florin-popa-orange-business-live-intelligence-53000-angajati-ai-zilnic-en.png"
  },
  {
   "slug": "openai-aws-gpt-6-cyber-bedrock-25-milioane-credite",
@@ -1421,6 +1743,13 @@
   "file": "stories/meari-1-1-milioane-camere-baby-monitor-300-branduri.png"
  },
  {
+  "slug": "meari-1-1-milioane-camere-baby-monitor-300-branduri-en",
+  "lang": "EN",
+  "title": "Meari breaches: 1.1 million cameras and baby monitors exposed, sold under more than 300 brands",
+  "published_at": "2026-12-03T07:00:00+00:00",
+  "file": "stories/meari-1-1-milioane-camere-baby-monitor-300-branduri-en.png"
+ },
+ {
   "slug": "catalin-lupoaie-bcr-doar-6-la-suta-firme-ai-rating-transparent",
   "lang": "RO",
   "title": "Cătălin Lupoaie, BCR: doar 6% dintre firmele din România folosesc AI, deși 80% dintre angajații lor îl folosesc deja",
@@ -1428,11 +1757,25 @@
   "file": "stories/catalin-lupoaie-bcr-doar-6-la-suta-firme-ai-rating-transparent.png"
  },
  {
+  "slug": "catalin-lupoaie-bcr-doar-6-la-suta-firme-ai-rating-transparent-en",
+  "lang": "EN",
+  "title": "Cătălin Lupoaie, BCR: Only 6% of Romanian companies use AI, although 80% of their employees already do",
+  "published_at": "2026-12-03T06:45:00+00:00",
+  "file": "stories/catalin-lupoaie-bcr-doar-6-la-suta-firme-ai-rating-transparent-en.png"
+ },
+ {
   "slug": "roku-iese-din-smart-home-ce-faci-cand-producatorul-abandoneaza",
   "lang": "RO",
   "title": "Roku iese din smart home, ecobee oprește un întrerupător. Ce faci când producătorul abandonează dispozitivele",
   "published_at": "2026-12-02T13:00:00+00:00",
   "file": "stories/roku-iese-din-smart-home-ce-faci-cand-producatorul-abandoneaza.png"
+ },
+ {
+  "slug": "roku-iese-din-smart-home-ce-faci-cand-producatorul-abandoneaza-en",
+  "lang": "EN",
+  "title": "Roku exits smart home, ecobee retires a switch. What to do when the manufacturer abandons devices",
+  "published_at": "2026-12-02T13:00:00+00:00",
+  "file": "stories/roku-iese-din-smart-home-ce-faci-cand-producatorul-abandoneaza-en.png"
  },
  {
   "slug": "amazon-quick-docs-sheets-slides-rival-word-excel-powerpoint-en",
@@ -1974,11 +2317,25 @@
   "file": "stories/luminite-craciun-priza-smart-cat-costa-sezonul.png"
  },
  {
+  "slug": "luminite-craciun-priza-smart-cat-costa-sezonul-en",
+  "lang": "EN",
+  "title": "Christmas lights with a smart plug: the cost of a full season and savings from a schedule",
+  "published_at": "2026-12-02T07:00:00+00:00",
+  "file": "stories/luminite-craciun-priza-smart-cat-costa-sezonul-en.png"
+ },
+ {
   "slug": "baterii-afm-cerere-dubla-cum-se-decide-cine-primeste-15000-lei",
   "lang": "RO",
   "title": "Baterii acasă prin AFM: cererea e dublă față de buget. Cum se decide cine primește cei 15.000 de lei",
   "published_at": "2026-12-01T13:00:00+00:00",
   "file": "stories/baterii-afm-cerere-dubla-cum-se-decide-cine-primeste-15000-lei.png"
+ },
+ {
+  "slug": "baterii-afm-cerere-dubla-cum-se-decide-cine-primeste-15000-lei-en",
+  "lang": "EN",
+  "title": "Home batteries through AFM: demand is twice the budget. How the 15,000 lei grants will be awarded",
+  "published_at": "2026-12-01T13:00:00+00:00",
+  "file": "stories/baterii-afm-cerere-dubla-cum-se-decide-cine-primeste-15000-lei-en.png"
  },
  {
   "slug": "romania-digitala-1-decembrie-2026-raport-fibra-campioana-utilizatori-codasi-en",
@@ -2002,11 +2359,32 @@
   "file": "stories/schneider-electric-shelly-1-2-miliarde-euro-ce-inseamna.png"
  },
  {
+  "slug": "schneider-electric-shelly-1-2-miliarde-euro-ce-inseamna-en",
+  "lang": "EN",
+  "title": "Schneider Electric buys Shelly for 1.2 billion euros. What changes for people with Shelly relays in their electrical panels",
+  "published_at": "2026-12-01T07:00:00+00:00",
+  "file": "stories/schneider-electric-shelly-1-2-miliarde-euro-ce-inseamna-en.png"
+ },
+ {
   "slug": "ordin-anre-67-2026-prosumatori-ce-verifici-pana-la-1-ianuarie",
   "lang": "RO",
   "title": "Ordinul ANRE 67/2026 pentru prosumatori: ce verifici pe facturi până la 1 ianuarie",
   "published_at": "2026-11-30T13:00:00+00:00",
   "file": "stories/ordin-anre-67-2026-prosumatori-ce-verifici-pana-la-1-ianuarie.png"
+ },
+ {
+  "slug": "ordin-anre-67-2026-prosumatori-ce-verifici-pana-la-1-ianuarie-en",
+  "lang": "EN",
+  "title": "ANRE Order 67/2026 for prosumers: what to check on bills before 1 January",
+  "published_at": "2026-11-30T13:00:00+00:00",
+  "file": "stories/ordin-anre-67-2026-prosumatori-ce-verifici-pana-la-1-ianuarie-en.png"
+ },
+ {
+  "slug": "smartthings-home-assistant-plan-developer-4-99-dolari-en",
+  "lang": "EN",
+  "title": "SmartThings charges $4.99 a month for Home Assistant integration. Current integration stops working after December 15",
+  "published_at": "2026-11-30T07:00:00+00:00",
+  "file": "stories/smartthings-home-assistant-plan-developer-4-99-dolari-en.png"
  },
  {
   "slug": "smartthings-home-assistant-plan-developer-4-99-dolari",
@@ -2035,6 +2413,13 @@
   "title": "Susana Bernal (ex-IKEA) și Alexandra Illiashova (Danone): brandurile trebuie să convingă acum și oamenii, și algoritmii",
   "published_at": "2026-11-27T14:30:00+00:00",
   "file": "stories/susana-bernal-ikea-alexandra-illiashova-danone-branduri-oameni-si-algoritmi.png"
+ },
+ {
+  "slug": "susana-bernal-ikea-alexandra-illiashova-danone-branduri-oameni-si-algoritmi-en",
+  "lang": "EN",
+  "title": "Susana Bernal (ex-IKEA) and Alexandra Illiashova (Danone): brands must now convince both people and algorithms",
+  "published_at": "2026-11-27T14:30:00+00:00",
+  "file": "stories/susana-bernal-ikea-alexandra-illiashova-danone-branduri-oameni-si-algoritmi-en.png"
  },
  {
   "slug": "ue-fond-suveran-tehnologie-50-miliarde-euro-ai-cuantic-en",
