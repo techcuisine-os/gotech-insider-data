@@ -1,5 +1,19 @@
 [
  {
+  "slug": "cade-internetul-casa-mai-functioneaza-local-vs-cloud",
+  "lang": "RO",
+  "title": "Când cade internetul, casa ta mai funcționează? Diferența dintre control local și cloud",
+  "published_at": "2026-12-12T07:00:00+00:00",
+  "file": "stories/cade-internetul-casa-mai-functioneaza-local-vs-cloud.png"
+ },
+ {
+  "slug": "cade-internetul-casa-mai-functioneaza-local-vs-cloud-en",
+  "lang": "EN",
+  "title": "When the internet goes down, does your home still work? The difference between local and cloud control",
+  "published_at": "2026-12-12T07:00:00+00:00",
+  "file": "stories/cade-internetul-casa-mai-functioneaza-local-vs-cloud-en.png"
+ },
+ {
   "slug": "ancom-reia-concedierile-inalta-curte-160-posturi-desfiintate",
   "lang": "RO",
   "title": "ANCOM reia concedierile după decizia Înaltei Curți: 160 de posturi desființate, dintre care 89 ocupate",
@@ -98,18 +112,18 @@
   "file": "stories/wall-street-scadere-3-la-suta-temeri-ai-fed-nvidia-nscale.png"
  },
  {
-  "slug": "seap-oprit-preventiv-adr-alerta-dnsc-vulnerabilitati-microsoft",
-  "lang": "RO",
-  "title": "SEAP, oprit preventiv de ADR după o alertă DNSC privind vulnerabilități critice Microsoft. Licitații cu termen joi la ora 15:00 au rămas în aer",
-  "published_at": "2026-12-11T10:06:47.965857+00:00",
-  "file": "stories/seap-oprit-preventiv-adr-alerta-dnsc-vulnerabilitati-microsoft.png"
- },
- {
   "slug": "seap-oprit-preventiv-adr-alerta-dnsc-vulnerabilitati-microsoft-en",
   "lang": "EN",
   "title": "SEAP shut down as precaution by ADR after DNSC alert over critical Microsoft vulnerabilities. Tenders due Thursday at 15:00 left in limbo",
   "published_at": "2026-12-11T10:06:47.965857+00:00",
   "file": "stories/seap-oprit-preventiv-adr-alerta-dnsc-vulnerabilitati-microsoft-en.png"
+ },
+ {
+  "slug": "seap-oprit-preventiv-adr-alerta-dnsc-vulnerabilitati-microsoft",
+  "lang": "RO",
+  "title": "SEAP, oprit preventiv de ADR după o alertă DNSC privind vulnerabilități critice Microsoft. Licitații cu termen joi la ora 15:00 au rămas în aer",
+  "published_at": "2026-12-11T10:06:47.965857+00:00",
+  "file": "stories/seap-oprit-preventiv-adr-alerta-dnsc-vulnerabilitati-microsoft.png"
  },
  {
   "slug": "nucleo-ventures-granturi-catalitice-1-76-milioane-origin-bci",
