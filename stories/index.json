@@ -1,5 +1,75 @@
 [
  {
+  "slug": "stb-foaia-de-parcurs-electronica-1250-vehicule-4300-soferi",
+  "lang": "RO",
+  "title": "STB renunță la foile de parcurs pe hârtie: peste 1.250 de autobuze, tramvaie și troleibuze trec pe evidență electronică",
+  "published_at": "2026-12-12T14:30:00+00:00",
+  "file": "stories/stb-foaia-de-parcurs-electronica-1250-vehicule-4300-soferi.png"
+ },
+ {
+  "slug": "stb-foaia-de-parcurs-electronica-1250-vehicule-4300-soferi-en",
+  "lang": "EN",
+  "title": "STB drops paper trip sheets: more than 1,250 buses, trams and trolleybuses switch to electronic records",
+  "published_at": "2026-12-12T14:30:00+00:00",
+  "file": "stories/stb-foaia-de-parcurs-electronica-1250-vehicule-4300-soferi-en.png"
+ },
+ {
+  "slug": "microsoft-mai-code-2-1-egaleaza-gpt-6-2-astra-cost-zece-ori-mai-mic",
+  "lang": "RO",
+  "title": "Microsoft MAI Code 2.1 egalează GPT-6.2 Astra la programare, la un cost pe sarcină de aproape zece ori mai mic",
+  "published_at": "2026-12-12T14:00:00+00:00",
+  "file": "stories/microsoft-mai-code-2-1-egaleaza-gpt-6-2-astra-cost-zece-ori-mai-mic.png"
+ },
+ {
+  "slug": "microsoft-mai-code-2-1-egaleaza-gpt-6-2-astra-cost-zece-ori-mai-mic-en",
+  "lang": "EN",
+  "title": "Microsoft MAI Code 2.1 matches GPT-6.2 Astra at coding for nearly ten times less per task",
+  "published_at": "2026-12-12T14:00:00+00:00",
+  "file": "stories/microsoft-mai-code-2-1-egaleaza-gpt-6-2-astra-cost-zece-ori-mai-mic-en.png"
+ },
+ {
+  "slug": "incuietori-smart-romania-adoptie-timpurie-yale-linus-l2-lite",
+  "lang": "RO",
+  "title": "Încuietorile smart în România: o piață aflată încă la început, unde contează prețul și suportul",
+  "published_at": "2026-12-12T13:00:00+00:00",
+  "file": "stories/incuietori-smart-romania-adoptie-timpurie-yale-linus-l2-lite.png"
+ },
+ {
+  "slug": "incuietori-smart-romania-adoptie-timpurie-yale-linus-l2-lite-en",
+  "lang": "EN",
+  "title": "Smart locks in Romania: A market still in its infancy, where price and support matter",
+  "published_at": "2026-12-12T13:00:00+00:00",
+  "file": "stories/incuietori-smart-romania-adoptie-timpurie-yale-linus-l2-lite-en.png"
+ },
+ {
+  "slug": "openai-consum-energie-apa-per-interogare-chatgpt-codex",
+  "lang": "RO",
+  "title": "Cât consumă o întrebare pusă lui ChatGPT: 0,33 Wh și 0,002 ml de apă la mediană, arată primele cifre măsurate publicate de OpenAI",
+  "published_at": "2026-12-12T12:00:00+00:00",
+  "file": "stories/openai-consum-energie-apa-per-interogare-chatgpt-codex.png"
+ },
+ {
+  "slug": "openai-consum-energie-apa-per-interogare-chatgpt-codex-en",
+  "lang": "EN",
+  "title": "How much does a ChatGPT query consume? 0.33 Wh and 0.002 ml of water at the median, OpenAI's first published figures based on measurements show",
+  "published_at": "2026-12-12T12:00:00+00:00",
+  "file": "stories/openai-consum-energie-apa-per-interogare-chatgpt-codex-en.png"
+ },
+ {
+  "slug": "dario-amodei-time-persoana-anului-2026-anthropic",
+  "lang": "RO",
+  "title": "Dario Amodei, directorul Anthropic, este Persoana anului 2026 pentru TIME. „Cred că lucrurile se vor înrăutăți o vreme”",
+  "published_at": "2026-12-12T08:00:00+00:00",
+  "file": "stories/dario-amodei-time-persoana-anului-2026-anthropic.png"
+ },
+ {
+  "slug": "dario-amodei-time-persoana-anului-2026-anthropic-en",
+  "lang": "EN",
+  "title": "Anthropic CEO Dario Amodei is TIME’s 2026 Person of the Year. “I think things will get worse for a while”",
+  "published_at": "2026-12-12T08:00:00+00:00",
+  "file": "stories/dario-amodei-time-persoana-anului-2026-anthropic-en.png"
+ },
+ {
   "slug": "cade-internetul-casa-mai-functioneaza-local-vs-cloud",
   "lang": "RO",
   "title": "Când cade internetul, casa ta mai funcționează? Diferența dintre control local și cloud",
