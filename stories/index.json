@@ -1,5 +1,47 @@
 [
  {
+  "slug": "incarcare-masina-electrica-acasa-noaptea-tarif-dinamic",
+  "lang": "RO",
+  "title": "Mașina electrică încărcată acasă, noaptea, pe tarif dinamic: cât economisești la 1.000 de km pe lună",
+  "published_at": "2026-12-13T13:00:00+00:00",
+  "file": "stories/incarcare-masina-electrica-acasa-noaptea-tarif-dinamic.png"
+ },
+ {
+  "slug": "incarcare-masina-electrica-acasa-noaptea-tarif-dinamic-en",
+  "lang": "EN",
+  "title": "Charging an electric car at home overnight on a dynamic tariff: how much you save over 1,000 km a month",
+  "published_at": "2026-12-13T13:00:00+00:00",
+  "file": "stories/incarcare-masina-electrica-acasa-noaptea-tarif-dinamic-en.png"
+ },
+ {
+  "slug": "cyber-folks-php-8-2-70-la-suta-site-uri-romania-vulnerabile-2027",
+  "lang": "RO",
+  "title": "Aproximativ 70% dintre site-urile din România pot deveni vulnerabile din 1 ianuarie 2027, când PHP 8.2 nu mai primește patch-uri de securitate",
+  "published_at": "2026-12-13T08:00:00+00:00",
+  "file": "stories/cyber-folks-php-8-2-70-la-suta-site-uri-romania-vulnerabile-2027.png"
+ },
+ {
+  "slug": "cyber-folks-php-8-2-70-la-suta-site-uri-romania-vulnerabile-2027-en",
+  "lang": "EN",
+  "title": "Approximately 70% of Romanian websites could become vulnerable from January 1, 2027, when PHP 8.2 stops receiving security patches",
+  "published_at": "2026-12-13T08:00:00+00:00",
+  "file": "stories/cyber-folks-php-8-2-70-la-suta-site-uri-romania-vulnerabile-2027-en.png"
+ },
+ {
+  "slug": "esphome-2026-11-esp32-thread-border-router",
+  "lang": "RO",
+  "title": "ESPHome 2026.11 transformă o placă ESP32 într-un border router Thread",
+  "published_at": "2026-12-13T07:00:00+00:00",
+  "file": "stories/esphome-2026-11-esp32-thread-border-router.png"
+ },
+ {
+  "slug": "esphome-2026-11-esp32-thread-border-router-en",
+  "lang": "EN",
+  "title": "ESPHome 2026.11 turns an ESP32 board into a Thread border router",
+  "published_at": "2026-12-13T07:00:00+00:00",
+  "file": "stories/esphome-2026-11-esp32-thread-border-router-en.png"
+ },
+ {
   "slug": "stb-foaia-de-parcurs-electronica-1250-vehicule-4300-soferi",
   "lang": "RO",
   "title": "STB renunță la foile de parcurs pe hârtie: peste 1.250 de autobuze, tramvaie și troleibuze trec pe evidență electronică",
