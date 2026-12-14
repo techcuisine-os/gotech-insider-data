@@ -1,10 +1,45 @@
 [
  {
-  "slug": "incarcare-masina-electrica-acasa-noaptea-tarif-dinamic",
+  "slug": "romania-startup-scaleup-awards-2027-inscrieri-18-categorii-rotsa",
   "lang": "RO",
-  "title": "Mașina electrică încărcată acasă, noaptea, pe tarif dinamic: cât economisești la 1.000 de km pe lună",
-  "published_at": "2026-12-13T13:00:00+00:00",
-  "file": "stories/incarcare-masina-electrica-acasa-noaptea-tarif-dinamic.png"
+  "title": "Au început înscrierile la Romania Startup & Scaleup Awards: 18 categorii pentru startup-uri din România și Republica Moldova, gala pe 25 februarie",
+  "published_at": "2026-12-13T14:30:00+00:00",
+  "file": "stories/romania-startup-scaleup-awards-2027-inscrieri-18-categorii-rotsa.png"
+ },
+ {
+  "slug": "romania-startup-scaleup-awards-2027-inscrieri-18-categorii-rotsa-en",
+  "lang": "EN",
+  "title": "Entries open for Romania Startup & Scaleup Awards: 18 categories for startups from Romania and the Republic of Moldova, gala on February 25",
+  "published_at": "2026-12-13T14:30:00+00:00",
+  "file": "stories/romania-startup-scaleup-awards-2027-inscrieri-18-categorii-rotsa-en.png"
+ },
+ {
+  "slug": "ucl-radiologi-ai-impreuna-tumori-cerebrale-nature-communications",
+  "lang": "RO",
+  "title": "Radiologii și AI-ul citesc mai bine RMN-urile cu tumori cerebrale când se ajută reciproc, arată un studiu UCL",
+  "published_at": "2026-12-13T14:20:00+00:00",
+  "file": "stories/ucl-radiologi-ai-impreuna-tumori-cerebrale-nature-communications.png"
+ },
+ {
+  "slug": "ucl-radiologi-ai-impreuna-tumori-cerebrale-nature-communications-en",
+  "lang": "EN",
+  "title": "Radiologists and AI read brain tumour MRI scans more accurately when they help each other, UCL study finds",
+  "published_at": "2026-12-13T14:20:00+00:00",
+  "file": "stories/ucl-radiologi-ai-impreuna-tumori-cerebrale-nature-communications-en.png"
+ },
+ {
+  "slug": "google-gemini-transcribe-1-live-1-transcriere-opt-ore-apeluri",
+  "lang": "RO",
+  "title": "Google lansează două modele de transcriere Gemini: unul pentru apeluri telefonice live, altul pentru înregistrări de până la opt ore",
+  "published_at": "2026-12-13T13:20:00+00:00",
+  "file": "stories/google-gemini-transcribe-1-live-1-transcriere-opt-ore-apeluri.png"
+ },
+ {
+  "slug": "google-gemini-transcribe-1-live-1-transcriere-opt-ore-apeluri-en",
+  "lang": "EN",
+  "title": "Google launches two Gemini transcription models: one for live phone calls, another for recordings of up to eight hours",
+  "published_at": "2026-12-13T13:20:00+00:00",
+  "file": "stories/google-gemini-transcribe-1-live-1-transcriere-opt-ore-apeluri-en.png"
  },
  {
   "slug": "incarcare-masina-electrica-acasa-noaptea-tarif-dinamic-en",
@@ -12,6 +47,13 @@
   "title": "Charging an electric car at home overnight on a dynamic tariff: how much you save over 1,000 km a month",
   "published_at": "2026-12-13T13:00:00+00:00",
   "file": "stories/incarcare-masina-electrica-acasa-noaptea-tarif-dinamic-en.png"
+ },
+ {
+  "slug": "incarcare-masina-electrica-acasa-noaptea-tarif-dinamic",
+  "lang": "RO",
+  "title": "Mașina electrică încărcată acasă, noaptea, pe tarif dinamic: cât economisești la 1.000 de km pe lună",
+  "published_at": "2026-12-13T13:00:00+00:00",
+  "file": "stories/incarcare-masina-electrica-acasa-noaptea-tarif-dinamic.png"
  },
  {
   "slug": "cyber-folks-php-8-2-70-la-suta-site-uri-romania-vulnerabile-2027",
@@ -168,18 +210,18 @@
   "file": "stories/deepseek-listare-shanghai-evaluare-250-miliarde-dolari-en.png"
  },
  {
-  "slug": "apartamente-noi-2026-smart-home-supraevaluat-ce-cer-cumparatorii",
-  "lang": "RO",
-  "title": "Dezvoltatorii spun că termenul „smart home” e supraevaluat. Ce cer de fapt cumpărătorii de apartamente noi în 2026",
-  "published_at": "2026-12-11T13:00:00+00:00",
-  "file": "stories/apartamente-noi-2026-smart-home-supraevaluat-ce-cer-cumparatorii.png"
- },
- {
   "slug": "apartamente-noi-2026-smart-home-supraevaluat-ce-cer-cumparatorii-en",
   "lang": "EN",
   "title": "Developers say the term 'smart home' is overrated. What buyers of new apartments really want in 2026",
   "published_at": "2026-12-11T13:00:00+00:00",
   "file": "stories/apartamente-noi-2026-smart-home-supraevaluat-ce-cer-cumparatorii-en.png"
+ },
+ {
+  "slug": "apartamente-noi-2026-smart-home-supraevaluat-ce-cer-cumparatorii",
+  "lang": "RO",
+  "title": "Dezvoltatorii spun că termenul „smart home” e supraevaluat. Ce cer de fapt cumpărătorii de apartamente noi în 2026",
+  "published_at": "2026-12-11T13:00:00+00:00",
+  "file": "stories/apartamente-noi-2026-smart-home-supraevaluat-ce-cer-cumparatorii.png"
  },
  {
   "slug": "baseten-3-miliarde-dolari-serie-g-evaluare-30-miliarde-inferenta",
@@ -322,18 +364,18 @@
   "file": "stories/ibm-calcul-cuantic-venituri-30-miliarde-dolari-en.png"
  },
  {
-  "slug": "ikea-matter-gama-noua-ce-inseamna-pentru-cumparatori",
-  "lang": "RO",
-  "title": "IKEA trece toată gama smart pe Matter: priza la 9 euro și becurile ieftine schimbă pragul de intrare",
-  "published_at": "2026-12-11T07:00:00+00:00",
-  "file": "stories/ikea-matter-gama-noua-ce-inseamna-pentru-cumparatori.png"
- },
- {
   "slug": "ikea-matter-gama-noua-ce-inseamna-pentru-cumparatori-en",
   "lang": "EN",
   "title": "IKEA moves its entire smart range to Matter: 9-euro plug and low-cost bulbs lower the entry barrier",
   "published_at": "2026-12-11T07:00:00+00:00",
   "file": "stories/ikea-matter-gama-noua-ce-inseamna-pentru-cumparatori-en.png"
+ },
+ {
+  "slug": "ikea-matter-gama-noua-ce-inseamna-pentru-cumparatori",
+  "lang": "RO",
+  "title": "IKEA trece toată gama smart pe Matter: priza la 9 euro și becurile ieftine schimbă pragul de intrare",
+  "published_at": "2026-12-11T07:00:00+00:00",
+  "file": "stories/ikea-matter-gama-noua-ce-inseamna-pentru-cumparatori.png"
  },
  {
   "slug": "contor-consum-100-lei-ce-afli-despre-factura",
