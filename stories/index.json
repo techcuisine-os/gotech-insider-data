@@ -1,5 +1,320 @@
 [
  {
+  "slug": "google-primul-calculator-cuantic-comercial-mit-2028",
+  "lang": "RO",
+  "title": "Google își vinde primul calculator cuantic instalat la client: MIT. Directoarea operațională spune că e cea mai mare sumă plătită vreodată pentru un astfel de sistem",
+  "published_at": "2026-12-14T13:37:30.528387+00:00",
+  "file": "stories/google-primul-calculator-cuantic-comercial-mit-2028.png"
+ },
+ {
+  "slug": "glovo-romania-2026-comanda-5700-euro-2165-comenzi-un-an",
+  "lang": "RO",
+  "title": "Glovo România în 2026: o comandă de 5.700 de euro și un bucureștean cu 2.165 de comenzi într-un an",
+  "published_at": "2026-12-14T13:36:06.768538+00:00",
+  "file": "stories/glovo-romania-2026-comanda-5700-euro-2165-comenzi-un-an.png"
+ },
+ {
+  "slug": "apple-servere-ai-private-cloud-compute-upgrade-2027-gurman",
+  "lang": "RO",
+  "title": "Apple ar pregăti un upgrade major al serverelor AI în 2027. Acum, multe procesări pentru Apple Intelligence rulează pe un cip din 2023",
+  "published_at": "2026-12-14T13:34:39.856307+00:00",
+  "file": "stories/apple-servere-ai-private-cloud-compute-upgrade-2027-gurman.png"
+ },
+ {
+  "slug": "google-tensorflow-mod-mentenanta-versiunea-2-22",
+  "lang": "RO",
+  "title": "Google trece TensorFlow în modul de mentenanță: versiunea 2.22 e ultima cu funcții noi",
+  "published_at": "2026-12-14T13:33:26.816609+00:00",
+  "file": "stories/google-tensorflow-mod-mentenanta-versiunea-2-22.png"
+ },
+ {
+  "slug": "nato-diana-140-companii-aparare-2027-niciuna-din-romania",
+  "lang": "RO",
+  "title": "NATO a selectat 140 de companii de tehnologie pentru apărare în acceleratorul DIANA. Niciuna din România",
+  "published_at": "2026-12-14T13:20:57.228638+00:00",
+  "file": "stories/nato-diana-140-companii-aparare-2027-niciuna-din-romania.png"
+ },
+ {
+  "slug": "baidu-ernie-cipuri-nvidia-b300-restrictionate-github-postari-sterse",
+  "lang": "RO",
+  "title": "Postări șterse de pe GitHub sugerează că Baidu și-a antrenat un model AI pe circa 6.144 de cipuri Nvidia interzise la export în China",
+  "published_at": "2026-12-14T13:18:35.390163+00:00",
+  "file": "stories/baidu-ernie-cipuri-nvidia-b300-restrictionate-github-postari-sterse.png"
+ },
+ {
+  "slug": "primul-laborator-comunicatii-cuantice-liceu-romania-vegacomp-sector-6",
+  "lang": "RO",
+  "title": "Primul laborator de comunicații cuantice dintr-un liceu românesc a fost instalat la București",
+  "published_at": "2026-12-14T13:11:46.973421+00:00",
+  "file": "stories/primul-laborator-comunicatii-cuantice-liceu-romania-vegacomp-sector-6.png"
+ },
+ {
+  "slug": "brain-co-unicorn-mircea-pasoi-150-milioane-dolari-kleiner-perkins-en",
+  "lang": "EN",
+  "title": "Brain Co., the US startup co-founded by Romanian Mircea Pașoi, becomes a unicorn after a 150 million dollar round",
+  "published_at": "2026-12-14T13:06:54.052136+00:00",
+  "file": "stories/brain-co-unicorn-mircea-pasoi-150-milioane-dolari-kleiner-perkins-en.png"
+ },
+ {
+  "slug": "smart-home-locul-patru-electronice-romania-black-friday-2026",
+  "lang": "RO",
+  "title": "Smart home-ul urcă pe locul patru în preferințele românilor pentru electronice. Ce arată Black Friday 2026",
+  "published_at": "2026-12-14T13:00:00+00:00",
+  "file": "stories/smart-home-locul-patru-electronice-romania-black-friday-2026.png"
+ },
+ {
+  "slug": "smart-home-locul-patru-electronice-romania-black-friday-2026-en",
+  "lang": "EN",
+  "title": "Smart home rises to fourth place among Romanians' electronics preferences. What Black Friday 2026 shows",
+  "published_at": "2026-12-14T13:00:00+00:00",
+  "file": "stories/smart-home-locul-patru-electronice-romania-black-friday-2026-en.png"
+ },
+ {
+  "slug": "brain-co-unicorn-mircea-pasoi-150-milioane-dolari-kleiner-perkins",
+  "lang": "RO",
+  "title": "Brain Co., startupul american cofondat de românul Mircea Pașoi, a devenit unicorn după o rundă de 150 de milioane de dolari",
+  "published_at": "2026-12-14T12:58:56.10941+00:00",
+  "file": "stories/brain-co-unicorn-mircea-pasoi-150-milioane-dolari-kleiner-perkins.png"
+ },
+ {
+  "slug": "g20-miami-lideri-cer-companiilor-ai-solutii-atacuri-cibernetice-en",
+  "lang": "EN",
+  "title": "G20 leaders ask AI company chiefs for solutions against cyberattacks. The UK wants a global AI safety agreement in 2027",
+  "published_at": "2026-12-14T09:32:47.810881+00:00",
+  "file": "stories/g20-miami-lideri-cer-companiilor-ai-solutii-atacuri-cibernetice-en.png"
+ },
+ {
+  "slug": "newsom-ordin-executiv-california-oprire-urgenta-ai-auto-imbunatatire-en",
+  "lang": "EN",
+  "title": "California prepares for an AI \"emergency shutdown\": Newsom asks agencies to write rules for dangerous models and self-improving AI",
+  "published_at": "2026-12-14T09:32:47.810881+00:00",
+  "file": "stories/newsom-ordin-executiv-california-oprire-urgenta-ai-auto-imbunatatire-en.png"
+ },
+ {
+  "slug": "openai-listare-bursa-prima-jumatate-2027-business-insider-en",
+  "lang": "EN",
+  "title": "OpenAI tells bankers it hopes to go public in the first half of 2027. Its benchmark: Anthropic",
+  "published_at": "2026-12-14T09:32:47.810881+00:00",
+  "file": "stories/openai-listare-bursa-prima-jumatate-2027-business-insider-en.png"
+ },
+ {
+  "slug": "samsung-investitie-rebellions-300-miliarde-woni-cipuri-ai-en",
+  "lang": "EN",
+  "title": "Samsung considers a 226 million dollar investment in Rebellions, the South Korean AI chip designer it already manufactures for",
+  "published_at": "2026-12-14T09:32:47.810881+00:00",
+  "file": "stories/samsung-investitie-rebellions-300-miliarde-woni-cipuri-ai-en.png"
+ },
+ {
+  "slug": "anthropic-risc-cercetare-ai-automatizata-incert-preantrenare-amanata-ianuarie-en",
+  "lang": "EN",
+  "title": "Anthropic raises its risk assessment for automated AI research from \"low\" to \"uncertain\" and postpones training its next model until January",
+  "published_at": "2026-12-14T09:32:15.045288+00:00",
+  "file": "stories/anthropic-risc-cercetare-ai-automatizata-incert-preantrenare-amanata-ianuarie-en.png"
+ },
+ {
+  "slug": "facebook-instagram-whatsapp-pana-14-decembrie-romania-en",
+  "lang": "EN",
+  "title": "Facebook, Instagram and WhatsApp down on Monday morning, including in Romania. Meta confirmed the incident, but not the cause",
+  "published_at": "2026-12-14T09:32:15.045288+00:00",
+  "file": "stories/facebook-instagram-whatsapp-pana-14-decembrie-romania-en.png"
+ },
+ {
+  "slug": "gpt-6-3-astra-openai-audio-video-nativ-mod-persistent-24-ore-en",
+  "lang": "EN",
+  "title": "OpenAI launches GPT-6.3 Astra: it natively sees and hears video and audio and can work on a single problem for up to 24 hours",
+  "published_at": "2026-12-14T09:32:15.045288+00:00",
+  "file": "stories/gpt-6-3-astra-openai-audio-video-nativ-mod-persistent-24-ore-en.png"
+ },
+ {
+  "slug": "co2-angels-simulare-sezon-agricol-fermieri-satelit-100000-euro-en",
+  "lang": "EN",
+  "title": "CO2 Angels simulates the farming season for each plot using satellite data. The Cluj startup has paying customers and pilot farms in Poland",
+  "published_at": "2026-12-14T09:31:46.237532+00:00",
+  "file": "stories/co2-angels-simulare-sezon-agricol-fermieri-satelit-100000-euro-en.png"
+ },
+ {
+  "slug": "quizadero-joc-cultura-generala-teritorii-7000-jucatori-en",
+  "lang": "EN",
+  "title": "Quizadero, the Romanian game where you conquer territories by answering general knowledge questions, has passed 7,000 players",
+  "published_at": "2026-12-14T09:31:46.237532+00:00",
+  "file": "stories/quizadero-joc-cultura-generala-teritorii-7000-jucatori-en.png"
+ },
+ {
+  "slug": "siemens-healthineers-desprindere-o-actiune-la-doua-aprilie-2027-en",
+  "lang": "EN",
+  "title": "Siemens signs the Healthineers spin-off: shareholders get one Healthineers share for every two Siemens shares, from April 2027",
+  "published_at": "2026-12-14T09:31:46.237532+00:00",
+  "file": "stories/siemens-healthineers-desprindere-o-actiune-la-doua-aprilie-2027-en.png"
+ },
+ {
+  "slug": "huawei-venituri-peste-1000-miliarde-yuani-ascend-un-milion-en",
+  "lang": "EN",
+  "title": "Huawei expects record revenue of more than 1 trillion yuan in 2026 and has shipped over one million Ascend AI products",
+  "published_at": "2026-12-14T09:31:11.787695+00:00",
+  "file": "stories/huawei-venituri-peste-1000-miliarde-yuani-ascend-un-milion-en.png"
+ },
+ {
+  "slug": "capgemini-ai-vulnerabilitati-trei-din-patru-companii-nu-tin-pasul-en",
+  "lang": "EN",
+  "title": "Capgemini: nearly three in four large companies say AI finds their vulnerabilities faster than they can fix them",
+  "published_at": "2026-12-14T09:30:52.02347+00:00",
+  "file": "stories/capgemini-ai-vulnerabilitati-trei-din-patru-companii-nu-tin-pasul-en.png"
+ },
+ {
+  "slug": "ericsson-ai-ran-60000-site-uri-retele-5g-en",
+  "lang": "EN",
+  "title": "Ericsson: AI already runs in more than 60,000 5G sites, with up to 25% faster downloads",
+  "published_at": "2026-12-14T09:30:52.02347+00:00",
+  "file": "stories/ericsson-ai-ran-60000-site-uri-retele-5g-en.png"
+ },
+ {
+  "slug": "orange-buy-back-online-dipli-bani-in-cont-telefoane-vechi-en",
+  "lang": "EN",
+  "title": "Orange launches fully online buy-back: anyone can sell their old phone, tablet or watch and get the money straight into their account",
+  "published_at": "2026-12-14T09:08:13.168699+00:00",
+  "file": "stories/orange-buy-back-online-dipli-bani-in-cont-telefoane-vechi-en.png"
+ },
+ {
+  "slug": "safetech-innovations-laborator-evaluare-securitate-les-safetech-eucc-en",
+  "lang": "EN",
+  "title": "Safetech Innovations opens Romania's first private lab for evaluating the security of digital products ahead of European certification",
+  "published_at": "2026-12-14T09:08:12.129572+00:00",
+  "file": "stories/safetech-innovations-laborator-evaluare-securitate-les-safetech-eucc-en.png"
+ },
+ {
+  "slug": "ey-studiu-ai-95-la-suta-angajati-munca-neregandita-en",
+  "lang": "EN",
+  "title": "EY: 95% of employees use AI at work, but only 35% have seen workflows reorganized around it",
+  "published_at": "2026-12-14T09:07:49.281514+00:00",
+  "file": "stories/ey-studiu-ai-95-la-suta-angajati-munca-neregandita-en.png"
+ },
+ {
+  "slug": "openai-listare-bursa-prima-jumatate-2027-business-insider",
+  "lang": "RO",
+  "title": "OpenAI le spune bancherilor că speră să se listeze pe bursă în prima jumătate a lui 2027. Reperul ales: Anthropic",
+  "published_at": "2026-12-14T08:38:27.771533+00:00",
+  "file": "stories/openai-listare-bursa-prima-jumatate-2027-business-insider.png"
+ },
+ {
+  "slug": "samsung-investitie-rebellions-300-miliarde-woni-cipuri-ai",
+  "lang": "RO",
+  "title": "Samsung analizează o investiție de 226 de milioane de dolari în Rebellions, designerul sud-coreean de cipuri AI pe care îl produce deja",
+  "published_at": "2026-12-14T08:31:46.117072+00:00",
+  "file": "stories/samsung-investitie-rebellions-300-miliarde-woni-cipuri-ai.png"
+ },
+ {
+  "slug": "g20-miami-lideri-cer-companiilor-ai-solutii-atacuri-cibernetice",
+  "lang": "RO",
+  "title": "Liderii G20 le cer șefilor companiilor de AI soluții contra atacurilor cibernetice. Marea Britanie vrea un acord global de siguranță AI în 2027",
+  "published_at": "2026-12-14T08:26:29.394905+00:00",
+  "file": "stories/g20-miami-lideri-cer-companiilor-ai-solutii-atacuri-cibernetice.png"
+ },
+ {
+  "slug": "newsom-ordin-executiv-california-oprire-urgenta-ai-auto-imbunatatire",
+  "lang": "RO",
+  "title": "California se pregătește pentru o „oprire de urgență” a AI-ului: Newsom cere agențiilor să scrie reguli pentru modelele periculoase și pentru AI-ul care se auto-îmbunătățește",
+  "published_at": "2026-12-14T08:24:37.309406+00:00",
+  "file": "stories/newsom-ordin-executiv-california-oprire-urgenta-ai-auto-imbunatatire.png"
+ },
+ {
+  "slug": "anthropic-risc-cercetare-ai-automatizata-incert-preantrenare-amanata-ianuarie",
+  "lang": "RO",
+  "title": "Anthropic își ridică evaluarea riscului pentru cercetarea AI automatizată de la „scăzut” la „incert” și amână antrenarea următorului model până în ianuarie",
+  "published_at": "2026-12-14T08:17:41.507243+00:00",
+  "file": "stories/anthropic-risc-cercetare-ai-automatizata-incert-preantrenare-amanata-ianuarie.png"
+ },
+ {
+  "slug": "gpt-6-3-astra-openai-audio-video-nativ-mod-persistent-24-ore",
+  "lang": "RO",
+  "title": "OpenAI lansează GPT-6.3 Astra: vede și aude nativ video și audio și poate lucra la o singură problemă până la 24 de ore",
+  "published_at": "2026-12-14T08:09:49.140287+00:00",
+  "file": "stories/gpt-6-3-astra-openai-audio-video-nativ-mod-persistent-24-ore.png"
+ },
+ {
+  "slug": "facebook-instagram-whatsapp-pana-14-decembrie-romania",
+  "lang": "RO",
+  "title": "Facebook, Instagram și WhatsApp, cu probleme luni dimineață, inclusiv în România. Meta a confirmat incidentul, dar nu și cauza",
+  "published_at": "2026-12-14T08:06:42.169257+00:00",
+  "file": "stories/facebook-instagram-whatsapp-pana-14-decembrie-romania.png"
+ },
+ {
+  "slug": "co2-angels-simulare-sezon-agricol-fermieri-satelit-100000-euro",
+  "lang": "RO",
+  "title": "CO2 Angels simulează sezonul agricol al fiecărei parcele din date satelitare. Startup-ul clujean are clienți plătitori și ferme pilot în Polonia",
+  "published_at": "2026-12-14T08:04:40.94722+00:00",
+  "file": "stories/co2-angels-simulare-sezon-agricol-fermieri-satelit-100000-euro.png"
+ },
+ {
+  "slug": "safetech-innovations-laborator-evaluare-securitate-les-safetech-eucc",
+  "lang": "RO",
+  "title": "Safetech Innovations deschide primul laborator privat din România pentru evaluarea securității produselor digitale în vederea certificării europene",
+  "published_at": "2026-12-14T08:01:15.017264+00:00",
+  "file": "stories/safetech-innovations-laborator-evaluare-securitate-les-safetech-eucc.png"
+ },
+ {
+  "slug": "orange-buy-back-online-dipli-bani-in-cont-telefoane-vechi",
+  "lang": "RO",
+  "title": "Orange lansează buy-back 100% online: oricine își poate vinde telefonul, tableta sau ceasul vechi și primește banii direct în cont",
+  "published_at": "2026-12-14T07:57:37.24677+00:00",
+  "file": "stories/orange-buy-back-online-dipli-bani-in-cont-telefoane-vechi.png"
+ },
+ {
+  "slug": "quizadero-joc-cultura-generala-teritorii-7000-jucatori",
+  "lang": "RO",
+  "title": "Quizadero, jocul românesc în care cucerești teritorii răspunzând la întrebări de cultură generală, a ajuns la peste 7.000 de jucători",
+  "published_at": "2026-12-14T07:54:02.142945+00:00",
+  "file": "stories/quizadero-joc-cultura-generala-teritorii-7000-jucatori.png"
+ },
+ {
+  "slug": "siemens-healthineers-desprindere-o-actiune-la-doua-aprilie-2027",
+  "lang": "RO",
+  "title": "Siemens semnează desprinderea Healthineers: acționarii primesc o acțiune Healthineers la două Siemens, din aprilie 2027",
+  "published_at": "2026-12-14T07:43:47.747155+00:00",
+  "file": "stories/siemens-healthineers-desprindere-o-actiune-la-doua-aprilie-2027.png"
+ },
+ {
+  "slug": "ericsson-ai-ran-60000-site-uri-retele-5g",
+  "lang": "RO",
+  "title": "Ericsson: inteligența artificială rulează deja în peste 60.000 de site-uri 5G, cu până la 25% mai multă viteză de descărcare",
+  "published_at": "2026-12-14T07:39:54.139841+00:00",
+  "file": "stories/ericsson-ai-ran-60000-site-uri-retele-5g.png"
+ },
+ {
+  "slug": "ey-studiu-ai-95-la-suta-angajati-munca-neregandita",
+  "lang": "RO",
+  "title": "EY: 95% dintre angajați folosesc AI la muncă, dar doar 35% au văzut fluxurile de lucru reorganizate în jurul lui",
+  "published_at": "2026-12-14T07:37:39.201203+00:00",
+  "file": "stories/ey-studiu-ai-95-la-suta-angajati-munca-neregandita.png"
+ },
+ {
+  "slug": "huawei-venituri-peste-1000-miliarde-yuani-ascend-un-milion",
+  "lang": "RO",
+  "title": "Huawei estimează venituri record de peste 1.000 de miliarde de yuani în 2026 și a livrat peste un milion de produse AI Ascend",
+  "published_at": "2026-12-14T07:37:39.201203+00:00",
+  "file": "stories/huawei-venituri-peste-1000-miliarde-yuani-ascend-un-milion.png"
+ },
+ {
+  "slug": "capgemini-ai-vulnerabilitati-trei-din-patru-companii-nu-tin-pasul",
+  "lang": "RO",
+  "title": "Capgemini: aproape trei din patru companii mari spun că AI le descoperă vulnerabilitățile mai repede decât le pot repara",
+  "published_at": "2026-12-14T07:35:46.784669+00:00",
+  "file": "stories/capgemini-ai-vulnerabilitati-trei-din-patru-companii-nu-tin-pasul.png"
+ },
+ {
+  "slug": "tapo-c200-patch-uri-pe-care-nu-le-instaleaza-nimeni",
+  "lang": "RO",
+  "title": "Patch-urile pe care nu le instalează nimeni: camera Tapo C200 și firmware-ul publicat în august",
+  "published_at": "2026-12-14T07:00:00+00:00",
+  "file": "stories/tapo-c200-patch-uri-pe-care-nu-le-instaleaza-nimeni.png"
+ },
+ {
+  "slug": "tapo-c200-patch-uri-pe-care-nu-le-instaleaza-nimeni-en",
+  "lang": "EN",
+  "title": "The patches no one installs: the Tapo C200 camera and the firmware released in August",
+  "published_at": "2026-12-14T07:00:00+00:00",
+  "file": "stories/tapo-c200-patch-uri-pe-care-nu-le-instaleaza-nimeni-en.png"
+ },
+ {
   "slug": "romania-startup-scaleup-awards-2027-inscrieri-18-categorii-rotsa",
   "lang": "RO",
   "title": "Au început înscrierile la Romania Startup & Scaleup Awards: 18 categorii pentru startup-uri din România și Republica Moldova, gala pe 25 februarie",
@@ -350,18 +665,18 @@
   "file": "stories/orange-cyberdefense-victime-extorcare-europa-aproape-dublu-en.png"
  },
  {
-  "slug": "ibm-calcul-cuantic-venituri-30-miliarde-dolari",
-  "lang": "RO",
-  "title": "IBM pune pentru prima dată o cifră pe afacerea de calcul cuantic: 30 de miliarde de dolari pe an, într-un deceniu",
-  "published_at": "2026-12-11T07:48:22.84694+00:00",
-  "file": "stories/ibm-calcul-cuantic-venituri-30-miliarde-dolari.png"
- },
- {
   "slug": "ibm-calcul-cuantic-venituri-30-miliarde-dolari-en",
   "lang": "EN",
   "title": "IBM puts a figure on its quantum computing business for the first time: $30 billion a year within a decade",
   "published_at": "2026-12-11T07:48:22.84694+00:00",
   "file": "stories/ibm-calcul-cuantic-venituri-30-miliarde-dolari-en.png"
+ },
+ {
+  "slug": "ibm-calcul-cuantic-venituri-30-miliarde-dolari",
+  "lang": "RO",
+  "title": "IBM pune pentru prima dată o cifră pe afacerea de calcul cuantic: 30 de miliarde de dolari pe an, într-un deceniu",
+  "published_at": "2026-12-11T07:48:22.84694+00:00",
+  "file": "stories/ibm-calcul-cuantic-venituri-30-miliarde-dolari.png"
  },
  {
   "slug": "ikea-matter-gama-noua-ce-inseamna-pentru-cumparatori-en",
@@ -390,20 +705,6 @@
   "title": "What a 100-lei energy meter can tell you about your bill",
   "published_at": "2026-12-10T13:00:00+00:00",
   "file": "stories/contor-consum-100-lei-ce-afli-despre-factura-en.png"
- },
- {
-  "slug": "thomas-moller-lybaek-lego-model-talent-bazat-pe-competente-ai-en",
-  "lang": "EN",
-  "title": "LEGO receives 400,000 applications a year and lets AI rank them. Thomas Møller Lybæk: “Skills get you into the conversation, they don't get you the job”",
-  "published_at": "2026-12-10T11:48:01.826642+00:00",
-  "file": "stories/thomas-moller-lybaek-lego-model-talent-bazat-pe-competente-ai-en.png"
- },
- {
-  "slug": "thomas-moller-lybaek-lego-model-talent-bazat-pe-competente-ai",
-  "lang": "RO",
-  "title": "LEGO primește 400.000 de candidaturi pe an și lasă AI-ul să le ordoneze. Thomas Møller Lybæk: „Competențele te aduc în discuție, nu îți aduc jobul”",
-  "published_at": "2026-12-10T11:48:01.826642+00:00",
-  "file": "stories/thomas-moller-lybaek-lego-model-talent-bazat-pe-competente-ai.png"
  },
  {
   "slug": "askwhiz-600000-euro-early-game-ventures-asistent-ai-tehnicieni-en",
@@ -728,18 +1029,18 @@
   "file": "stories/centre-de-date-ai-romania-bulgaria-asamblare-racire-greenscale-en.png"
  },
  {
-  "slug": "bogdan-dumitru-ai-institutii-publice-platforma-interoperabilitate-2027",
-  "lang": "RO",
-  "title": "Ministrul Digitalizării: statul poate începe să folosească AI în instituții. Platforma de interoperabilitate se construiește „două câte două”",
-  "published_at": "2026-12-08T12:50:20.142151+00:00",
-  "file": "stories/bogdan-dumitru-ai-institutii-publice-platforma-interoperabilitate-2027.png"
- },
- {
   "slug": "bogdan-dumitru-ai-institutii-publice-platforma-interoperabilitate-2027-en",
   "lang": "EN",
   "title": "Digitalization minister: State can begin using AI in institutions. Interoperability platform being built “two at a time”",
   "published_at": "2026-12-08T12:50:20.142151+00:00",
   "file": "stories/bogdan-dumitru-ai-institutii-publice-platforma-interoperabilitate-2027-en.png"
+ },
+ {
+  "slug": "bogdan-dumitru-ai-institutii-publice-platforma-interoperabilitate-2027",
+  "lang": "RO",
+  "title": "Ministrul Digitalizării: statul poate începe să folosească AI în instituții. Platforma de interoperabilitate se construiește „două câte două”",
+  "published_at": "2026-12-08T12:50:20.142151+00:00",
+  "file": "stories/bogdan-dumitru-ai-institutii-publice-platforma-interoperabilitate-2027.png"
  },
  {
   "slug": "flip-black-friday-2026-22-milioane-euro-40000-clienti",
@@ -768,20 +1069,6 @@
   "title": "Viktor, startup-ul polonez care pune un „angajat AI” în Slack și Teams, strânge 100 de milioane de dolari la o evaluare de 2 miliarde",
   "published_at": "2026-12-08T12:25:11.407879+00:00",
   "file": "stories/viktor-polonia-100-milioane-serie-b-2-miliarde-dst-global.png"
- },
- {
-  "slug": "balazs-czimer-mckinsey-europa-centrala-ai-280-miliarde-euro",
-  "lang": "RO",
-  "title": "Balázs Czímer, McKinsey: doar 5% dintre companiile din România folosesc AI, cel mai puțin din regiune. Șapte lecții de la cei care fac profit din AI",
-  "published_at": "2026-12-08T09:40:53.446419+00:00",
-  "file": "stories/balazs-czimer-mckinsey-europa-centrala-ai-280-miliarde-euro.png"
- },
- {
-  "slug": "balazs-czimer-mckinsey-europa-centrala-ai-280-miliarde-euro-en",
-  "lang": "EN",
-  "title": "Balázs Czímer, McKinsey: Only 5% of Romanian companies use AI, the lowest rate in the region. Seven lessons from those making a profit from AI",
-  "published_at": "2026-12-08T09:40:53.446419+00:00",
-  "file": "stories/balazs-czimer-mckinsey-europa-centrala-ai-280-miliarde-euro-en.png"
  },
  {
   "slug": "centru-date-regional-sud-muntenia-ploiesti-erbasu-synotech-sts",
@@ -1174,20 +1461,6 @@
   "title": "Environmental approvals can only be requested online from today. ANMAP no longer accepts paper applications",
   "published_at": "2026-12-07T08:30:39.424682+00:00",
   "file": "stories/anmap-acorduri-de-mediu-doar-online-din-7-decembrie-en.png"
- },
- {
-  "slug": "ger-janssen-philips-pregatirea-pentru-ai-act-incredere-clienti-en",
-  "lang": "EN",
-  "title": "Ger Janssen, Philips: US hospitals want European AI rules. Three lessons about the AI Act",
-  "published_at": "2026-12-07T08:15:54.762564+00:00",
-  "file": "stories/ger-janssen-philips-pregatirea-pentru-ai-act-incredere-clienti-en.png"
- },
- {
-  "slug": "ger-janssen-philips-pregatirea-pentru-ai-act-incredere-clienti",
-  "lang": "RO",
-  "title": "Ger Janssen, Philips: spitalele din SUA cer reguli europene pentru AI. Trei lecții despre AI Act",
-  "published_at": "2026-12-07T08:15:54.762564+00:00",
-  "file": "stories/ger-janssen-philips-pregatirea-pentru-ai-act-incredere-clienti.png"
  },
  {
   "slug": "flowx-ai-partener-openai-agenti-ai-banci",
