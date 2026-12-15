@@ -1,5 +1,187 @@
 [
  {
+  "slug": "apple-27-3-siri-ai-patru-limbi-noi-fara-romana-ue-en",
+  "lang": "EN",
+  "title": "Apple has added four new languages to Siri AI. Romanian is not one of them, and in the EU the feature still does not work on iPhone",
+  "published_at": "2026-12-15T12:58:45.069965+00:00",
+  "file": "stories/apple-27-3-siri-ai-patru-limbi-noi-fara-romana-ue-en.png"
+ },
+ {
+  "slug": "endava-anthropic-select-partner-claude-banci-telecom-en",
+  "lang": "EN",
+  "title": "Endava becomes an Anthropic Select Partner and grows its Claude-certified team",
+  "published_at": "2026-12-15T12:58:45.069965+00:00",
+  "file": "stories/endava-anthropic-select-partner-claude-banci-telecom-en.png"
+ },
+ {
+  "slug": "microsoft-bing-preferinte-antrenare-grounding-ai-site-uri-15-decembrie-en",
+  "lang": "EN",
+  "title": "Microsoft lets websites choose separately whether they accept AI training and being cited in Copilot answers",
+  "published_at": "2026-12-15T12:58:45.069965+00:00",
+  "file": "stories/microsoft-bing-preferinte-antrenare-grounding-ai-site-uri-15-decembrie-en.png"
+ },
+ {
+  "slug": "ministerul-sanatatii-platforma-raportare-indicatori-spitale-meniuri-poze-en",
+  "lang": "EN",
+  "title": "Hospitals will report everything on one platform, from hospital-acquired infections to patients' menus, with photos",
+  "published_at": "2026-12-15T12:58:45.069965+00:00",
+  "file": "stories/ministerul-sanatatii-platforma-raportare-indicatori-spitale-meniuri-poze-en.png"
+ },
+ {
+  "slug": "flowx-ai-lacramioara-isarescu-advisory-board-sector-public-aparare-en",
+  "lang": "EN",
+  "title": "FlowX.AI brings in Lăcrămioara Isărescu, former IBM government relations director, for its public sector and defence division",
+  "published_at": "2026-12-15T12:58:09.762603+00:00",
+  "file": "stories/flowx-ai-lacramioara-isarescu-advisory-board-sector-public-aparare-en.png"
+ },
+ {
+  "slug": "promateris-icdl-ai4productivity-platforma-ai-productie-ambalaje-en",
+  "lang": "EN",
+  "title": "Nine Promateris employees learned to work with AI. Now the company is testing a platform they built on its production lines",
+  "published_at": "2026-12-15T12:58:09.762603+00:00",
+  "file": "stories/promateris-icdl-ai4productivity-platforma-ai-productie-ambalaje-en.png"
+ },
+ {
+  "slug": "sap-ai-baze-de-date-firme-neurips-2026-de-10-ori-mai-putine-exemple-en",
+  "lang": "EN",
+  "title": "SAP: an AI model that learns straight from databases needs about 10 times fewer examples",
+  "published_at": "2026-12-15T12:58:09.762603+00:00",
+  "file": "stories/sap-ai-baze-de-date-firme-neurips-2026-de-10-ori-mai-putine-exemple-en.png"
+ },
+ {
+  "slug": "patria-bank-mediatel-data-contact-center-asistent-virtual-mara-en",
+  "lang": "EN",
+  "title": "Patria Bank has a new contact center and a virtual assistant, Mara, built by a Romanian company",
+  "published_at": "2026-12-15T12:58:09.762603+00:00",
+  "file": "stories/patria-bank-mediatel-data-contact-center-asistent-virtual-mara-en.png"
+ },
+ {
+  "slug": "ad01-ahold-delhaize-bucuresti-325-angajati-tech-en",
+  "lang": "EN",
+  "title": "AD/01, Ahold Delhaize's tech hub, has passed 325 employees in Bucharest. \"The quality of relationships matters more than AI\"",
+  "published_at": "2026-12-15T12:26:29.827495+00:00",
+  "file": "stories/ad01-ahold-delhaize-bucuresti-325-angajati-tech-en.png"
+ },
+ {
+  "slug": "anthropic-expirare-lock-up-303-milioane-actiuni-15-decembrie-en",
+  "lang": "EN",
+  "title": "Anthropic: from today, pre-IPO investors can sell up to 303 million shares",
+  "published_at": "2026-12-15T12:07:30.211406+00:00",
+  "file": "stories/anthropic-expirare-lock-up-303-milioane-actiuni-15-decembrie-en.png"
+ },
+ {
+  "slug": "ghid-ai-sector-public-administratia-prezidentiala-11652-functionari-en",
+  "lang": "EN",
+  "title": "Romania's state has a guide for using AI. It was written after 11,652 civil servants said how they already use the tools",
+  "published_at": "2026-12-15T12:07:30.211406+00:00",
+  "file": "stories/ghid-ai-sector-public-administratia-prezidentiala-11652-functionari-en.png"
+ },
+ {
+  "slug": "openai-skydive-chatgpt-controleaza-mac-timp-real-en",
+  "lang": "EN",
+  "title": "OpenAI launches Skydive: ChatGPT uses your Mac while you talk to it, 17 times faster than before",
+  "published_at": "2026-12-15T12:07:30.211406+00:00",
+  "file": "stories/openai-skydive-chatgpt-controleaza-mac-timp-real-en.png"
+ },
+ {
+  "slug": "ad01-ahold-delhaize-bucuresti-325-angajati-tech",
+  "lang": "RO",
+  "title": "AD/01, hubul tech al Ahold Delhaize, a trecut de 325 de angajați la București. „Calitatea relațiilor contează mai mult decât AI-ul”",
+  "published_at": "2026-12-15T11:50:10.546458+00:00",
+  "file": "stories/ad01-ahold-delhaize-bucuresti-325-angajati-tech.png"
+ },
+ {
+  "slug": "endava-anthropic-select-partner-claude-banci-telecom",
+  "lang": "RO",
+  "title": "Endava a primit statutul de Anthropic Select Partner și își extinde echipa certificată pe Claude",
+  "published_at": "2026-12-15T11:15:55.143361+00:00",
+  "file": "stories/endava-anthropic-select-partner-claude-banci-telecom.png"
+ },
+ {
+  "slug": "ghid-ai-sector-public-administratia-prezidentiala-11652-functionari",
+  "lang": "RO",
+  "title": "Statul are un ghid pentru folosirea AI. A fost scris după ce 11.652 de funcționari au spus cum folosesc deja instrumentele",
+  "published_at": "2026-12-15T11:11:57.945862+00:00",
+  "file": "stories/ghid-ai-sector-public-administratia-prezidentiala-11652-functionari.png"
+ },
+ {
+  "slug": "anthropic-expirare-lock-up-303-milioane-actiuni-15-decembrie",
+  "lang": "RO",
+  "title": "Anthropic: de azi, investitorii de dinainte de listare pot vinde până la 303 milioane de acțiuni",
+  "published_at": "2026-12-15T11:08:38.608008+00:00",
+  "file": "stories/anthropic-expirare-lock-up-303-milioane-actiuni-15-decembrie.png"
+ },
+ {
+  "slug": "openai-skydive-chatgpt-controleaza-mac-timp-real",
+  "lang": "RO",
+  "title": "OpenAI lansează Skydive: ChatGPT îți folosește Mac-ul în timp ce îi vorbești, de 17 ori mai repede decât până acum",
+  "published_at": "2026-12-15T11:03:33.455635+00:00",
+  "file": "stories/openai-skydive-chatgpt-controleaza-mac-timp-real.png"
+ },
+ {
+  "slug": "superbet-concedieri-mai-multe-piete-presiune-fiscala-en",
+  "lang": "EN",
+  "title": "Superbet cuts jobs in several countries, citing weaker results and tax pressure",
+  "published_at": "2026-12-15T10:22:10.793075+00:00",
+  "file": "stories/superbet-concedieri-mai-multe-piete-presiune-fiscala-en.png"
+ },
+ {
+  "slug": "superbet-concedieri-mai-multe-piete-presiune-fiscala",
+  "lang": "RO",
+  "title": "Superbet concediază în mai multe țări. Compania invocă rezultate mai slabe și presiunea fiscală",
+  "published_at": "2026-12-15T09:49:44.052975+00:00",
+  "file": "stories/superbet-concedieri-mai-multe-piete-presiune-fiscala.png"
+ },
+ {
+  "slug": "ministerul-sanatatii-platforma-raportare-indicatori-spitale-meniuri-poze",
+  "lang": "RO",
+  "title": "Spitalele vor raporta tot pe o singură platformă, de la infecțiile nosocomiale la meniul pacienților, cu poze",
+  "published_at": "2026-12-15T09:47:41.107964+00:00",
+  "file": "stories/ministerul-sanatatii-platforma-raportare-indicatori-spitale-meniuri-poze.png"
+ },
+ {
+  "slug": "microsoft-bing-preferinte-antrenare-grounding-ai-site-uri-15-decembrie",
+  "lang": "RO",
+  "title": "Microsoft le permite site-urilor să aleagă separat dacă acceptă antrenarea AI și citarea în răspunsurile Copilot",
+  "published_at": "2026-12-15T09:45:55.246917+00:00",
+  "file": "stories/microsoft-bing-preferinte-antrenare-grounding-ai-site-uri-15-decembrie.png"
+ },
+ {
+  "slug": "apple-27-3-siri-ai-patru-limbi-noi-fara-romana-ue",
+  "lang": "RO",
+  "title": "Apple a adăugat patru limbi noi pentru Siri AI. Româna nu e printre ele, iar în UE funcția tot nu merge pe iPhone",
+  "published_at": "2026-12-15T09:42:26.555045+00:00",
+  "file": "stories/apple-27-3-siri-ai-patru-limbi-noi-fara-romana-ue.png"
+ },
+ {
+  "slug": "flowx-ai-lacramioara-isarescu-advisory-board-sector-public-aparare",
+  "lang": "RO",
+  "title": "FlowX.AI o aduce pe Lăcrămioara Isărescu, fost director de relații guvernamentale la IBM, pentru divizia de sector public și apărare",
+  "published_at": "2026-12-15T09:40:30.852494+00:00",
+  "file": "stories/flowx-ai-lacramioara-isarescu-advisory-board-sector-public-aparare.png"
+ },
+ {
+  "slug": "patria-bank-mediatel-data-contact-center-asistent-virtual-mara",
+  "lang": "RO",
+  "title": "Patria Bank are un contact center nou și o asistentă virtuală, Mara, construite de o firmă românească",
+  "published_at": "2026-12-15T09:38:55.791914+00:00",
+  "file": "stories/patria-bank-mediatel-data-contact-center-asistent-virtual-mara.png"
+ },
+ {
+  "slug": "promateris-icdl-ai4productivity-platforma-ai-productie-ambalaje",
+  "lang": "RO",
+  "title": "Nouă angajați Promateris au învățat să lucreze cu AI. Acum firma testează o platformă făcută de ei pe liniile de producție",
+  "published_at": "2026-12-15T09:37:34.611563+00:00",
+  "file": "stories/promateris-icdl-ai4productivity-platforma-ai-productie-ambalaje.png"
+ },
+ {
+  "slug": "sap-ai-baze-de-date-firme-neurips-2026-de-10-ori-mai-putine-exemple",
+  "lang": "RO",
+  "title": "SAP: un model AI care învață direct din bazele de date are nevoie de circa 10 ori mai puține exemple",
+  "published_at": "2026-12-15T09:36:20.429818+00:00",
+  "file": "stories/sap-ai-baze-de-date-firme-neurips-2026-de-10-ori-mai-putine-exemple.png"
+ },
+ {
   "slug": "google-primul-calculator-cuantic-comercial-mit-2028",
   "lang": "RO",
   "title": "Google își vinde primul calculator cuantic instalat la client: MIT. Directoarea operațională spune că e cea mai mare sumă plătită vreodată pentru un astfel de sistem",
