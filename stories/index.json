@@ -1,5 +1,47 @@
 [
  {
+  "slug": "future-summit-ai-2026-de-la-piloti-la-profit",
+  "lang": "RO",
+  "title": "Future Summit: AI 2026: de ce companiile rămân blocate în piloți și ce fac cele care scot profit din AI",
+  "published_at": "2026-12-15T23:36:38.741719+00:00",
+  "file": "stories/future-summit-ai-2026-de-la-piloti-la-profit.png"
+ },
+ {
+  "slug": "future-summit-ai-2026-de-la-piloti-la-profit-en",
+  "lang": "EN",
+  "title": "Future Summit: AI 2026: why companies stay stuck in pilots and what the ones making a profit from AI do",
+  "published_at": "2026-12-15T23:36:38.741719+00:00",
+  "file": "stories/future-summit-ai-2026-de-la-piloti-la-profit-en.png"
+ },
+ {
+  "slug": "innovation-summit-2026-organizarea-bate-tehnologia-ai-en",
+  "lang": "EN",
+  "title": "Innovation Summit 2026: why companies with a ready organization win, not those with the best AI",
+  "published_at": "2026-12-15T23:14:29.218231+00:00",
+  "file": "stories/innovation-summit-2026-organizarea-bate-tehnologia-ai-en.png"
+ },
+ {
+  "slug": "innovation-summit-2026-organizarea-bate-tehnologia-ai",
+  "lang": "RO",
+  "title": "Innovation Summit 2026: de ce câștigă companiile cu organizarea pregătită, nu cele cu cel mai bun AI",
+  "published_at": "2026-12-15T23:12:50.263338+00:00",
+  "file": "stories/innovation-summit-2026-organizarea-bate-tehnologia-ai.png"
+ },
+ {
+  "slug": "hr-masters-summit-2026-ai-in-hr-lego-siemens-ericsson-nokia-bayer-en",
+  "lang": "EN",
+  "title": "How LEGO, Siemens, Ericsson, Nokia and Bayer use AI in HR, and what still doesn't work",
+  "published_at": "2026-12-15T22:59:57.806889+00:00",
+  "file": "stories/hr-masters-summit-2026-ai-in-hr-lego-siemens-ericsson-nokia-bayer-en.png"
+ },
+ {
+  "slug": "hr-masters-summit-2026-ai-in-hr-lego-siemens-ericsson-nokia-bayer",
+  "lang": "RO",
+  "title": "Cum folosesc LEGO, Siemens, Ericsson, Nokia și Bayer AI-ul în HR și ce nu funcționează încă",
+  "published_at": "2026-12-15T22:58:46.337033+00:00",
+  "file": "stories/hr-masters-summit-2026-ai-in-hr-lego-siemens-ericsson-nokia-bayer.png"
+ },
+ {
   "slug": "apple-27-3-siri-ai-patru-limbi-noi-fara-romana-ue-en",
   "lang": "EN",
   "title": "Apple has added four new languages to Siri AI. Romanian is not one of them, and in the EU the feature still does not work on iPhone",
