@@ -48,7 +48,9 @@ while time.time() - T0 < BUDGET:
         if time.time() - T0 > BUDGET: break
         batch = todo[i:i + 100]
         d = anaf(batch, today)
-        if d is None: print('ANAF indisponibil, continuăm la următoarea rulare'); BUDGET = 0; break
+        if not isinstance(d, dict) or not (d.get('found') or d.get('notFound')):
+            if out: call({'action': 'anaf_apply', 'rows': out})
+            sys.exit(f'::error::ANAF indisponibil sau răspuns gol. Verificate anterior: {done}. Reluare la următoarea rulare.')
         for x in d.get('found', []):
             g = x.get('date_generale', {}) or {}; si = x.get('stare_inactiv') or {}
             a = {'d': today, 'tva': bool((x.get('inregistrare_scop_Tva') or {}).get('scpTVA')),
