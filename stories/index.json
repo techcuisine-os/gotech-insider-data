@@ -1,5 +1,124 @@
 [
  {
+  "slug": "bucharest-tech-week-2026-raport-40-sesiuni-ce-au-spus-speakerii",
+  "lang": "RO",
+  "title": "Bucharest Tech Week 2026, raportul complet: ce au spus peste 50 de speakeri în 40 de sesiuni, unde au fost de acord și unde nu",
+  "published_at": "2026-12-16T16:11:07.920018+00:00",
+  "file": "stories/bucharest-tech-week-2026-raport-40-sesiuni-ce-au-spus-speakerii.png"
+ },
+ {
+  "slug": "anthropic-inchiriaza-15-ani-centru-de-date-ic3-superwest-sydney-macquarie",
+  "lang": "RO",
+  "title": "Anthropic închiriază pentru 15 ani un centru de date întreg în Sydney. Acțiunile proprietarului au sărit cu 26%",
+  "published_at": "2026-12-16T14:42:23.443824+00:00",
+  "file": "stories/anthropic-inchiriaza-15-ani-centru-de-date-ic3-superwest-sydney-macquarie.png"
+ },
+ {
+  "slug": "quality-jobs-act-comisia-europeana-interzice-concedieri-decise-de-algoritmi-drept-deconectare",
+  "lang": "RO",
+  "title": "Comisia Europeană propune ca niciun algoritm să nu mai poată concedia un angajat. Și un drept la deconectare pentru toată UE",
+  "published_at": "2026-12-16T14:39:30.716312+00:00",
+  "file": "stories/quality-jobs-act-comisia-europeana-interzice-concedieri-decise-de-algoritmi-drept-deconectare.png"
+ },
+ {
+  "slug": "evomag-trafic-chatgpt-asistenti-ai-vanzari-de-cinci-ori-2026",
+  "lang": "RO",
+  "title": "La evoMAG, vânzările care vin din ChatGPT și alți asistenți AI au crescut de peste cinci ori în 2026",
+  "published_at": "2026-12-16T14:37:07.717523+00:00",
+  "file": "stories/evomag-trafic-chatgpt-asistenti-ai-vanzari-de-cinci-ori-2026.png"
+ },
+ {
+  "slug": "hilti-romania-engineering-center-platforma-digitala-proiectanti-profis",
+  "lang": "RO",
+  "title": "Hilti România mută proiectarea ancorărilor online: Engineering Center, cu software în cloud și verificare acreditată",
+  "published_at": "2026-12-16T14:01:54.633627+00:00",
+  "file": "stories/hilti-romania-engineering-center-platforma-digitala-proiectanti-profis.png"
+ },
+ {
+  "slug": "iulian-stanciu-inspire-asset-management-startups-for-europe-bruxelles",
+  "lang": "RO",
+  "title": "Startup-urile europene au de acum un lobby comun la Bruxelles. Iulian Stanciu e printre susținătorii de la început",
+  "published_at": "2026-12-16T14:00:06.080601+00:00",
+  "file": "stories/iulian-stanciu-inspire-asset-management-startups-for-europe-bruxelles.png"
+ },
+ {
+  "slug": "datanet-systems-distributie-cuantica-chei-criptografie-post-cuantica-centre-de-date",
+  "lang": "RO",
+  "title": "Datanet Systems a legat două centre de date prin distribuție cuantică de chei, pe aceeași fibră cu traficul obișnuit",
+  "published_at": "2026-12-16T13:53:13.510975+00:00",
+  "file": "stories/datanet-systems-distributie-cuantica-chei-criptografie-post-cuantica-centre-de-date.png"
+ },
+ {
+  "slug": "cloudflare-contract-8-6-miliarde-dolari-companie-ai-procesoare-cpu-agenti-en",
+  "lang": "EN",
+  "title": "Cloudflare signs an $8.6 billion contract for processors that will run AI agents",
+  "published_at": "2026-12-16T13:49:22.008724+00:00",
+  "file": "stories/cloudflare-contract-8-6-miliarde-dolari-companie-ai-procesoare-cpu-agenti-en.png"
+ },
+ {
+  "slug": "proiect-oug-2027-inactivare-fiscala-firme-fara-e-factura-trei-luni-en",
+  "lang": "EN",
+  "title": "Romanian companies that send no invoice through e-Factura for three months in a row could be declared tax-inactive",
+  "published_at": "2026-12-16T13:49:22.008724+00:00",
+  "file": "stories/proiect-oug-2027-inactivare-fiscala-firme-fara-e-factura-trei-luni-en.png"
+ },
+ {
+  "slug": "arobs-cumpara-carl-zeiss-digital-innovation-8-8-milioane-euro-germania-en",
+  "lang": "EN",
+  "title": "AROBS buys ZEISS's software division: 250 engineers in Germany and Hungary for €8.8 million",
+  "published_at": "2026-12-16T13:49:03.407951+00:00",
+  "file": "stories/arobs-cumpara-carl-zeiss-digital-innovation-8-8-milioane-euro-germania-en.png"
+ },
+ {
+  "slug": "arobs-cumpara-carl-zeiss-digital-innovation-8-8-milioane-euro-germania",
+  "lang": "RO",
+  "title": "AROBS cumpără divizia de software a grupului ZEISS: 250 de ingineri în Germania și Ungaria, pentru 8,8 milioane de euro",
+  "published_at": "2026-12-16T13:40:31.015143+00:00",
+  "file": "stories/arobs-cumpara-carl-zeiss-digital-innovation-8-8-milioane-euro-germania.png"
+ },
+ {
+  "slug": "cloudflare-contract-8-6-miliarde-dolari-companie-ai-procesoare-cpu-agenti",
+  "lang": "RO",
+  "title": "Cloudflare a semnat un contract de 8,6 miliarde de dolari pentru procesoare care vor rula agenți AI",
+  "published_at": "2026-12-16T13:34:29.258533+00:00",
+  "file": "stories/cloudflare-contract-8-6-miliarde-dolari-companie-ai-procesoare-cpu-agenti.png"
+ },
+ {
+  "slug": "proiect-oug-2027-inactivare-fiscala-firme-fara-e-factura-trei-luni",
+  "lang": "RO",
+  "title": "Firmele care nu trimit nicio factură prin e-Factura trei luni la rând ar putea fi declarate inactive fiscal",
+  "published_at": "2026-12-16T13:33:05.27257+00:00",
+  "file": "stories/proiect-oug-2027-inactivare-fiscala-firme-fara-e-factura-trei-luni.png"
+ },
+ {
+  "slug": "cisco-platforma-f9-audit-conformitate-patru-saptamani-en",
+  "lang": "EN",
+  "title": "Cisco: getting ready for a security audit can drop from 12-18 months to four weeks",
+  "published_at": "2026-12-16T09:47:48.192279+00:00",
+  "file": "stories/cisco-platforma-f9-audit-conformitate-patru-saptamani-en.png"
+ },
+ {
+  "slug": "stripe-giving-tuesday-2026-620-milioane-dolari-donatii-agenti-ai-en",
+  "lang": "EN",
+  "title": "Stripe: over $620 million donated on Giving Tuesday. Now an AI agent can make the donation too",
+  "published_at": "2026-12-16T09:47:47.198594+00:00",
+  "file": "stories/stripe-giving-tuesday-2026-620-milioane-dolari-donatii-agenti-ai-en.png"
+ },
+ {
+  "slug": "cisco-platforma-f9-audit-conformitate-patru-saptamani",
+  "lang": "RO",
+  "title": "Cisco: pregătirea pentru auditul de securitate poate scădea de la 12-18 luni la patru săptămâni",
+  "published_at": "2026-12-16T08:03:57.205112+00:00",
+  "file": "stories/cisco-platforma-f9-audit-conformitate-patru-saptamani.png"
+ },
+ {
+  "slug": "stripe-giving-tuesday-2026-620-milioane-dolari-donatii-agenti-ai",
+  "lang": "RO",
+  "title": "Stripe: peste 620 de milioane de dolari donați de Giving Tuesday. Acum și un agent AI poate face donația",
+  "published_at": "2026-12-16T08:00:16.990727+00:00",
+  "file": "stories/stripe-giving-tuesday-2026-620-milioane-dolari-donatii-agenti-ai.png"
+ },
+ {
   "slug": "future-summit-ai-2026-de-la-piloti-la-profit",
   "lang": "RO",
   "title": "Future Summit: AI 2026: de ce companiile rămân blocate în piloți și ce fac cele care scot profit din AI",
