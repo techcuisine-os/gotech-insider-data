@@ -1,7 +1,25 @@
 {
- "updated": "2026-11-25T14:59:20Z",
+ "updated": "2026-12-17T11:41:54Z",
  "since": "2025-10-01",
  "files": [
+  {
+   "file": "directe-2025-TIV-370af861.json",
+   "kind": "directe",
+   "source": "Achiziții directe T IV 2025",
+   "modified": "2026-01-22T11:04:15.315631",
+   "rows": 3134,
+   "scanned": 603526,
+   "sha": "22b0153988c5"
+  },
+  {
+   "file": "contracte-2025-TIV-a1936e88.json",
+   "kind": "contracte",
+   "source": "Contracte T IV 2025",
+   "modified": "2026-01-22T11:08:05.497735",
+   "rows": 1828,
+   "scanned": 152322,
+   "sha": "e4af85b1e23f"
+  },
   {
    "file": "directe-2026-TI-5bcff70e.json",
    "kind": "directe",
