@@ -3,6 +3,7 @@
 import json, os, re, sys, zipfile, hashlib, datetime, urllib.request, urllib.parse
 import xml.etree.ElementTree as ET
 import openpyxl
+import unicodedata
 
 SINCE = os.environ.get('SEAP_SINCE', '2025-10-01')
 YEARS = [int(SINCE[:4])] + list(range(int(SINCE[:4]) + 1, datetime.date.today().year + 1))
@@ -106,7 +107,7 @@ def table(path):
     seen = {}
     keys = []
     for h in hdr:
-        h = re.sub(r'\s+', ' ', h).strip()
+        h = plain(h)
         seen[h] = seen.get(h, 0) + 1
         keys.append(h if seen[h] == 1 else f'{h}#{seen[h]}')
     for r in it:
@@ -152,6 +153,23 @@ def pick(r, *names):
     return ''
 
 
+def plain(s):
+    return ' '.join(''.join(c for c in unicodedata.normalize('NFD', s) if not unicodedata.combining(c)).split())
+
+
+def classify(name):
+    key = plain(name).lower()
+    m = re.search(r'\bt\s*([1-4]|iv|iii|ii|i)\b', key)
+    if not m:
+        return None, ''
+    quarter = {'1': 'I', '2': 'II', '3': 'III', '4': 'IV'}.get(m[1], m[1].upper())
+    for prefix, kind in [('contracte ', 'contracte'), ('achizitii directe ', 'directe'),
+                         ('anunturi de initiere ', 'initiere'), ('anunturi de intiere ', 'initiere')]:
+        if key.startswith(prefix):
+            return kind, quarter
+    return None, ''
+
+
 # 1. lista resurselor oficiale
 res = []
 failed = False
@@ -164,14 +182,11 @@ for y in YEARS:
         continue
     for r in meta['result']['resources']:
         n = r['name']
-        kind = ('contracte' if re.match(r'Contracte\b', n, re.I) else
-                'directe' if re.match(r'Achizitii directe', n, re.I) else
-                'initiere' if re.match(r'Anunturi de in[it]{2}iere', n, re.I) else None)
+        kind, q = classify(n)
         if not kind:
             continue
-        q = re.search(r'\bT(IV|III|II|I)\b', n)
         res.append({'kind': kind, 'name': n, 'id': r['id'], 'url': r['url'], 'year': y,
-                    'q': q.group(1) if q else '', 'modified': r.get('last_modified') or r.get('metadata_modified'),
+                    'q': q, 'modified': r.get('last_modified') or r.get('metadata_modified'),
                     'dataset': f'https://data.gov.ro/dataset/achizitii-publice-{y}'})
 
 QN = {'I': 1, 'II': 2, 'III': 3, 'IV': 4, '': 0}
@@ -182,7 +197,7 @@ state_p = f'{OUT}/state.json'
 state = json.load(open(state_p)) if os.path.exists(state_p) else {}
 if failed or not res:
     sys.exit('data.gov.ro nu a răspuns; reîncercăm la următoarea rulare')
-changed = [r for r in res if r['kind'] != 'initiere' and state.get(r['id']) != r['modified']]
+changed = [r for r in res if r['kind'] != 'initiere' and (r['id'] not in state or state[r['id']] != r['modified'])]
 if not changed and not os.environ.get('SEAP_FORCE'):
     print('nimic nou')
     sys.exit(0)
@@ -249,6 +264,8 @@ for r in [x for x in res if x['kind'] != 'initiere']:
                                  'bi': digits(pick(row, 'CUI autoritate')), 'w': [w] if w else [], 'wi': [digits(pick(row, 'CUI ofertant'))] if w else [],
                                  'v': v, 'p': pub, 'd': day(pick(row, 'Data finalizare')), 'n': nr, 'pr': 'Achizitie directa', 'u': r['dataset']}
     os.remove(p)
+    if not out or 'SEAP:' in out or any(k.startswith('SEAP:/') for k in out):
+        sys.exit(f"::error::SEAP {r['name']}: extragere fără date sau identificator lipsă. Verifică formatul.")
     data = list(out.values())
     body = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
     open(f'{OUT}/{fn}', 'w').write(body)
