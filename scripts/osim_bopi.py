@@ -165,6 +165,8 @@ def records(text):
 
 def bulletin_urls():
     page = get(BASE + '/marci-buletinul-oficial-de-proprietate-industriala') or b''
+    if not page:
+        sys.exit('::error::Catalogul OSIM nu a răspuns.')
     out = {}
     for u in re.findall(r'href="([^"]+\.pdf)', page.decode('utf-8', 'ignore')):
         u = u.split('?')[0]
@@ -180,6 +182,8 @@ def bulletin_urls():
         key = (y, int(m[1]), '' if part.lower() == 'full' else part.lower())  # 2022 are buletine în două părți (_a, _b)
         if key in out and part.lower() == 'full': out[key] = u
         out.setdefault(key, u)
+    if not out and (not YEARS or len(YEARS)>1):
+        sys.exit('::error::Catalog OSIM fără buletine pentru perioada de referință.')
     return [out[k] for k in sorted(out)]
 
 
@@ -243,16 +247,21 @@ urls = [u.strip() for u in os.environ.get('URLS', '').split(',') if u.strip()] o
 if os.environ.get('PART'): urls = urls[int(os.environ['PART'])::int(os.environ.get('PARTS', '1'))]
 print('buletine:', len(urls), 'deja citite:', len(done & set(urls)), flush=True)
 n = 0
+failures = 0
 FORCE = os.environ.get('FORCE') == '1'
 for u in urls:
     if u in done and not FORCE: continue
     if LIMIT and n >= LIMIT: break
     if time.time() - T0 > BUDGET: print('timpul rulării s-a terminat, continuăm data viitoare', flush=True); break
     b = get(u)
-    if not b: print('lipsă', u, flush=True); continue
+    if not b:
+        failures += 1
+        print('lipsă', u, flush=True)
+        continue
     try:
         bopi, bdate, regs, renew, gone = parse_bulletin(b)
     except Exception as e:
+        failures += 1
         print('nu pot citi', u, e, flush=True); continue
     n += 1
     rows = [{'dep': k, 'reg': v['reg'], 'date': v['date'], 'mark': v['mark'], 'holders': v['holders'],
@@ -268,3 +277,5 @@ for u in urls:
     for i in range(0, len(gl), 1000): call({'action': 'osim_gone', 'rows': gl[i:i + 1000]})
     call({'action': 'bopi_done_add', 'url': u, 'rows': len(rows)})
 print('gata', n, 'buletine')
+if failures:
+    sys.exit(f'::error::{failures} buletine OSIM nu au putut fi descărcate sau citite.')
