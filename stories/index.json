@@ -105,13 +105,6 @@
   "file": "stories/google-lyria-4-fredonezi-melodia-ai-face-piesa-flow-music-en.png"
  },
  {
-  "slug": "luca-niculescu-ceremonie-deschidere-5-la-suta-companii-ai-gotech-world-2026-en",
-  "lang": "EN",
-  "title": "GoTech World 2026 opening: Prime Minister Luca-Alexandru Niculescu on the mere 5.2% of Romanian companies that use AI",
-  "published_at": "2026-12-17T09:18:15.42397+00:00",
-  "file": "stories/luca-niculescu-ceremonie-deschidere-5-la-suta-companii-ai-gotech-world-2026-en.png"
- },
- {
   "slug": "luca-niculescu-ceremonie-deschidere-5-la-suta-companii-ai-gotech-world-2026",
   "lang": "RO",
   "title": "Deschiderea GoTech World 2026: premierul Luca-Alexandru Niculescu, despre cele doar 5,2% companii românești care folosesc AI",
@@ -119,11 +112,11 @@
   "file": "stories/luca-niculescu-ceremonie-deschidere-5-la-suta-companii-ai-gotech-world-2026.png"
  },
  {
-  "slug": "techup-romania-ghid-solicitant-consultare-1-miliard-euro-tehnologie-en",
+  "slug": "luca-niculescu-ceremonie-deschidere-5-la-suta-companii-ai-gotech-world-2026-en",
   "lang": "EN",
-  "title": "TechUp, Romania's €1 billion technology program, has a guide. You can't apply for money yet, but the rules are visible",
-  "published_at": "2026-12-17T09:15:45.933284+00:00",
-  "file": "stories/techup-romania-ghid-solicitant-consultare-1-miliard-euro-tehnologie-en.png"
+  "title": "GoTech World 2026 opening: Prime Minister Luca-Alexandru Niculescu on the mere 5.2% of Romanian companies that use AI",
+  "published_at": "2026-12-17T09:18:15.42397+00:00",
+  "file": "stories/luca-niculescu-ceremonie-deschidere-5-la-suta-companii-ai-gotech-world-2026-en.png"
  },
  {
   "slug": "techup-romania-ghid-solicitant-consultare-1-miliard-euro-tehnologie",
@@ -131,6 +124,13 @@
   "title": "TechUp, programul de 1 miliard de euro pentru tehnologie, are ghid. Încă nu se pot cere bani, dar se văd regulile",
   "published_at": "2026-12-17T09:15:45.933284+00:00",
   "file": "stories/techup-romania-ghid-solicitant-consultare-1-miliard-euro-tehnologie.png"
+ },
+ {
+  "slug": "techup-romania-ghid-solicitant-consultare-1-miliard-euro-tehnologie-en",
+  "lang": "EN",
+  "title": "TechUp, Romania's €1 billion technology program, has a guide. You can't apply for money yet, but the rules are visible",
+  "published_at": "2026-12-17T09:15:45.933284+00:00",
+  "file": "stories/techup-romania-ghid-solicitant-consultare-1-miliard-euro-tehnologie-en.png"
  },
  {
   "slug": "cec-bank-esim-calatorii-cec-app-internet-strainatate",
@@ -161,18 +161,18 @@
   "file": "stories/tesla-assisted-driving-aprobat-toata-ue-romania-ce-poate-masina-en.png"
  },
  {
-  "slug": "ins-internet-acasa-2026-scadere-orase-88-3-la-suta",
-  "lang": "RO",
-  "title": "Mai puține case cu internet decât anul trecut. Surpriza: scăderea vine de la oraș",
-  "published_at": "2026-12-17T09:02:08.753564+00:00",
-  "file": "stories/ins-internet-acasa-2026-scadere-orase-88-3-la-suta.png"
- },
- {
   "slug": "ins-internet-acasa-2026-scadere-orase-88-3-la-suta-en",
   "lang": "EN",
   "title": "Fewer Romanian homes have internet than last year. The surprise: the drop comes from the cities",
   "published_at": "2026-12-17T09:02:08.753564+00:00",
   "file": "stories/ins-internet-acasa-2026-scadere-orase-88-3-la-suta-en.png"
+ },
+ {
+  "slug": "ins-internet-acasa-2026-scadere-orase-88-3-la-suta",
+  "lang": "RO",
+  "title": "Mai puține case cu internet decât anul trecut. Surpriza: scăderea vine de la oraș",
+  "published_at": "2026-12-17T09:02:08.753564+00:00",
+  "file": "stories/ins-internet-acasa-2026-scadere-orase-88-3-la-suta.png"
  },
  {
   "slug": "atlassian-agent-ai-suport-it-30-la-suta-tichete-patru-luni",
@@ -217,18 +217,18 @@
   "file": "stories/bucharest-tech-week-2026-raport-40-sesiuni-ce-au-spus-speakerii-en.png"
  },
  {
-  "slug": "anthropic-inchiriaza-15-ani-centru-de-date-ic3-superwest-sydney-macquarie",
-  "lang": "RO",
-  "title": "Anthropic închiriază pentru 15 ani un centru de date întreg în Sydney. Acțiunile proprietarului au sărit cu 26%",
-  "published_at": "2026-12-16T14:42:23.443824+00:00",
-  "file": "stories/anthropic-inchiriaza-15-ani-centru-de-date-ic3-superwest-sydney-macquarie.png"
- },
- {
   "slug": "anthropic-inchiriaza-15-ani-centru-de-date-ic3-superwest-sydney-macquarie-en",
   "lang": "EN",
   "title": "Anthropic leases an entire data center in Sydney for 15 years. The owner's shares jumped 26%",
   "published_at": "2026-12-16T14:42:23.443824+00:00",
   "file": "stories/anthropic-inchiriaza-15-ani-centru-de-date-ic3-superwest-sydney-macquarie-en.png"
+ },
+ {
+  "slug": "anthropic-inchiriaza-15-ani-centru-de-date-ic3-superwest-sydney-macquarie",
+  "lang": "RO",
+  "title": "Anthropic închiriază pentru 15 ani un centru de date întreg în Sydney. Acțiunile proprietarului au sărit cu 26%",
+  "published_at": "2026-12-16T14:42:23.443824+00:00",
+  "file": "stories/anthropic-inchiriaza-15-ani-centru-de-date-ic3-superwest-sydney-macquarie.png"
  },
  {
   "slug": "quality-jobs-act-comisia-europeana-interzice-concedieri-decise-de-algoritmi-drept-deconectare-en",
@@ -245,13 +245,6 @@
   "file": "stories/quality-jobs-act-comisia-europeana-interzice-concedieri-decise-de-algoritmi-drept-deconectare.png"
  },
  {
-  "slug": "evomag-trafic-chatgpt-asistenti-ai-vanzari-de-cinci-ori-2026",
-  "lang": "RO",
-  "title": "La evoMAG, vânzările care vin din ChatGPT și alți asistenți AI au crescut de peste cinci ori în 2026",
-  "published_at": "2026-12-16T14:37:07.717523+00:00",
-  "file": "stories/evomag-trafic-chatgpt-asistenti-ai-vanzari-de-cinci-ori-2026.png"
- },
- {
   "slug": "evomag-trafic-chatgpt-asistenti-ai-vanzari-de-cinci-ori-2026-en",
   "lang": "EN",
   "title": "At evoMAG, sales coming from ChatGPT and other AI assistants grew more than fivefold in 2026",
@@ -259,11 +252,11 @@
   "file": "stories/evomag-trafic-chatgpt-asistenti-ai-vanzari-de-cinci-ori-2026-en.png"
  },
  {
-  "slug": "hilti-romania-engineering-center-platforma-digitala-proiectanti-profis",
+  "slug": "evomag-trafic-chatgpt-asistenti-ai-vanzari-de-cinci-ori-2026",
   "lang": "RO",
-  "title": "Hilti România mută proiectarea ancorărilor online: Engineering Center, cu software în cloud și verificare acreditată",
-  "published_at": "2026-12-16T14:01:54.633627+00:00",
-  "file": "stories/hilti-romania-engineering-center-platforma-digitala-proiectanti-profis.png"
+  "title": "La evoMAG, vânzările care vin din ChatGPT și alți asistenți AI au crescut de peste cinci ori în 2026",
+  "published_at": "2026-12-16T14:37:07.717523+00:00",
+  "file": "stories/evomag-trafic-chatgpt-asistenti-ai-vanzari-de-cinci-ori-2026.png"
  },
  {
   "slug": "hilti-romania-engineering-center-platforma-digitala-proiectanti-profis-en",
@@ -273,11 +266,11 @@
   "file": "stories/hilti-romania-engineering-center-platforma-digitala-proiectanti-profis-en.png"
  },
  {
-  "slug": "iulian-stanciu-inspire-asset-management-startups-for-europe-bruxelles",
+  "slug": "hilti-romania-engineering-center-platforma-digitala-proiectanti-profis",
   "lang": "RO",
-  "title": "Startup-urile europene au de acum un lobby comun la Bruxelles. Iulian Stanciu e printre susținătorii de la început",
-  "published_at": "2026-12-16T14:00:06.080601+00:00",
-  "file": "stories/iulian-stanciu-inspire-asset-management-startups-for-europe-bruxelles.png"
+  "title": "Hilti România mută proiectarea ancorărilor online: Engineering Center, cu software în cloud și verificare acreditată",
+  "published_at": "2026-12-16T14:01:54.633627+00:00",
+  "file": "stories/hilti-romania-engineering-center-platforma-digitala-proiectanti-profis.png"
  },
  {
   "slug": "iulian-stanciu-inspire-asset-management-startups-for-europe-bruxelles-en",
@@ -285,6 +278,13 @@
   "title": "European startups now have a common lobby in Brussels. Iulian Stanciu is among its founding supporters",
   "published_at": "2026-12-16T14:00:06.080601+00:00",
   "file": "stories/iulian-stanciu-inspire-asset-management-startups-for-europe-bruxelles-en.png"
+ },
+ {
+  "slug": "iulian-stanciu-inspire-asset-management-startups-for-europe-bruxelles",
+  "lang": "RO",
+  "title": "Startup-urile europene au de acum un lobby comun la Bruxelles. Iulian Stanciu e printre susținătorii de la început",
+  "published_at": "2026-12-16T14:00:06.080601+00:00",
+  "file": "stories/iulian-stanciu-inspire-asset-management-startups-for-europe-bruxelles.png"
  },
  {
   "slug": "datanet-systems-distributie-cuantica-chei-criptografie-post-cuantica-centre-de-date",
@@ -3367,18 +3367,18 @@
   "file": "stories/afm-stocare-energie-56944-cereri-803-milioane-lei.png"
  },
  {
-  "slug": "octavian-ichim-schwarz-digits-florin-popa-orange-atac-27-de-secunde",
-  "lang": "RO",
-  "title": "Octavian Ichim (Schwarz Digits) și Florin Popa (Orange Business): un atacator ajunge în infrastructura ta în 27 de secunde",
-  "published_at": "2026-12-02T07:52:36.859152+00:00",
-  "file": "stories/octavian-ichim-schwarz-digits-florin-popa-orange-atac-27-de-secunde.png"
- },
- {
   "slug": "octavian-ichim-schwarz-digits-florin-popa-orange-atac-27-de-secunde-en",
   "lang": "EN",
   "title": "Octavian Ichim (Schwarz Digits) and Florin Popa (Orange Business): an attacker can reach your infrastructure in 27 seconds",
   "published_at": "2026-12-02T07:52:36.859152+00:00",
   "file": "stories/octavian-ichim-schwarz-digits-florin-popa-orange-atac-27-de-secunde-en.png"
+ },
+ {
+  "slug": "octavian-ichim-schwarz-digits-florin-popa-orange-atac-27-de-secunde",
+  "lang": "RO",
+  "title": "Octavian Ichim (Schwarz Digits) și Florin Popa (Orange Business): un atacator ajunge în infrastructura ta în 27 de secunde",
+  "published_at": "2026-12-02T07:52:36.859152+00:00",
+  "file": "stories/octavian-ichim-schwarz-digits-florin-popa-orange-atac-27-de-secunde.png"
  },
  {
   "slug": "elo-digital-viva-telecom-digitalizarea-incepe-cu-analiza-proceselor",
