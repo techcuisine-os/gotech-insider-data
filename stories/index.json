@@ -1,17 +1,66 @@
 [
  {
+  "slug": "aplicatia-timisoarei-arata-unde-sunt-autobuzele-scolare-si-permite-plata-parcarii-fara-cont",
+  "lang": "RO",
+  "title": "Aplicația Timișoarei arată unde sunt autobuzele școlare și permite plata parcării fără cont",
+  "published_at": "2026-12-19T09:35:00+00:00",
+  "file": "stories/aplicatia-timisoarei-arata-unde-sunt-autobuzele-scolare-si-permite-plata-parcarii-fara-cont.png"
+ },
+ {
+  "slug": "aplicatia-timisoarei-arata-unde-sunt-autobuzele-scolare-si-permite-plata-parcarii-fara-cont-en",
+  "lang": "EN",
+  "title": "Timișoara app shows where school buses are and allows parking payment without an account",
+  "published_at": "2026-12-19T09:35:00+00:00",
+  "file": "stories/aplicatia-timisoarei-arata-unde-sunt-autobuzele-scolare-si-permite-plata-parcarii-fara-cont-en.png"
+ },
+ {
+  "slug": "tiktok-primeste-o-amenda-de-1-91-miliarde-de-euro-si-trebuie-sa-schimbe-fluxul-video",
+  "lang": "RO",
+  "title": "TikTok primește o amendă de 1,91 miliarde de euro și trebuie să schimbe fluxul video",
+  "published_at": "2026-12-19T09:00:00+00:00",
+  "file": "stories/tiktok-primeste-o-amenda-de-1-91-miliarde-de-euro-si-trebuie-sa-schimbe-fluxul-video.png"
+ },
+ {
+  "slug": "tiktok-primeste-o-amenda-de-1-91-miliarde-de-euro-si-trebuie-sa-schimbe-fluxul-video-en",
+  "lang": "EN",
+  "title": "TikTok fined €1.91 billion and ordered to change video feed",
+  "published_at": "2026-12-19T09:00:00+00:00",
+  "file": "stories/tiktok-primeste-o-amenda-de-1-91-miliarde-de-euro-si-trebuie-sa-schimbe-fluxul-video-en.png"
+ },
+ {
+  "slug": "metrorex-a-semnat-un-contract-de-101-6-milioane-de-lei-pentru-accesul-in-10-statii",
+  "lang": "RO",
+  "title": "Metrorex a semnat un contract de 101,6 milioane de lei pentru modernizarea accesului în 10 stații",
+  "published_at": "2026-12-19T08:35:00+00:00",
+  "file": "stories/metrorex-a-semnat-un-contract-de-101-6-milioane-de-lei-pentru-accesul-in-10-statii.png"
+ },
+ {
+  "slug": "metrorex-a-semnat-un-contract-de-101-6-milioane-de-lei-pentru-accesul-in-10-statii-en",
+  "lang": "EN",
+  "title": "Metrorex signs 101.6 million lei contract to upgrade access at 10 stations",
+  "published_at": "2026-12-19T08:35:00+00:00",
+  "file": "stories/metrorex-a-semnat-un-contract-de-101-6-milioane-de-lei-pentru-accesul-in-10-statii-en.png"
+ },
+ {
+  "slug": "instantele-din-iasi-si-vaslui-trec-la-ecris-v-iar-dosarele-nu-se-actualizeaza-online",
+  "lang": "RO",
+  "title": "Instanțele din județele Iași și Vaslui trec la ECRIS V. Portalul nu afișează termenele noi",
+  "published_at": "2026-12-19T08:15:00+00:00",
+  "file": "stories/instantele-din-iasi-si-vaslui-trec-la-ecris-v-iar-dosarele-nu-se-actualizeaza-online.png"
+ },
+ {
+  "slug": "instantele-din-iasi-si-vaslui-trec-la-ecris-v-iar-dosarele-nu-se-actualizeaza-online-en",
+  "lang": "EN",
+  "title": "Courts in Iași and Vaslui counties switch to ECRIS V. Portal does not show new hearing dates",
+  "published_at": "2026-12-19T08:15:00+00:00",
+  "file": "stories/instantele-din-iasi-si-vaslui-trec-la-ecris-v-iar-dosarele-nu-se-actualizeaza-online-en.png"
+ },
+ {
   "slug": "google-actualizare-cautare-ianuarie-2027-continut-recent",
   "lang": "RO",
   "title": "Google anunță din timp o nouă schimbare în căutări, în ianuarie. Contează cât de recent e conținutul",
   "published_at": "2026-12-18T15:11:27.382348+00:00",
   "file": "stories/google-actualizare-cautare-ianuarie-2027-continut-recent.png"
- },
- {
-  "slug": "digipat-targu-mures-830-angajati-patologie-digitala-ai-en",
-  "lang": "EN",
-  "title": "In Târgu Mureș, 830 hospital staff are learning to read tissue samples on screen, with help from AI",
-  "published_at": "2026-12-18T15:10:49.191791+00:00",
-  "file": "stories/digipat-targu-mures-830-angajati-patologie-digitala-ai-en.png"
  },
  {
   "slug": "ancom-retragere-contract-14-zile-telefonie-internet-cum-renunti-en",
@@ -33,6 +82,13 @@
   "title": "Do you talk to Gemini on your phone? Its voice just changed",
   "published_at": "2026-12-18T15:10:49.191791+00:00",
   "file": "stories/gemini-live-1-conversatii-vocale-aplicatia-gemini-en.png"
+ },
+ {
+  "slug": "digipat-targu-mures-830-angajati-patologie-digitala-ai-en",
+  "lang": "EN",
+  "title": "In Târgu Mureș, 830 hospital staff are learning to read tissue samples on screen, with help from AI",
+  "published_at": "2026-12-18T15:10:49.191791+00:00",
+  "file": "stories/digipat-targu-mures-830-angajati-patologie-digitala-ai-en.png"
  },
  {
   "slug": "hack-your-mind-editia-2-10000-elevi-dezinformare-telefon",
