@@ -1,5 +1,215 @@
 [
  {
+  "slug": "anre-propune-sa-elimine-tarifele-de-autorizare-pentru-electricieni-si-instalatori",
+  "lang": "RO",
+  "title": "ANRE propune să elimine tarifele de autorizare pentru electricieni și instalatori de gaze",
+  "published_at": "2026-12-21T14:55:00+00:00",
+  "file": "stories/anre-propune-sa-elimine-tarifele-de-autorizare-pentru-electricieni-si-instalatori.png"
+ },
+ {
+  "slug": "anre-propune-sa-elimine-tarifele-de-autorizare-pentru-electricieni-si-instalatori-en",
+  "lang": "EN",
+  "title": "ANRE proposes scrapping authorization fees for electricians and gas installers",
+  "published_at": "2026-12-21T14:55:00+00:00",
+  "file": "stories/anre-propune-sa-elimine-tarifele-de-autorizare-pentru-electricieni-si-instalatori-en.png"
+ },
+ {
+  "slug": "cofondatorii-startup-hub-au-cumparat-integral-dreamjobs",
+  "lang": "RO",
+  "title": "Cofondatorii StartUp HUB au cumpărat integral DreamJobs",
+  "published_at": "2026-12-21T14:35:00+00:00",
+  "file": "stories/cofondatorii-startup-hub-au-cumparat-integral-dreamjobs.png"
+ },
+ {
+  "slug": "cofondatorii-startup-hub-au-cumparat-integral-dreamjobs-en",
+  "lang": "EN",
+  "title": "StartUp HUB co-founders buy DreamJobs outright",
+  "published_at": "2026-12-21T14:35:00+00:00",
+  "file": "stories/cofondatorii-startup-hub-au-cumparat-integral-dreamjobs-en.png"
+ },
+ {
+  "slug": "adr-incepe-sa-inventarieze-cursurile-de-inteligenta-artificiala-din-romania",
+  "lang": "RO",
+  "title": "ADR începe să inventarieze cursurile de inteligență artificială din România",
+  "published_at": "2026-12-21T14:05:00+00:00",
+  "file": "stories/adr-incepe-sa-inventarieze-cursurile-de-inteligenta-artificiala-din-romania.png"
+ },
+ {
+  "slug": "adr-incepe-sa-inventarieze-cursurile-de-inteligenta-artificiala-din-romania-en",
+  "lang": "EN",
+  "title": "ADR begins inventory of artificial intelligence courses in Romania",
+  "published_at": "2026-12-21T14:05:00+00:00",
+  "file": "stories/adr-incepe-sa-inventarieze-cursurile-de-inteligenta-artificiala-din-romania-en.png"
+ },
+ {
+  "slug": "politia-romana-a-localizat-in-tara-437-de-persoane-semn-alate-in-sistemul-schengen-en",
+  "lang": "EN",
+  "title": "Poliția Română located 437 people flagged in the Schengen system in Romania",
+  "published_at": "2026-12-21T13:20:00+00:00",
+  "file": "stories/politia-romana-a-localizat-in-tara-437-de-persoane-semn-alate-in-sistemul-schengen-en.png"
+ },
+ {
+  "slug": "politia-romana-a-localizat-in-tara-437-de-persoane-semn-alate-in-sistemul-schengen",
+  "lang": "RO",
+  "title": "Poliția Română a localizat în țară 437 de persoane semnalate în sistemul Schengen",
+  "published_at": "2026-12-21T13:20:00+00:00",
+  "file": "stories/politia-romana-a-localizat-in-tara-437-de-persoane-semn-alate-in-sistemul-schengen.png"
+ },
+ {
+  "slug": "senatul-sua-aproba-reguli-mai-stricte-pentru-exportul-de-cipuri-ai",
+  "lang": "RO",
+  "title": "Senatul SUA aprobă un proiect care înăsprește controlul exporturilor de cipuri AI",
+  "published_at": "2026-12-21T13:05:00+00:00",
+  "file": "stories/senatul-sua-aproba-reguli-mai-stricte-pentru-exportul-de-cipuri-ai.png"
+ },
+ {
+  "slug": "senatul-sua-aproba-reguli-mai-stricte-pentru-exportul-de-cipuri-ai-en",
+  "lang": "EN",
+  "title": "US Senate approves bill tightening AI chip export controls",
+  "published_at": "2026-12-21T13:05:00+00:00",
+  "file": "stories/senatul-sua-aproba-reguli-mai-stricte-pentru-exportul-de-cipuri-ai-en.png"
+ },
+ {
+  "slug": "gapminder-conduce-o-runda-de-3-5-milioane-de-dolari-pentru-prepia",
+  "lang": "RO",
+  "title": "GapMinder conduce o rundă de 3,5 milioane de dolari pentru Prepia",
+  "published_at": "2026-12-21T12:45:00+00:00",
+  "file": "stories/gapminder-conduce-o-runda-de-3-5-milioane-de-dolari-pentru-prepia.png"
+ },
+ {
+  "slug": "gapminder-conduce-o-runda-de-3-5-milioane-de-dolari-pentru-prepia-en",
+  "lang": "EN",
+  "title": "GapMinder leads $3.5 million round for Prepia",
+  "published_at": "2026-12-21T12:45:00+00:00",
+  "file": "stories/gapminder-conduce-o-runda-de-3-5-milioane-de-dolari-pentru-prepia-en.png"
+ },
+ {
+  "slug": "primaria-capitalei-aplicatie-plata-parcarii-sesizari-informatii-oras",
+  "lang": "RO",
+  "title": "Primăria Capitalei vrea o aplicație pentru plata parcării, sesizări și informații despre oraș",
+  "published_at": "2026-12-21T12:20:00+00:00",
+  "file": "stories/primaria-capitalei-aplicatie-plata-parcarii-sesizari-informatii-oras.png"
+ },
+ {
+  "slug": "primaria-capitalei-aplicatie-plata-parcarii-sesizari-informatii-oras-en",
+  "lang": "EN",
+  "title": "Primăria Capitalei plans app for parking payments, reports and city information",
+  "published_at": "2026-12-21T12:20:00+00:00",
+  "file": "stories/primaria-capitalei-aplicatie-plata-parcarii-sesizari-informatii-oras-en.png"
+ },
+ {
+  "slug": "megatitan-isi-extinde-in-2027-oferta-de-piese-metalice-pentru-centre-de-date",
+  "lang": "RO",
+  "title": "Megatitan își extinde în 2027 oferta de piese metalice pentru centre de date",
+  "published_at": "2026-12-21T12:05:00+00:00",
+  "file": "stories/megatitan-isi-extinde-in-2027-oferta-de-piese-metalice-pentru-centre-de-date.png"
+ },
+ {
+  "slug": "megatitan-isi-extinde-in-2027-oferta-de-piese-metalice-pentru-centre-de-date-en",
+  "lang": "EN",
+  "title": "Megatitan to expand data center metal parts offering in 2027",
+  "published_at": "2026-12-21T12:05:00+00:00",
+  "file": "stories/megatitan-isi-extinde-in-2027-oferta-de-piese-metalice-pentru-centre-de-date-en.png"
+ },
+ {
+  "slug": "catalin-matei-lanseaza-o-firma-de-consultanta-pentru-finantari-si-achizitii-de-companii",
+  "lang": "RO",
+  "title": "Cătălin Matei lansează o firmă de consultanță pentru finanțări și achiziții de companii",
+  "published_at": "2026-12-21T11:35:00+00:00",
+  "file": "stories/catalin-matei-lanseaza-o-firma-de-consultanta-pentru-finantari-si-achizitii-de-companii.png"
+ },
+ {
+  "slug": "catalin-matei-lanseaza-o-firma-de-consultanta-pentru-finantari-si-achizitii-de-companii-en",
+  "lang": "EN",
+  "title": "Cătălin Matei launches advisory firm for financing and company acquisitions",
+  "published_at": "2026-12-21T11:35:00+00:00",
+  "file": "stories/catalin-matei-lanseaza-o-firma-de-consultanta-pentru-finantari-si-achizitii-de-companii-en.png"
+ },
+ {
+  "slug": "atac-informatic-la-up-romania-cu-cnp-uri-ale-unor-angajati-posibil-expuse",
+  "lang": "RO",
+  "title": "Atac informatic la Up România, cu CNP-uri ale unor angajați posibil expuse",
+  "published_at": "2026-12-21T11:05:00+00:00",
+  "file": "stories/atac-informatic-la-up-romania-cu-cnp-uri-ale-unor-angajati-posibil-expuse.png"
+ },
+ {
+  "slug": "atac-informatic-la-up-romania-cu-cnp-uri-ale-unor-angajati-posibil-expuse-en",
+  "lang": "EN",
+  "title": "Cyberattack on Up România may have exposed employees' personal identification numbers",
+  "published_at": "2026-12-21T11:05:00+00:00",
+  "file": "stories/atac-informatic-la-up-romania-cu-cnp-uri-ale-unor-angajati-posibil-expuse-en.png"
+ },
+ {
+  "slug": "deutsche-telekom-fibra-optica-2-5-milioane-locuinte-2026",
+  "lang": "RO",
+  "title": "Deutsche Telekom a dus fibra optică la încă 2,5 milioane de locuințe și firme în 2026, cu un record de 281.000 de conexiuni într-o lună",
+  "published_at": "2026-12-21T10:45:00+00:00",
+  "file": "stories/deutsche-telekom-fibra-optica-2-5-milioane-locuinte-2026.png"
+ },
+ {
+  "slug": "deutsche-telekom-fibra-optica-2-5-milioane-locuinte-2026-en",
+  "lang": "EN",
+  "title": "Deutsche Telekom brought fiber to another 2.5 million homes and businesses in 2026, with a record 281,000 connections in one month",
+  "published_at": "2026-12-21T10:45:00+00:00",
+  "file": "stories/deutsche-telekom-fibra-optica-2-5-milioane-locuinte-2026-en.png"
+ },
+ {
+  "slug": "ministerul-dezvoltarii-a-redeschis-platforma-pentru-cererile-de-plata-din-anghel-saligny",
+  "lang": "RO",
+  "title": "Ministerul Dezvoltării a redeschis platforma pentru cererile de plată din „Anghel Saligny”",
+  "published_at": "2026-12-21T10:20:00+00:00",
+  "file": "stories/ministerul-dezvoltarii-a-redeschis-platforma-pentru-cererile-de-plata-din-anghel-saligny.png"
+ },
+ {
+  "slug": "ministerul-dezvoltarii-a-redeschis-platforma-pentru-cererile-de-plata-din-anghel-saligny-en",
+  "lang": "EN",
+  "title": "Ministerul Dezvoltării reopens platform for Anghel Saligny payment requests",
+  "published_at": "2026-12-21T10:20:00+00:00",
+  "file": "stories/ministerul-dezvoltarii-a-redeschis-platforma-pentru-cererile-de-plata-din-anghel-saligny-en.png"
+ },
+ {
+  "slug": "meta-muse-glimmer-1-5-model-ai-local-un-singur-gpu",
+  "lang": "RO",
+  "title": "Meta lansează Muse Glimmer 1.5: un model AI gratuit care rulează pe un singur calculator și urcă de la 4,4 la 74,1 puncte la programare",
+  "published_at": "2026-12-21T09:40:00+00:00",
+  "file": "stories/meta-muse-glimmer-1-5-model-ai-local-un-singur-gpu.png"
+ },
+ {
+  "slug": "meta-muse-glimmer-1-5-model-ai-local-un-singur-gpu-en",
+  "lang": "EN",
+  "title": "Meta launches Muse Glimmer 1.5: a free AI model that runs on a single computer and jumps from 4.4 to 74.1 points on a coding test",
+  "published_at": "2026-12-21T09:40:00+00:00",
+  "file": "stories/meta-muse-glimmer-1-5-model-ai-local-un-singur-gpu-en.png"
+ },
+ {
+  "slug": "atos-schimba-seful-americii-de-nord-dupa-scadere-de-19-la-suta",
+  "lang": "RO",
+  "title": "Atos schimbă șeful din America de Nord, regiunea în care veniturile au scăzut cu 19,3% într-un trimestru",
+  "published_at": "2026-12-21T09:25:00+00:00",
+  "file": "stories/atos-schimba-seful-americii-de-nord-dupa-scadere-de-19-la-suta.png"
+ },
+ {
+  "slug": "atos-schimba-seful-americii-de-nord-dupa-scadere-de-19-la-suta-en",
+  "lang": "EN",
+  "title": "Atos changes North America chief after regional revenue fell 19.3% in a quarter",
+  "published_at": "2026-12-21T09:25:00+00:00",
+  "file": "stories/atos-schimba-seful-americii-de-nord-dupa-scadere-de-19-la-suta-en.png"
+ },
+ {
+  "slug": "consiliul-judetean-cluj-proiect-digital-de-28-3-milioane-de-lei-pentru-toate-localitatile",
+  "lang": "RO",
+  "title": "Consiliul Județean Cluj, proiect digital de 28,3 milioane de lei pentru toate UAT-urile din județ",
+  "published_at": "2026-12-21T08:00:00+00:00",
+  "file": "stories/consiliul-judetean-cluj-proiect-digital-de-28-3-milioane-de-lei-pentru-toate-localitatile.png"
+ },
+ {
+  "slug": "consiliul-judetean-cluj-proiect-digital-de-28-3-milioane-de-lei-pentru-toate-localitatile-en",
+  "lang": "EN",
+  "title": "Consiliul Județean Cluj launches 28.3 million lei digital project for all administrative-territorial units in the county",
+  "published_at": "2026-12-21T08:00:00+00:00",
+  "file": "stories/consiliul-judetean-cluj-proiect-digital-de-28-3-milioane-de-lei-pentru-toate-localitatile-en.png"
+ },
+ {
   "slug": "sua-impun-restrictii-la-export-pentru-47-de-entitati-majoritatea-in-cazuri-legate-de-ai",
   "lang": "RO",
   "title": "SUA impun restricții la export pentru 47 de entități, majoritatea în cazuri legate de AI",
