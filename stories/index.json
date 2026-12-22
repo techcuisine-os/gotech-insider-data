@@ -1,5 +1,89 @@
 [
  {
+  "slug": "amazon-isi-recomanda-produsele-in-mesaje-prin-instinct-si-pastreaza-plata",
+  "lang": "RO",
+  "title": "Instinct recomandă produse din magazinul Amazon în chat. Plata se face pe Amazon",
+  "published_at": "2026-12-22T15:05:00+00:00",
+  "file": "stories/amazon-isi-recomanda-produsele-in-mesaje-prin-instinct-si-pastreaza-plata.png"
+ },
+ {
+  "slug": "amazon-isi-recomanda-produsele-in-mesaje-prin-instinct-si-pastreaza-plata-en",
+  "lang": "EN",
+  "title": "Instinct recommends products from Amazon in chat. Payment is made on Amazon",
+  "published_at": "2026-12-22T15:05:00+00:00",
+  "file": "stories/amazon-isi-recomanda-produsele-in-mesaje-prin-instinct-si-pastreaza-plata-en.png"
+ },
+ {
+  "slug": "universitatea-din-sibiu-primeste-274-000-de-euro-pentru-a-simula-tratamente-pentru-gliom",
+  "lang": "RO",
+  "title": "Universitatea „Lucian Blaga” din Sibiu obține peste 274.000 de euro pentru un proiect european de cercetare a glioamelor",
+  "published_at": "2026-12-22T13:45:00+00:00",
+  "file": "stories/universitatea-din-sibiu-primeste-274-000-de-euro-pentru-a-simula-tratamente-pentru-gliom.png"
+ },
+ {
+  "slug": "universitatea-din-sibiu-primeste-274-000-de-euro-pentru-a-simula-tratamente-pentru-gliom-en",
+  "lang": "EN",
+  "title": "Universitatea „Lucian Blaga” din Sibiu secures more than €274,000 for European glioma research project",
+  "published_at": "2026-12-22T13:45:00+00:00",
+  "file": "stories/universitatea-din-sibiu-primeste-274-000-de-euro-pentru-a-simula-tratamente-pentru-gliom-en.png"
+ },
+ {
+  "slug": "openai-lanseaza-voyager-si-ofera-acces-la-gpt-ada-pe-baza-de-invitatie",
+  "lang": "RO",
+  "title": "OpenAI lansează Voyager și oferă acces la GPT-Ada pe bază de invitație",
+  "published_at": "2026-12-22T13:25:00+00:00",
+  "file": "stories/openai-lanseaza-voyager-si-ofera-acces-la-gpt-ada-pe-baza-de-invitatie.png"
+ },
+ {
+  "slug": "openai-lanseaza-voyager-si-ofera-acces-la-gpt-ada-pe-baza-de-invitatie-en",
+  "lang": "EN",
+  "title": "OpenAI launches Voyager, offers invitation-only access to GPT-Ada",
+  "published_at": "2026-12-22T13:25:00+00:00",
+  "file": "stories/openai-lanseaza-voyager-si-ofera-acces-la-gpt-ada-pe-baza-de-invitatie-en.png"
+ },
+ {
+  "slug": "aproape-544000-de-lei-pentru-roboti-educationali-si-realitate-virtuala-in-voluntari",
+  "lang": "RO",
+  "title": "Aproape 544.000 de lei pentru NextGen Academy, un proiect cu roboți educaționali în Voluntari",
+  "published_at": "2026-12-22T13:10:00+00:00",
+  "file": "stories/aproape-544000-de-lei-pentru-roboti-educationali-si-realitate-virtuala-in-voluntari.png"
+ },
+ {
+  "slug": "aproape-544000-de-lei-pentru-roboti-educationali-si-realitate-virtuala-in-voluntari-en",
+  "lang": "EN",
+  "title": "Nearly 544,000 lei for NextGen Academy, a project with educational robots in Voluntari",
+  "published_at": "2026-12-22T13:10:00+00:00",
+  "file": "stories/aproape-544000-de-lei-pentru-roboti-educationali-si-realitate-virtuala-in-voluntari-en.png"
+ },
+ {
+  "slug": "schneider-electric-refresh-alliance-600-gwh-energie-verde-furnizori-bauturi",
+  "lang": "RO",
+  "title": "Schneider Electric vrea să ducă 600 GWh de energie verde la peste 300 de furnizori ai marilor producători de băuturi, prin achiziții comune",
+  "published_at": "2026-12-22T12:55:00+00:00",
+  "file": "stories/schneider-electric-refresh-alliance-600-gwh-energie-verde-furnizori-bauturi.png"
+ },
+ {
+  "slug": "schneider-electric-refresh-alliance-600-gwh-energie-verde-furnizori-bauturi-en",
+  "lang": "EN",
+  "title": "Schneider Electric aims to bring 600 GWh of green energy to more than 300 suppliers of major beverage producers through joint purchasing",
+  "published_at": "2026-12-22T12:55:00+00:00",
+  "file": "stories/schneider-electric-refresh-alliance-600-gwh-energie-verde-furnizori-bauturi-en.png"
+ },
+ {
+  "slug": "romania-a-trimis-la-bruxelles-dosarele-preliminare-pentru-proiecte-de-ai-si-cipuri",
+  "lang": "RO",
+  "title": "România a trimis la Bruxelles documentația preliminară pentru proiecte de AI și cipuri",
+  "published_at": "2026-12-22T12:30:00+00:00",
+  "file": "stories/romania-a-trimis-la-bruxelles-dosarele-preliminare-pentru-proiecte-de-ai-si-cipuri.png"
+ },
+ {
+  "slug": "romania-a-trimis-la-bruxelles-dosarele-preliminare-pentru-proiecte-de-ai-si-cipuri-en",
+  "lang": "EN",
+  "title": "Romania sends Brussels preliminary documentation for AI and chip projects",
+  "published_at": "2026-12-22T12:30:00+00:00",
+  "file": "stories/romania-a-trimis-la-bruxelles-dosarele-preliminare-pentru-proiecte-de-ai-si-cipuri-en.png"
+ },
+ {
   "slug": "sirius-atrage-500000-de-euro-si-vrea-sa-si-lanseze-platforma-de-contabilitate-in-romania",
   "lang": "RO",
   "title": "Sirius atrage 500.000 de euro și vrea să-și lanseze platforma de gestiune financiară în România",
