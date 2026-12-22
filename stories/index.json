@@ -1,5 +1,33 @@
 [
  {
+  "slug": "sirius-atrage-500000-de-euro-si-vrea-sa-si-lanseze-platforma-de-contabilitate-in-romania",
+  "lang": "RO",
+  "title": "Sirius atrage 500.000 de euro și vrea să-și lanseze platforma de gestiune financiară în România",
+  "published_at": "2026-12-22T10:25:00+00:00",
+  "file": "stories/sirius-atrage-500000-de-euro-si-vrea-sa-si-lanseze-platforma-de-contabilitate-in-romania.png"
+ },
+ {
+  "slug": "sirius-atrage-500000-de-euro-si-vrea-sa-si-lanseze-platforma-de-contabilitate-in-romania-en",
+  "lang": "EN",
+  "title": "Sirius raises €500,000 and plans to launch its financial management platform in Romania",
+  "published_at": "2026-12-22T10:25:00+00:00",
+  "file": "stories/sirius-atrage-500000-de-euro-si-vrea-sa-si-lanseze-platforma-de-contabilitate-in-romania-en.png"
+ },
+ {
+  "slug": "cognizant-palo-alto-networks-securitate-ai-agenti-eu-ai-act",
+  "lang": "RO",
+  "title": "Cognizant adaugă platforma Palo Alto Networks în serviciile de securitate pentru AI: opt scenarii testate, de la agenți la regulile EU AI Act",
+  "published_at": "2026-12-22T09:40:00+00:00",
+  "file": "stories/cognizant-palo-alto-networks-securitate-ai-agenti-eu-ai-act.png"
+ },
+ {
+  "slug": "cognizant-palo-alto-networks-securitate-ai-agenti-eu-ai-act-en",
+  "lang": "EN",
+  "title": "Cognizant adds Palo Alto Networks platform to AI security services: eight scenarios tested, from agents to EU AI Act rules",
+  "published_at": "2026-12-22T09:40:00+00:00",
+  "file": "stories/cognizant-palo-alto-networks-securitate-ai-agenti-eu-ai-act-en.png"
+ },
+ {
   "slug": "foxconn-debuteaza-la-ces-2027-cu-roboti-si-tehnologie-pentru-masini-electrice-en",
   "lang": "EN",
   "title": "Foxconn prepares two CES 2027 booths featuring robots and electric vehicle technology",
@@ -126,18 +154,18 @@
   "file": "stories/megatitan-isi-extinde-in-2027-oferta-de-piese-metalice-pentru-centre-de-date-en.png"
  },
  {
-  "slug": "catalin-matei-lanseaza-o-firma-de-consultanta-pentru-finantari-si-achizitii-de-companii",
-  "lang": "RO",
-  "title": "Cătălin Matei lansează o firmă de consultanță pentru finanțări și achiziții de companii",
-  "published_at": "2026-12-21T11:35:00+00:00",
-  "file": "stories/catalin-matei-lanseaza-o-firma-de-consultanta-pentru-finantari-si-achizitii-de-companii.png"
- },
- {
   "slug": "catalin-matei-lanseaza-o-firma-de-consultanta-pentru-finantari-si-achizitii-de-companii-en",
   "lang": "EN",
   "title": "Cătălin Matei launches advisory firm for financing and company acquisitions",
   "published_at": "2026-12-21T11:35:00+00:00",
   "file": "stories/catalin-matei-lanseaza-o-firma-de-consultanta-pentru-finantari-si-achizitii-de-companii-en.png"
+ },
+ {
+  "slug": "catalin-matei-lanseaza-o-firma-de-consultanta-pentru-finantari-si-achizitii-de-companii",
+  "lang": "RO",
+  "title": "Cătălin Matei lansează o firmă de consultanță pentru finanțări și achiziții de companii",
+  "published_at": "2026-12-21T11:35:00+00:00",
+  "file": "stories/catalin-matei-lanseaza-o-firma-de-consultanta-pentru-finantari-si-achizitii-de-companii.png"
  },
  {
   "slug": "atac-informatic-la-up-romania-cu-cnp-uri-ale-unor-angajati-posibil-expuse",
