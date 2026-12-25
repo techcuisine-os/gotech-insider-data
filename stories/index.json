@@ -3367,18 +3367,18 @@
   "file": "stories/dnsc-curatenie-digitala-inainte-de-sarbatori-conturi-aplicatii-en.png"
  },
  {
-  "slug": "emag-wallet-comanda-cu-avans-flexibil-rate-heyblu-en",
-  "lang": "EN",
-  "title": "eMAG launches Comanda cu Avans Flexibil: pay part by card, the rest in 4, 6 or 12 installments",
-  "published_at": "2026-12-02T12:42:33.537116+00:00",
-  "file": "stories/emag-wallet-comanda-cu-avans-flexibil-rate-heyblu-en.png"
- },
- {
   "slug": "emag-wallet-comanda-cu-avans-flexibil-rate-heyblu",
   "lang": "RO",
   "title": "eMAG lansează Comanda cu Avans Flexibil: plătești o parte cu cardul, restul în 4, 6 sau 12 rate",
   "published_at": "2026-12-02T12:42:33.537116+00:00",
   "file": "stories/emag-wallet-comanda-cu-avans-flexibil-rate-heyblu.png"
+ },
+ {
+  "slug": "emag-wallet-comanda-cu-avans-flexibil-rate-heyblu-en",
+  "lang": "EN",
+  "title": "eMAG launches Comanda cu Avans Flexibil: pay part by card, the rest in 4, 6 or 12 installments",
+  "published_at": "2026-12-02T12:42:33.537116+00:00",
+  "file": "stories/emag-wallet-comanda-cu-avans-flexibil-rate-heyblu-en.png"
  },
  {
   "slug": "goodtech-climaccelerator-2026-startup-climate-tech-nord-est-moldova",
